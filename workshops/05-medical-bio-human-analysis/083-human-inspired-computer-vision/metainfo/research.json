@@ -1,0 +1,185 @@
+{
+  "workshop_id": 83,
+  "title": "Human-inspired Computer Vision",
+  "short_name": "HCV",
+  "edition_number": 3,
+  "official_workshop_url": "https://sites.google.com/view/hcvworkshop2026/",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "half-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Lucia Schiatti",
+      "role": "organizer",
+      "email": "lucia.schiatti@iit.it",
+      "affiliation": "University of Genoa / Italian Institute of Technology"
+    },
+    {
+      "name": "Mengmi Zhang",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Nanyang Technological University"
+    },
+    {
+      "name": "Yen-Ling Kuo",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Virginia"
+    },
+    {
+      "name": "Vittorio Cuculo",
+      "role": "organizer",
+      "email": "vittorio.cuculo@unimore.it",
+      "affiliation": "University of Modena and Reggio Emilia"
+    },
+    {
+      "name": "Andrei Barbu",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Amazon"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": "2026-07-10",
+    "notification_date": "2026-08-07",
+    "camera_ready": "2026-08-13",
+    "workshop_date": null,
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": "<2周",
+  "days_until_deadline": 14,
+  "tracks": [
+    "Regular papers (archival; deadline 2026-07-10 AoE)",
+    "Extended abstracts (non-archival; deadline 2026-08-14/15 AoE/UTC via separate OpenReview venue)"
+  ],
+  "challenges": [],
+  "challenge_details": [],
+  "prizes": null,
+  "related_resources": [
+    "https://sites.google.com/view/hcvworkshop2026/",
+    "https://sites.google.com/view/hcvworkshop2026/important-dates",
+    "https://sites.google.com/view/hcvworkshop2026/call-for-papers",
+    "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/HCV",
+    "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/HCV_Extended_Abstracts"
+  ],
+  "papers": [
+    {
+      "paper_id": "1808.03998",
+      "title": "Enhancing camera surveillance using computer vision: a research note",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/1808.03998",
+      "pdf_url": "https://arxiv.org/pdf/1808.03998.pdf",
+      "pdf_path": "papers/01-1808.03998/1808.03998.pdf",
+      "metadata_path": "papers/01-1808.03998/paper_metadata.json",
+      "interpretation_path": "papers/01-1808.03998/paper_interpretation.md",
+      "publish_date": "2018-08-12",
+      "citation_count": 35,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Human-inspired Computer Vision”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Human-inspired Computer Vision"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "Regular archival papers plus extended abstracts/non-archival track; extended abstracts use a separate OpenReview venue with due date 2026-08-15 12:00 UTC.",
+    "review_type": "peer review via OpenReview",
+    "publication_venue": "ECCV workshop proceedings for accepted archival papers; accepted workshop papers may be invited to submit extended versions to an IJCV special issue",
+    "double_blind": null,
+    "supplementary_allowed": null,
+    "arxiv_policy": null
+  },
+  "keynotes": [
+    {
+      "speaker_name": "Pietro Perona",
+      "affiliation": "Caltech",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Thomas Serre",
+      "affiliation": "Brown University",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Gemma Roig",
+      "affiliation": "Goethe University Frankfurt",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Vicky Kalogeiton",
+      "affiliation": "CNRS",
+      "talk_title": null,
+      "speaker_homepage": null
+    }
+  ],
+  "previous_editions": [
+    {
+      "year": 2024,
+      "url": "https://sites.google.com/view/human-inspired-computer-vision"
+    },
+    {
+      "year": 2025,
+      "url": "https://sites.google.com/view/hcvworkshop2025"
+    }
+  ],
+  "previous_winners": [],
+  "previous_top_scores": [],
+  "trend_analysis": "HCV 系列持续强调从生物/认知视觉到鲁棒、可解释、可泛化机器视觉的跨学科迁移。",
+  "participation_feasibility": {
+    "participation_difficulty": "中等",
+    "required_compute": "单卡或无需大规模训练",
+    "required_expertise": [
+      "computer vision",
+      "neuroscience",
+      "cognitive science",
+      "bio-inspired models"
+    ],
+    "data_availability": "论文投稿为主；无公开 challenge 数据集要求",
+    "baseline_availability": false,
+    "team_size_recommendation": "1-3 人",
+    "estimated_time_investment": "2-4 周",
+    "registration_required": false,
+    "registration_url": null,
+    "deadline_urgency": "<2周",
+    "days_until_deadline": 14,
+    "is_deadline_passed": false
+  },
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方列表确认标题、半天时长与主联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://sites.google.com/view/hcvworkshop2026/",
+      "accessed_at": "2026-06-26",
+      "note": "官网确认主题、speakers、组织者和往届链接。"
+    },
+    {
+      "type": "official_dates",
+      "url": "https://sites.google.com/view/hcvworkshop2026/important-dates",
+      "accessed_at": "2026-06-26",
+      "note": "Important Dates 页面确认 regular/extended 两条投稿时间线。"
+    },
+    {
+      "type": "openreview",
+      "url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/HCV",
+      "accessed_at": "2026-06-26",
+      "note": "OpenReview group 确认 archival submission venue；另有 extended abstracts venue。"
+    }
+  ],
+  "gaps": [
+    "官网只写 8th or 9th September 2026，未确认 exact workshop date。",
+    "supplementary、arXiv policy、panel/schedule 未明确公开。"
+  ],
+  "student_action_items": [
+    "常规论文 7月10日 AoE 前提交；若是初步想法，可准备 8月14/15 的 extended abstract track。",
+    "强调 human-machine gap、认知/神经机制启发和视觉模型可解释性。"
+  ],
+  "last_verified_at": "2026-06-26",
+  "evidence_note": "Only public and verifiable information clearly tied to ECCV 2026 was recorded; uncertain fields remain null."
+}

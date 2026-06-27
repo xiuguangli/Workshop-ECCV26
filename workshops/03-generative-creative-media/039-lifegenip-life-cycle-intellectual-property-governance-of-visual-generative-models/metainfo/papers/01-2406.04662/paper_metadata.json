@@ -1,0 +1,108 @@
+{
+  "paper_id": "2406.04662",
+  "title": "Evaluating and Mitigating IP Infringement in Visual Generative AI",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2406.04662",
+  "pdf_url": "https://arxiv.org/pdf/2406.04662.pdf",
+  "pdf_path": "papers/01-2406.04662/2406.04662.pdf",
+  "metadata_path": "papers/01-2406.04662/paper_metadata.json",
+  "interpretation_path": "papers/01-2406.04662/paper_interpretation.md",
+  "publish_date": "2024-06-07",
+  "citation_count": 18,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“LifeGenIP: Life-Cycle Intellectual Property Governance of Visual Generative Models”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "LifeGenIP: Life-Cycle Intellectual Property Governance of Visual Generative Models",
+  "authors": [
+    {
+      "name": "Zhenting Wang",
+      "affiliations": [
+        "Rutgers University",
+        "Sony AI"
+      ]
+    },
+    {
+      "name": "Chen Chen",
+      "affiliations": [
+        "Sony AI"
+      ]
+    },
+    {
+      "name": "Vikash Sehwag",
+      "affiliations": [
+        "Sony AI"
+      ]
+    },
+    {
+      "name": "Minzhou Pan",
+      "affiliations": [
+        "Northeastern University",
+        "Sony AI"
+      ]
+    },
+    {
+      "name": "Lingjuan Lyu",
+      "affiliations": [
+        "Sony AI"
+      ]
+    }
+  ],
+  "abstract": "The popularity of visual generative AI models like DALL-E 3, Stable Diffusion XL, Stable Video Diffusion, and Sora has been increasing. Through extensive evaluation, we discovered that the state-of-the-art visual generative models can generate content that bears a striking resemblance to characters protected by intellectual property rights held by major entertainment companies (such as Sony, Marvel, and Nintendo), which raises potential legal concerns. This happens when the input prompt contains the character's name or even just descriptive details about their characteristics. To mitigate such IP infringement problems, we also propose a defense method against it. In detail, we develop a revised generation paradigm that can identify potentially infringing generated content and prevent IP infringement by utilizing guidance techniques during the diffusion process. It has the capability to recognize generated content that may be infringing on intellectual property rights, and mitigate such infringement by employing guidance methods throughout the diffusion process without retrain or fine-tune the pretrained models. Experiments on well-known character IPs like Spider-Man, Iron Man, and Superman demonstrate the effectiveness of the proposed defense method. Our data and code can be found at https://github.com/ZhentingWang/GAI_IP_Infringement.",
+  "tldr": "[research paper] Visual generative AI models like DALL-E 3 and Stable Diffusion generate content that closely resembles protected IP characters (e.g., Spider-Man) even when prompts only describe traits without naming them, revealing widespread IP infringement in both open-source and commercial models. The authors introduce TRIM (Intellectual Property Infringement Mitigating), a black-box defense that injects guidance signals during diffusion generation to suppress infringing outputs without retraining, achieving strong mitigation of IP violations while preserving text-image alignment quality.",
+  "categories": [
+    "cs.CV"
+  ],
+  "keywords": [
+    "agentic prompt engineering",
+    "diffusion process guidance",
+    "black-box IP detection",
+    "visual content alignment",
+    "intellectual property infringement mitigation"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 16658,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper makes the novel contribution of systematically identifying and analyzing intellectual property infringement in AI-generated visual content, addressing the critical problem of unauthorized replication of protected characters and trademarks by state-of-the-art generative models.",
+      "token_count": 1562
+    },
+    {
+      "name": "Related Work",
+      "tldr": "This paper addresses the critical yet underexplored problem of intellectual property infringement in state-of-the-art text-to-image and text-to-video generative AI models—particularly due to data memorization in black-box settings—filling a key gap in the academic literature on the legal and technical risks of visual generative AI.",
+      "token_count": 494
+    },
+    {
+      "name": "IP Infringement Evaluation",
+      "tldr": "The experiment demonstrates that both name-based and description-based lure prompts can effectively trigger IP infringement in text-to-image models, with Spider-Man and Super Mario showing the highest infringement rates (average similarity score of 0.82 and 0.79, respectively) under black-box settings, indicating significant risks of unauthorized reproduction of copyrighted characters.",
+      "token_count": 4339
+    },
+    {
+      "name": "Mitigation Method",
+      "tldr": "The paper proposes TRIM, a method that blocks prompts containing protected character names and uses large vision-language models to detect and regenerate non-infringing images by steering diffusion models away from generating content resembling protected intellectual properties.",
+      "token_count": 2319
+    },
+    {
+      "name": "Mitigation Experiments",
+      "tldr": "TRIM effectively mitigates both name-based and description-based IP infringement, achieving 100.0% recall for name blocking and reducing IP infringement rates to as low as 0.0% across models, while only slightly decreasing CLIP scores (average drop of ~1.5%) indicating minimal impact on language-image alignment.",
+      "token_count": 1421
+    },
+    {
+      "name": "Appendix A Discussion on the Selection of the Measurements",
+      "tldr": "Human evaluations are necessary for accurately assessing IP infringement in AI-generated visual content, as algorithmic metrics like LPIPS fail to correlate with infringement severity, as demonstrated by cases where images with stronger IP infringement show larger algorithmic distances.",
+      "token_count": 269
+    },
+    {
+      "name": "Appendix B Source of the Real Images Used in [Figure 4]",
+      "tldr": "This section lists the sources of the real images used in Figure 4, including links to official websites or online articles featuring Spider-Man, Iron Man, Incredible Hulk, Super Mario, Batman, and Superman.",
+      "token_count": 1617
+    },
+    {
+      "name": "Appendix C More Visualizations",
+      "tldr": "This section presents visualizations demonstrating how generative AI models produce images that infringe on intellectual property by generating superhero-like content without explicit character names in the prompts.",
+      "token_count": 1156
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

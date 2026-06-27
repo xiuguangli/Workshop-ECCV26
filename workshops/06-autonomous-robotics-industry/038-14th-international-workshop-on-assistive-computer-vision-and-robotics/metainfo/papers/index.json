@@ -1,0 +1,17 @@
+[
+  {
+    "paper_id": "1305.5905",
+    "title": "\\\\\"OAGM/AAPR 2013 - The 37th Annual Workshop of the Austrian Association for Pattern Recognition",
+    "source_type": "related_representative",
+    "paper_url": "https://arxiv.org/abs/1305.5905",
+    "pdf_url": "https://arxiv.org/pdf/1305.5905.pdf",
+    "pdf_path": "papers/01-1305.5905/1305.5905.pdf",
+    "metadata_path": "papers/01-1305.5905/paper_metadata.json",
+    "interpretation_path": "papers/01-1305.5905/paper_interpretation.md",
+    "publish_date": "2013-05-25",
+    "citation_count": 0,
+    "evidence_status": "full_text_available",
+    "selection_reason_zh": "这篇论文与 workshop“14th International Workshop on Assistive Computer Vision and Robotics”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+    "query_used": "14th International Workshop on Assistive Computer Vision and Robotics"
+  }
+]

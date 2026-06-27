@@ -1,0 +1,401 @@
+{
+  "paper_id": "2503.15558",
+  "title": "Cosmos-Reason1: From Physical Common Sense To Embodied Reasoning",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2503.15558",
+  "pdf_url": "https://arxiv.org/pdf/2503.15558.pdf",
+  "pdf_path": "papers/01-2503.15558/2503.15558.pdf",
+  "metadata_path": "papers/01-2503.15558/paper_metadata.json",
+  "interpretation_path": "papers/01-2503.15558/paper_interpretation.md",
+  "publish_date": "2025-03-18",
+  "citation_count": 120,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Workshop on Embodied Multimodal Reasoning in Physical Environments”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Workshop on Embodied Multimodal Reasoning in Physical Environments",
+  "authors": [
+    {
+      "name": "Alisson Azzolini",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Junjie Bai",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Hannah Brandon",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Jiaxin Cao",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Prithvijit Chattopadhyay",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Huayu Chen",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Jinju Chu",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Yin Cui",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Jenna Diamond",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Yifan Ding",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Liang Feng",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Francesco Ferroni",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Rama Govindaraju",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Jinwei Gu",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Siddharth Gururani",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Imad El Hanafi",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Zekun Hao",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Jacob Huffman",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Jingyi Jin",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Brendan Johnson",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Rizwan Khan",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "George Kurian",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Elena Lantz",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Nayeon Lee",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Zhaoshuo Li",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Xuan Li",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Maosheng Liao",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Tsung-Yi Lin",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Yen-Chen Lin",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Ming-Yu Liu",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Xiangyu Lu",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Alice Luo",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Andrew Mathau",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Yun Ni",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Lindsey Pavao",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Wei Ping",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "David W. Romero",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Misha Smelyanskiy",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Shuran Song",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Lyne Tchapmi",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Andrew Z. Wang",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Boxin Wang",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Haoxiang Wang",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Fangyin Wei",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Jiashu Xu",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Yao Xu",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Dinghao Yang",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Xiaodong Yang",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Zhuolin Yang",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Jingxu Zhang",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Xiaohui Zeng",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Zhe Zhang",
+      "affiliations": [
+        "NVIDIA"
+      ]
+    }
+  ],
+  "abstract": "Physical AI systems need to perceive, understand, and perform complex actions in the physical world. In this paper, we present the Cosmos-Reason1 models that can understand the physical world and generate appropriate embodied decisions (e.g., next step action) in natural language through long chain-of-thought reasoning processes. We begin by defining key capabilities for Physical AI reasoning, with a focus on physical common sense and embodied reasoning. To represent physical common sense, we use a hierarchical ontology that captures fundamental knowledge about space, time, and physics. For embodied reasoning, we rely on a two-dimensional ontology that generalizes across different physical embodiments. Building on these capabilities, we develop two multimodal large language models, Cosmos-Reason1-7B and Cosmos-Reason1-56B. We curate data and train our models in two stages: Physical AI supervised fine-tuning (SFT) and Physical AI reinforcement learning (RL). To evaluate our models, we build comprehensive benchmarks for physical common sense and embodied reasoning according to our ontologies. Evaluation results show that Physical AI SFT and RL bring significant improvements. To facilitate the development of Physical AI, we make our code and pre-trained models available under the NVIDIA Open Model License at https://github.com/nvidia-cosmos/cosmos-reason1.",
+  "tldr": "[research paper] Cosmos-Reason1 introduces two multimodal LLMs trained to perform physical common sense and embodied reasoning via long chain-of-thought processes, using a hierarchical ontology (Space, Time, Fundamental Physics) and a two-dimensional embodied reasoning ontology across agent types. Models are trained in two stages—supervised fine-tuning with curated video-text data and reinforcement learning using rule-based, verifiable rewards derived from video structure and human-annotated MCQs—leading to significant gains on newly built benchmarks for physical plausibility and action planning in real-world scenarios.",
+  "categories": [
+    "cs.AI",
+    "cs.CV",
+    "cs.LG",
+    "cs.RO"
+  ],
+  "keywords": [
+    "physical common sense ontology",
+    "embodied reasoning",
+    "long chain-of-thought reasoning",
+    "video-based multimodal LLM",
+    "rule-based reinforcement learning"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 23209,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces Cosmos-Reason1, a multimodal LLM that enables physically grounded reasoning through a hierarchical and embodied reasoning ontology, and proposes rule-based, verifiable rewards derived from both human annotations and video self-supervised signals to train physical AI systems with real-world action capabilities.",
+      "token_count": 1327
+    },
+    {
+      "name": "Physical AI Reasoning",
+      "tldr": "Physical AI reasoning requires two core capabilities—physical common sense and embodied reasoning—encompassing both intuitive (\"System 1\") and deliberate (\"System 2\") reasoning, structured through a comprehensive ontology of space, time, and fundamental physics to enable plausible, real-world understanding and action.",
+      "token_count": 2088
+    },
+    {
+      "name": "Cosmos-Reason1",
+      "tldr": "Cosmos-Reason1 employs a decoder-only multimodal architecture that integrates vision encoders and LLM backbones to unify text, image, and video inputs into a shared token space, with tailored designs for both 7B and 56B models to support physical AI reasoning.",
+      "token_count": 1586
+    },
+    {
+      "name": "Reinforcement Learning",
+      "tldr": "This section presents a highly efficient and robust reinforcement learning framework using GRPO to enhance physical AI reasoning, featuring asynchronous parallelism, fault tolerance, and dynamic scalability for effective policy optimization.",
+      "token_count": 731
+    },
+    {
+      "name": "Data",
+      "tldr": "This section details the curation of specialized datasets for Physical AI Supervised Fine-Tuning, including visual question-answering and reasoning tasks across physical common sense and embodied reasoning scenarios, with data sourced from diverse video domains and annotated for both understanding and chain-of-thought reasoning.",
+      "token_count": 6085
+    },
+    {
+      "name": "Benchmark",
+      "tldr": "This section presents a benchmark for evaluating physical common sense and embodied reasoning abilities through carefully curated multiple-choice questions derived from video contexts, emphasizing reasoning by construction and structured action granularity.",
+      "token_count": 1487
+    },
+    {
+      "name": "Experiments",
+      "tldr": "Cosmos-Reason1-7B and Cosmos-Reason1-56B achieve state-of-the-art performance on physical common sense, embodied reasoning, and intuitive physics benchmarks, with the 56B variant outperforming leading models by up to +11.0% in embodied reasoning and reaching 60.2% average accuracy on physical common sense, demonstrating the effectiveness of physical AI supervised fine-tuning.",
+      "token_count": 2924
+    },
+    {
+      "name": "Related Work",
+      "tldr": "This paper advances the field of embodied AI by proposing a novel framework that enhances physical reasoning in vision-language-action models through autonomous, structured reasoning—addressing the limitations of existing methods that rely on manual prompting or lack physical common sense.",
+      "token_count": 1246
+    },
+    {
+      "name": "Conclusion",
+      "tldr": "Cosmos-Reason1, a multimodal large-language model specialized in physical world understanding, achieves significant improvements in common sense and embodied reasoning through supervised fine-tuning and reinforcement learning, enabling intuitive physics reasoning previously unattainable by existing models.",
+      "token_count": 212
+    },
+    {
+      "name": "Appendix C Contributors and Acknowledgments",
+      "tldr": "This appendix acknowledges the contributions of core researchers in defining, curating, and training physical common sense and embodied reasoning models, as well as supporting contributors and collaborators in data collection, infrastructure, and system design.",
+      "token_count": 734
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

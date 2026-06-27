@@ -1,0 +1,159 @@
+{
+  "id": 88,
+  "slug": "the-3rd-workshop-and-challenge-on-unlearning-and-model-editing-u-me",
+  "title": "The 3rd Workshop and Challenge on Unlearning and Model Editing (U&ME)",
+  "short_name": "U&ME",
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://sites.google.com/view/u-and-me-workshop/",
+  "main_organizer": "Iacopo Masi",
+  "main_contact_email": "masi@di.uniroma1.it",
+  "organizers": [
+    {
+      "name": "Mujtaba Hussain Mirza",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Sapienza University of Rome"
+    },
+    {
+      "name": "Kartik Thakral",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Dolby Laboratories"
+    },
+    {
+      "name": "Maria Rosaria Briglia",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Sapienza University of Rome & UT Austin"
+    },
+    {
+      "name": "Tal Hassner",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "WEIR AI"
+    },
+    {
+      "name": "Mayank Vatsa",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "IIT Jodhpur"
+    },
+    {
+      "name": "Diego Garcia-Olano",
+      "role": "organizer",
+      "email": "diegoolano@meta.com",
+      "affiliation": "Meta AI"
+    },
+    {
+      "name": "Sijia Liu",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Michigan State University"
+    },
+    {
+      "name": "Iacopo Masi",
+      "role": "organizer",
+      "email": "masi@di.uniroma1.it",
+      "affiliation": "Sapienza University of Rome"
+    }
+  ],
+  "topics_zh": [
+    "机器遗忘",
+    "模型编辑",
+    "生成式模型安全",
+    "隐私保护"
+  ],
+  "topics_en": [
+    "machine unlearning",
+    "model editing",
+    "generative model safety",
+    "privacy-preserving AI"
+  ],
+  "summary_zh": "U&ME 第三届关注 trained model 的高效编辑、遗忘、压缩与负责任部署，尤其是大规模生成模型；2026 年配套 Genμ 2.0 多模态身份遗忘挑战，包含 face、speech、concept 三个 track，要求模型遗忘指定身份/概念同时保留相近身份、属性、风格和生成质量。",
+  "summary_en": "The 3rd U&ME workshop focuses on unlearning, model editing, compression, and responsible deployment of trained models, especially large generative models, and hosts the Genμ 2.0 multimodal identity unlearning challenge.",
+  "cfp_url": "https://sites.google.com/view/u-and-me-workshop/call-for-papers",
+  "submission_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/UandME",
+  "important_dates": {
+    "submission_deadline": "2026-07-09",
+    "notification_date": "2026-08-05",
+    "camera_ready": "2026-08-15",
+    "workshop_date": "2026-09-09",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": true,
+    "has_keynote": true,
+    "has_panel": null,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方列表确认标题、半天时长与主联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://sites.google.com/view/u-and-me-workshop/",
+      "accessed_at": "2026-06-26",
+      "note": "官网确认主题、日期、speakers、organizers、challenge news 和联系邮箱。"
+    },
+    {
+      "type": "official_cfp",
+      "url": "https://sites.google.com/view/u-and-me-workshop/call-for-papers",
+      "accessed_at": "2026-06-26",
+      "note": "CFP 页面确认 format、投稿截止、通知和 camera-ready。"
+    },
+    {
+      "type": "challenge_page",
+      "url": "https://iab-iitj.github.io/genmu2026/index.html",
+      "accessed_at": "2026-06-26",
+      "note": "Genμ 2.0 页面确认 challenge tracks、timeline、提交要求、metrics 和 leaderboard。"
+    },
+    {
+      "type": "openreview",
+      "url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/UandME",
+      "accessed_at": "2026-06-26",
+      "note": "OpenReview group 确认投稿入口。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2512.20794",
+      "title": "Investigating Model Editing for Unlearning in Large Language Models",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2512.20794",
+      "pdf_url": "https://arxiv.org/pdf/2512.20794.pdf",
+      "pdf_path": "papers/01-2512.20794/2512.20794.pdf",
+      "metadata_path": "papers/01-2512.20794/paper_metadata.json",
+      "interpretation_path": "papers/01-2512.20794/paper_interpretation.md",
+      "publish_date": "2025-12-23",
+      "citation_count": 4,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“The 3rd Workshop and Challenge on Unlearning and Model Editing (U&ME)”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "The 3rd Workshop and Challenge on Unlearning and Model Editing (U&ME)"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [
+    "activities.has_panel",
+    "Challenge cash prize、daily limit、team limit 未公开。",
+    "Google Forms for track submissions displayed as link pending at capture time。"
+  ],
+  "status": "enriched"
+}

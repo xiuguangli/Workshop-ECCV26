@@ -1,0 +1,258 @@
+{
+  "workshop_id": 67,
+  "title": "Workshop on Embodied Multimodal Reasoning in Physical Environments",
+  "short_name": "EMR",
+  "edition_number": 1,
+  "official_workshop_url": "https://emr-workshop.github.io/",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "full-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Shijie Li",
+      "role": "main organizer",
+      "email": "Li_Shijie@a-star.edu.sg",
+      "affiliation": "A*STAR"
+    },
+    {
+      "name": "Sihao Lin",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Adelaide"
+    },
+    {
+      "name": "Yiming Wang",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Fondazione Bruno Kessler"
+    },
+    {
+      "name": "Wenjing Bian",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Tübingen"
+    },
+    {
+      "name": "Angel Xuan Chang",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Simon Fraser University"
+    },
+    {
+      "name": "Alessio Del Bue",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Generative Bionics"
+    },
+    {
+      "name": "Christian Wolf",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Naver Labs Europe"
+    },
+    {
+      "name": "Federico Tombari",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Google / TU Munich"
+    },
+    {
+      "name": "Jiajun Liu",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "CSIRO"
+    },
+    {
+      "name": "Qi Wu",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Adelaide"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": "2026-07-12",
+    "notification_date": "2026-07-31",
+    "camera_ready": "2026-08-14",
+    "workshop_date": "2026-09-09",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": "<1月",
+  "days_until_deadline": 16,
+  "tracks": [
+    "Full-length papers with proceedings",
+    "Extended abstracts (non-archived)",
+    "VLNVerse Challenge"
+  ],
+  "challenges": [
+    "VLNVerse"
+  ],
+  "challenge_details": [
+    {
+      "challenge_name": "VLNVerse",
+      "challenge_url": "https://emr-workshop.github.io/#challenge",
+      "platform": "CodaBench",
+      "registration_url": "https://www.codabench.org/competitions/17009/",
+      "registration_deadline": null,
+      "submission_deadline": "2026-08-15",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task_definition": "Embodied navigation challenge evaluating physically grounded multimodal reasoning over long horizons.",
+      "tasks": [
+        "Vision-Language Navigation",
+        "Object-Goal Navigation",
+        "Visual-Reference Navigation"
+      ],
+      "dataset": {
+        "name": "VLNVerse",
+        "download_url": "https://github.com/sihaoevery/vlnverse_emr",
+        "size": null,
+        "format": null,
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": null,
+        "evaluation_server_url": "https://www.codabench.org/competitions/17009/",
+        "test_set_availability": "CodaBench leaderboard / hidden evaluation likely; exact split policy not public on workshop page"
+      },
+      "baseline": {
+        "code_url": "https://github.com/sihaoevery/vlnverse_emr",
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": "https://www.codabench.org/competitions/17009/",
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://emr-workshop.github.io/#challenge"
+    }
+  ],
+  "prizes": null,
+  "related_resources": [
+    "https://emr-workshop.github.io/",
+    "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/EMR",
+    "https://github.com/sihaoevery/vlnverse_emr",
+    "https://www.codabench.org/competitions/17009/"
+  ],
+  "papers": [
+    {
+      "paper_id": "2503.15558",
+      "title": "Cosmos-Reason1: From Physical Common Sense To Embodied Reasoning",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2503.15558",
+      "pdf_url": "https://arxiv.org/pdf/2503.15558.pdf",
+      "pdf_path": "papers/01-2503.15558/2503.15558.pdf",
+      "metadata_path": "papers/01-2503.15558/paper_metadata.json",
+      "interpretation_path": "papers/01-2503.15558/paper_interpretation.md",
+      "publish_date": "2025-03-18",
+      "citation_count": 120,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Workshop on Embodied Multimodal Reasoning in Physical Environments”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Workshop on Embodied Multimodal Reasoning in Physical Environments"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "Full-length papers up to 14 pages excluding references; extended abstracts up to 4 pages excluding references; ECCV 2026 template",
+    "review_type": "minimum two reviewers, double-blind policy",
+    "publication_venue": "ECCV 2026 workshop proceedings for full-length accepted papers; extended abstracts are non-archived",
+    "double_blind": true,
+    "supplementary_allowed": null,
+    "arxiv_policy": null
+  },
+  "keynotes": [
+    {
+      "speaker_name": "Andreas Geiger",
+      "affiliation": "University of Tübingen",
+      "talk_title": null,
+      "speaker_homepage": "https://www.cvlibs.net/"
+    },
+    {
+      "speaker_name": "Marc Pollefeys",
+      "affiliation": "ETH Zurich / Microsoft",
+      "talk_title": null,
+      "speaker_homepage": "https://people.inf.ethz.ch/marc.pollefeys/"
+    },
+    {
+      "speaker_name": "Katerina Fragkiadaki",
+      "affiliation": "Carnegie Mellon University",
+      "talk_title": null,
+      "speaker_homepage": "https://www.cs.cmu.edu/~katef/"
+    },
+    {
+      "speaker_name": "Yuke Zhu",
+      "affiliation": "UT Austin / NVIDIA",
+      "talk_title": null,
+      "speaker_homepage": "https://www.cs.utexas.edu/~yukez/"
+    },
+    {
+      "speaker_name": "Ranjay Krishna",
+      "affiliation": "University of Washington / Allen Institute",
+      "talk_title": null,
+      "speaker_homepage": "https://www.ranjaykrishna.com/"
+    },
+    {
+      "speaker_name": "Saining Xie",
+      "affiliation": "New York University",
+      "talk_title": null,
+      "speaker_homepage": "https://www.sainingxie.com/"
+    }
+  ],
+  "previous_editions": [],
+  "participation_feasibility": {
+    "participation_difficulty": "高",
+    "required_compute": "多卡或集群优先",
+    "required_expertise": [
+      "vision-language navigation",
+      "embodied AI",
+      "reinforcement learning / planning",
+      "simulator engineering"
+    ],
+    "data_availability": "公开代码/数据入口已给出，但数据细节需进入 GitHub/CodaBench 复核",
+    "baseline_availability": true,
+    "team_size_recommendation": "3-5 人",
+    "estimated_time_investment": "4-8 周",
+    "registration_required": true,
+    "registration_url": "https://www.codabench.org/competitions/17009/",
+    "deadline_urgency": ">1月",
+    "days_until_deadline": 50,
+    "is_deadline_passed": false
+  },
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方 workshop 列表确认标题、全天时长与联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://emr-workshop.github.io/",
+      "accessed_at": "2026-06-26",
+      "note": "官网确认日期、投稿、challenge、speaker、schedule、组织者、CodaBench 和 GitHub 链接。"
+    },
+    {
+      "type": "openreview",
+      "url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/EMR",
+      "accessed_at": "2026-06-26",
+      "note": "OpenReview group 确认论文投稿入口。"
+    },
+    {
+      "type": "challenge_platform",
+      "url": "https://www.codabench.org/competitions/17009/",
+      "accessed_at": "2026-06-26",
+      "note": "官网链接到 VLNVerse 的 CodaBench 提交平台。"
+    }
+  ],
+  "gaps": [
+    "VLNVerse 的具体评测指标、每日提交次数、队伍人数、数据大小、许可证和奖金信息未在 workshop 首页明确公开。"
+  ],
+  "student_action_items": [
+    "7月12日前提交 full paper；若只做展示型工作，7月24日前提交 extended abstract。",
+    "尽快打开 CodaBench 17009 和 GitHub 代码，确认 VLNVerse 数据下载、环境配置、submission 格式和 leaderboard 规则。",
+    "优先组建导航/多模态/工程三类角色，先跑通 baseline，再考虑跨任务统一策略。"
+  ],
+  "last_updated": "2026-06-26"
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "paper_id": "2208.11388",
+    "title": "WiCV 2022: The Tenth Women In Computer Vision Workshop",
+    "source_type": "related_representative",
+    "paper_url": "https://arxiv.org/abs/2208.11388",
+    "pdf_url": "https://arxiv.org/pdf/2208.11388.pdf",
+    "pdf_path": "papers/01-2208.11388/2208.11388.pdf",
+    "metadata_path": "papers/01-2208.11388/paper_metadata.json",
+    "interpretation_path": "papers/01-2208.11388/paper_interpretation.md",
+    "publish_date": "2022-08-24",
+    "citation_count": 2,
+    "evidence_status": "full_text_available",
+    "selection_reason_zh": "这篇论文与 workshop“Women in Computer Vision”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+    "query_used": "Women in Computer Vision"
+  }
+]

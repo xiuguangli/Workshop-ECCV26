@@ -1,0 +1,161 @@
+{
+  "workshop_id": 75,
+  "title": "Wearables AI Workshop: Towards Building Real-time Multimodal Contextual Assistants",
+  "short_name": "Wearables AI Workshop",
+  "edition_number": 1,
+  "official_workshop_url": "https://wearable-ai-workshop.github.io/",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "half-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Seungwhan Moon",
+      "role": "main organizer",
+      "email": "shanemoon@meta.com",
+      "affiliation": "Meta"
+    },
+    {
+      "name": "Raffay Hamid",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Meta"
+    },
+    {
+      "name": "Alessandro Suglia",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Meta"
+    },
+    {
+      "name": "Zsolt Kira",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Georgia Tech"
+    },
+    {
+      "name": "Pascale Fung",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "HKUST"
+    },
+    {
+      "name": "Mubarak Shah",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "UCF"
+    },
+    {
+      "name": "Tuyen Tran",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Meta"
+    },
+    {
+      "name": "Maxim Arap",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Meta"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": "2026-07-26",
+    "notification_date": "2026-08-08",
+    "camera_ready": "2026-08-15",
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": "可参赛",
+  "days_until_deadline": 29,
+  "tracks": [
+    "Main Paper Track",
+    "Wearable AI Grand Challenge"
+  ],
+  "challenges": [
+    "Wearable AI Grand Challenge"
+  ],
+  "challenge_details": [
+    {
+      "challenge_name": "Wearable AI Grand Challenge",
+      "description": "Challenge focusing on proactive AI assistants and streaming multi-turn dialog utilizing long-duration egocentric video and conversation data.",
+      "dataset": "Wearable AI Dataset (available via Hugging Face facebook/wearable-ai)",
+      "submission_deadline": "2026-08-07",
+      "evaluation_rules": "Evaluated on proactive intervention accuracy and streaming dialogue quality.",
+      "prizes": {
+        "total_amount": "TBD"
+      },
+      "is_deadline_passed": false
+    }
+  ],
+  "prizes": "TBD",
+  "related_resources": [
+    "https://wearable-ai-workshop.github.io/",
+    "https://huggingface.co/datasets/facebook/wearable-ai"
+  ],
+  "papers": [
+    {
+      "paper_id": "2412.12681",
+      "title": "Everyday AR through AI-in-the-Loop",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2412.12681",
+      "pdf_url": "https://arxiv.org/pdf/2412.12681.pdf",
+      "pdf_path": "papers/01-2412.12681/2412.12681.pdf",
+      "metadata_path": "papers/01-2412.12681/paper_metadata.json",
+      "interpretation_path": "papers/01-2412.12681/paper_interpretation.md",
+      "publish_date": "2024-12-17",
+      "citation_count": 10,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Wearables AI Workshop: Towards Building Real-time Multimodal Contextual Assistants”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Wearables AI Workshop: Towards Building Real-time Multimodal Contextual Assistants"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "ECCV format, up to 14 pages",
+    "review_type": "peer review",
+    "publication_venue": "ECCV 2026 workshop proceedings",
+    "double_blind": true,
+    "supplementary_allowed": true,
+    "arxiv_policy": true
+  },
+  "keynotes": [],
+  "previous_editions": [],
+  "participation_feasibility": {
+    "participation_difficulty": "高",
+    "required_compute": "单卡到多卡",
+    "required_expertise": [
+      "egocentric vision",
+      "multimodal large language models (MLLM)",
+      "proactive dialogue systems",
+      "streaming evaluation"
+    ],
+    "data_availability": "公开",
+    "baseline_availability": "提供 baseline 模型与 dataloaders",
+    "team_size_recommendation": "1-3 人",
+    "estimated_time_investment": "3-4 周",
+    "registration_required": true,
+    "registration_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/WearableAI",
+    "deadline_urgency": "可参赛",
+    "days_until_deadline": 29,
+    "is_deadline_passed": false
+  },
+  "student_action_items": [
+    "在 7月26日前通过 OpenReview 提交第一视角视频理解与实时多模态交互智能助手相关的学术论文",
+    "在 8月7日前提交 Wearable AI 挑战赛的验证集结果"
+  ],
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://wearable-ai-workshop.github.io/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "gaps": [],
+  "last_updated": "2026-06-26"
+}

@@ -1,0 +1,121 @@
+{
+  "paper_id": "2511.07222",
+  "title": "Omni-View: Unlocking How Generation Facilitates Understanding in Unified 3D Model based on Multiview images",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2511.07222",
+  "pdf_url": "https://arxiv.org/pdf/2511.07222.pdf",
+  "pdf_path": "papers/01-2511.07222/2511.07222.pdf",
+  "metadata_path": "papers/01-2511.07222/paper_metadata.json",
+  "interpretation_path": "papers/01-2511.07222/paper_interpretation.md",
+  "publish_date": "2025-11-10",
+  "citation_count": 12,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Scalable 3D Scene Generation and 3D Geometric Scene Understanding”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Scalable 3D Scene Generation and 3D Geometric Scene Understanding",
+  "authors": [
+    {
+      "name": "JiaKui Hu",
+      "affiliations": [
+        "Peking University",
+        "Alibaba International Digital Commerce Group"
+      ]
+    },
+    {
+      "name": "Shanshan Zhao",
+      "affiliations": [
+        "Alibaba International Digital Commerce Group"
+      ]
+    },
+    {
+      "name": "Qing-Guo Chen",
+      "affiliations": [
+        "Alibaba International Digital Commerce Group"
+      ]
+    },
+    {
+      "name": "Xuerui Qiu",
+      "affiliations": [
+        "CASIA"
+      ]
+    },
+    {
+      "name": "Jialun Liu",
+      "affiliations": [
+        "TeleAI"
+      ]
+    },
+    {
+      "name": "Zhao Xu",
+      "affiliations": [
+        "Alibaba International Digital Commerce Group"
+      ]
+    },
+    {
+      "name": "Weihua Luo",
+      "affiliations": [
+        "Alibaba International Digital Commerce Group"
+      ]
+    },
+    {
+      "name": "Kaifu Zhang",
+      "affiliations": [
+        "Alibaba International Digital Commerce Group"
+      ]
+    },
+    {
+      "name": "Yanye Lu",
+      "affiliations": [
+        "Peking University"
+      ]
+    }
+  ],
+  "abstract": "This paper presents Omni-View, which extends the unified multimodal understanding and generation to 3D scenes based on multiview images, exploring the principle that \"generation facilitates understanding\". Consisting of understanding model, texture module, and geometry module, Omni-View jointly models scene understanding, novel view synthesis, and geometry estimation, enabling synergistic interaction between 3D scene understanding and generation tasks. By design, it leverages the spatiotemporal modeling capabilities of its texture module responsible for appearance synthesis, alongside the explicit geometric constraints provided by its dedicated geometry module, thereby enriching the model's holistic understanding of 3D scenes. Trained with a two-stage strategy, Omni-View achieves a state-of-the-art score of 55.4 on the VSI-Bench benchmark, outperforming existing specialized 3D understanding models, while simultaneously delivering strong performance in both novel view synthesis and 3D scene generation.",
+  "tldr": "[research paper] Omni-View introduces a dual-module architecture that decouples 3D scene generation into texture and geometry branches, enabling generation to actively enhance understanding through spatiotemporal and geometric modeling. The two-stage training strategy first leverages generation (via autoregressive novel view synthesis and depth estimation) to improve 3D spatial reasoning and relative distance judgment, then refines generation via RGB-Depth-Pose joint optimization, achieving state-of-the-art performance on VSI-Bench (55.4) and outperforming existing 3D understanding models in spatial reasoning and novel view synthesis.",
+  "categories": [
+    "cs.CV"
+  ],
+  "keywords": [
+    "generation facilitates understanding",
+    "dual-pathway 3D generation",
+    "spatiotemporal modeling",
+    "geometry estimation",
+    "novel view synthesis"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 11696,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces Omni-View, a novel dual-pathway unified model that leverages geometry estimation and novel view synthesis to enhance 3D scene understanding by explicitly enabling generation-to-understanding feedback through a split texture-geometry generation architecture, addressing the underexplored potential of generation in improving 3D understanding.",
+      "token_count": 1159
+    },
+    {
+      "name": "Related work",
+      "tldr": "This paper addresses the lack of a unified 3D scene understanding and generation model by proposing a framework where generation enhances understanding, filling a critical gap in the academic landscape beyond existing 2D-unified and 3D-input-dependent approaches.",
+      "token_count": 678
+    },
+    {
+      "name": "Method",
+      "tldr": "Omni-View proposes a two-stage generative architecture that integrates an understanding model for 3D scene comprehension with a generation model comprising texture and geometry modules, where the generative capabilities are leveraged to enhance scene understanding by jointly synthesizing novel views and refining geometric and semantic features through flow matching and camera pose estimation.",
+      "token_count": 2147
+    },
+    {
+      "name": "Experience",
+      "tldr": "The section details the experimental setup and main comparisons of Omni-View against state-of-the-art 2D/3D vision models in 3D scene understanding, demonstrating its superior performance without relying on explicit 3D inputs or data memorization.",
+      "token_count": 6176
+    },
+    {
+      "name": "Conclusion",
+      "tldr": "Omni-View presents a unified 3D scene understanding and generation model that achieves performance comparable to specialized models, enabling advances in spatial reasoning and downstream applications while highlighting limitations in grounding and long-range generation that require future improvement.",
+      "token_count": 346
+    },
+    {
+      "name": "Appendix A Qualitative results.",
+      "tldr": "Omni-View achieves effective 3D scene understanding and spatial reasoning, with strong performance in NVS from single view under moderate angle changes, though inter-frame consistency degrades significantly when angles change greatly, as evidenced by inconsistencies in object placement between View-20 and View-24 in the bad case sample.",
+      "token_count": 807
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

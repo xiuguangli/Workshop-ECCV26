@@ -1,0 +1,17 @@
+[
+  {
+    "paper_id": "2603.16816",
+    "title": "WildDepth: A Multimodal Dataset for 3D Wildlife Perception and Depth Estimation",
+    "source_type": "related_representative",
+    "paper_url": "https://arxiv.org/abs/2603.16816",
+    "pdf_url": "https://arxiv.org/pdf/2603.16816.pdf",
+    "pdf_path": "papers/01-2603.16816/2603.16816.pdf",
+    "metadata_path": "papers/01-2603.16816/paper_metadata.json",
+    "interpretation_path": "papers/01-2603.16816/paper_interpretation.md",
+    "publish_date": "2026-03-17",
+    "citation_count": null,
+    "evidence_status": "full_text_available",
+    "selection_reason_zh": "这篇论文与 workshop“Wild3D: 3D Modeling, Reconstruction, and Generation in the Wild”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+    "query_used": "Wild3D: 3D Modeling, Reconstruction, and Generation in the Wild"
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "paper_id": "2504.04170",
+  "title": "Digital Gene: Learning about the Physical World through Analytic Concepts",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2504.04170",
+  "pdf_url": "https://arxiv.org/pdf/2504.04170.pdf",
+  "pdf_path": "papers/01-2504.04170/2504.04170.pdf",
+  "metadata_path": "papers/01-2504.04170/paper_metadata.json",
+  "interpretation_path": "papers/01-2504.04170/paper_interpretation.md",
+  "publish_date": "2025-04-05",
+  "citation_count": 1,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Physical AI: Understanding and Building the Physical World”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Physical AI: Understanding and Building the Physical World",
+  "authors": [
+    {
+      "name": "Jianhua Sun",
+      "affiliations": [
+        "Shanghai Jiao Tong University",
+        "Shanghai Innovation Institute"
+      ]
+    },
+    {
+      "name": "Cewu Lu",
+      "affiliations": [
+        "Shanghai Jiao Tong University",
+        "Shanghai Innovation Institute"
+      ]
+    }
+  ],
+  "abstract": "Reviewing the progress in artificial intelligence over the past decade, various significant advances (e.g. object detection, image generation, large language models) have enabled AI systems to produce more semantically meaningful outputs and achieve widespread adoption in internet scenarios. Nevertheless, AI systems still struggle when it comes to understanding and interacting with the physical world. This reveals an important issue: relying solely on semantic-level concepts learned from internet data (e.g. texts, images) to understand the physical world is far from sufficient -- machine intelligence currently lacks an effective way to learn about the physical world. This research introduces the idea of analytic concept -- representing the concepts related to the physical world through programs of mathematical procedures, providing machine intelligence a portal to perceive, reason about, and interact with the physical world. Except for detailing the design philosophy and providing guidelines for the application of analytic concepts, this research also introduce about the infrastructure that has been built around analytic concepts. I aim for my research to contribute to addressing these questions: What is a proper abstraction of general concepts in the physical world for machine intelligence? How to systematically integrate structured priors with neural networks to constrain AI systems to comply with physical laws?",
+  "tldr": "[research paper] The paper proposes 'analytic concepts'—programmatic, mathematically defined representations of physical world phenomena (e.g., geometry, kinematics, affordance)—to bridge the gap between semantic AI and physical world understanding. Unlike data-driven models that learn only semantic embeddings, analytic concepts embed physical laws and structured priors directly into AI systems via mathematical procedures, enabling rigorous reasoning, generalization across physical scenarios, and strict compliance with physical laws. This approach enhances controllability, interpretability, and few-shot performance in physical world tasks by grounding AI reasoning in formal, compositional models of reality.",
+  "categories": [
+    "cs.AI",
+    "cs.CV",
+    "cs.RO"
+  ],
+  "keywords": [
+    "analytic concepts",
+    "physical world modeling",
+    "programmatic abstraction",
+    "structured priors",
+    "compositional reasoning"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 4921,
+  "sections": [
+    {
+      "name": "Background: AI in Physical World Applications",
+      "tldr": "This paper positions itself at the intersection of AI generalization and physical world control, addressing the critical gap between semantic understanding in current AI systems and their ability to reliably perceive, reason about, and interact with the physical world under strict safety and compliance constraints.",
+      "token_count": 618
+    },
+    {
+      "name": "Motivation and Significance of Analytic Concepts",
+      "tldr": "This section argues that current multi-modal large language models fail to align semantic understanding with physical reality, and proposes analytic concepts—programmatic, mathematically grounded representations of physical world concepts—as a solution to enable AI with physical-world generalization, controllability, and adherence to physical laws.",
+      "token_count": 1210
+    },
+    {
+      "name": "Analytic Concepts: Philosophy and Techniques",
+      "tldr": "This section establishes a philosophy and methodology for developing analytic concepts by representing physical world objects and their properties through parameterized classes in programming, enabling computational tractability, hierarchical abstraction, and efficient modeling of geometric and functional relationships for machine perception and interaction.",
+      "token_count": 2361
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

@@ -1,0 +1,92 @@
+{
+  "id": 13,
+  "slug": "3rd-workshop-on-fairness-and-ethics-in-ai-facing-the-challenge-through-model-debiasing-failed",
+  "title": "3rd Workshop on Fairness and Ethics in AI: Facing the ChalLEnge through Model Debiasing (FAILED)",
+  "short_name": "FAILED",
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": null,
+  "main_organizer": "Vito Paolo Pastore",
+  "main_contact_email": "vito.paolo.pastore@unige.it",
+  "organizers": [
+    {
+      "name": "Vito Paolo Pastore",
+      "role": "main organizer",
+      "email": "vito.paolo.pastore@unige.it",
+      "affiliation": "University of Genoa"
+    }
+  ],
+  "topics_zh": [
+    "公平性",
+    "AI伦理"
+  ],
+  "topics_en": [
+    "fair machine learning",
+    "ai ethics"
+  ],
+  "summary_zh": "3rd FAILED 研讨会关注 AI 中的公平性与伦理问题，重点讨论如何通过模型去偏差 (Debiasing) 减少社会偏见 and 透明度问题。该研讨会投稿通道已于 2026-06-24 截止。",
+  "summary_en": "This workshop centers on fair machine learning, ai ethics in the context of \"3rd Workshop on Fairness and Ethics in AI: Facing the ChalLEnge through Model Debiasing (FAILED)\". The ECCV 2026 official workshops page currently confirms it as a half-day event. This workspace also adds openly downloadable representative papers because many official accepted-paper lists are not yet public.",
+  "cfp_url": null,
+  "submission_url": null,
+  "important_dates": {
+    "submission_deadline": null,
+    "notification_date": null,
+    "camera_ready": null,
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": false,
+    "has_keynote": true,
+    "has_panel": true,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2205.04221",
+      "title": "The Forgotten Margins of AI Ethics",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2205.04221",
+      "pdf_url": "https://arxiv.org/pdf/2205.04221.pdf",
+      "pdf_path": "papers/01-2205.04221/2205.04221.pdf",
+      "metadata_path": "papers/01-2205.04221/paper_metadata.json",
+      "interpretation_path": "papers/01-2205.04221/paper_interpretation.md",
+      "publish_date": "2022-05-09",
+      "citation_count": 137,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“3rd Workshop on Fairness and Ethics in AI: Facing the ChalLEnge through Model Debiasing (FAILED)”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "3rd Workshop on Fairness and Ethics in AI: Facing the ChalLEnge through Model Debiasing (FAILED)"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [
+    "official_workshop_url",
+    "cfp_url",
+    "submission_url",
+    "important_dates.submission_deadline",
+    "important_dates.notification_date",
+    "important_dates.camera_ready"
+  ],
+  "status": "partially_enriched"
+}

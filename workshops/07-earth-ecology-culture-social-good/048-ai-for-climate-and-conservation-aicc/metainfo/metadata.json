@@ -1,0 +1,95 @@
+{
+  "id": 48,
+  "slug": "ai-for-climate-and-conservation-aicc",
+  "title": "AI for Climate and Conservation (AICC)",
+  "short_name": "AICC",
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "full-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://sites.google.com/g.harvard.edu/aicc2eccv26/",
+  "main_organizer": "Aleksis Pirinen",
+  "main_contact_email": "aleksis.pirinen@ri.se",
+  "organizers": [
+    {
+      "name": "Aleksis Pirinen",
+      "role": "main organizer",
+      "email": "aleksis.pirinen@ri.se",
+      "affiliation": "RISE Research Institutes of Sweden"
+    }
+  ],
+  "topics_zh": [
+    "气候人工智能",
+    "生态保护技术"
+  ],
+  "topics_en": [
+    "climate ai",
+    "conservation technology"
+  ],
+  "summary_zh": "2nd AICC 研讨会探讨AI与计算机视觉如何应对气候变化与生态保护，涵盖陆地和海洋环境监测、物种跟踪以及极端天气影响评估。学术论文投稿截止日期为 2026-08-07。",
+  "summary_en": "This workshop centers on climate ai, conservation technology in the context of \"AI for Climate and Conservation (AICC)\". The ECCV 2026 official workshops page currently confirms it as a full-day event. This workspace also adds openly downloadable representative papers because many official accepted-paper lists are not yet public.",
+  "cfp_url": "https://sites.google.com/g.harvard.edu/aicc2eccv26/",
+  "submission_url": null,
+  "important_dates": {
+    "submission_deadline": "2026-08-07",
+    "notification_date": null,
+    "camera_ready": null,
+    "workshop_date": "2026-09-09",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": false,
+    "has_keynote": false,
+    "has_panel": false,
+    "has_schedule": false
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://sites.google.com/g.harvard.edu/aicc2eccv26/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2407.05210",
+      "title": "Leveraging AI for Climate Resilience in Africa: Challenges, Opportunities, and the Need for Collaboration",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2407.05210",
+      "pdf_url": "https://arxiv.org/pdf/2407.05210.pdf",
+      "pdf_path": "papers/01-2407.05210/2407.05210.pdf",
+      "metadata_path": "papers/01-2407.05210/paper_metadata.json",
+      "interpretation_path": "papers/01-2407.05210/paper_interpretation.md",
+      "publish_date": "2024-04-24",
+      "citation_count": 5,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“AI for Climate and Conservation (AICC)”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "AI for Climate and Conservation (AICC)"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [
+    "submission_url",
+    "important_dates.notification_date",
+    "important_dates.camera_ready"
+  ],
+  "status": "partially_enriched"
+}

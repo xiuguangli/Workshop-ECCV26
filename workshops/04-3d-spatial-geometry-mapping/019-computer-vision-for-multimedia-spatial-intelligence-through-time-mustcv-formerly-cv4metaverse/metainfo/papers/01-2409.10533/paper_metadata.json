@@ -1,0 +1,72 @@
+{
+  "paper_id": "2409.10533",
+  "title": "Ethical Challenges in Computer Vision: Ensuring Privacy and Mitigating Bias in Publicly Available Datasets",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2409.10533",
+  "pdf_url": "https://arxiv.org/pdf/2409.10533.pdf",
+  "pdf_path": "papers/01-2409.10533/2409.10533.pdf",
+  "metadata_path": "papers/01-2409.10533/paper_metadata.json",
+  "interpretation_path": "papers/01-2409.10533/paper_interpretation.md",
+  "publish_date": "2024-08-31",
+  "citation_count": 2,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Computer Vision for MUltimedia Spatial intelligence through Time (MUSTCV, formerly CV4Metaverse)”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Computer Vision for MUltimedia Spatial intelligence through Time (MUSTCV, formerly CV4Metaverse)",
+  "authors": [
+    {
+      "name": "Ghalib Ahmed Tahir",
+      "affiliations": [
+        "University Malaya",
+        "Kuala Lumpur",
+        "Federal",
+        "Malaysia"
+      ]
+    }
+  ],
+  "abstract": "This paper aims to shed light on the ethical problems of creating and deploying computer vision tech, particularly in using publicly available datasets. Due to the rapid growth of machine learning and artificial intelligence, computer vision has become a vital tool in many industries, including medical care, security systems, and trade. However, extensive use of visual data that is often collected without consent due to an informed discussion of its ramifications raises significant concerns about privacy and bias. The paper also examines these issues by analyzing popular datasets such as COCO, LFW, ImageNet, CelebA, PASCAL VOC, etc., that are usually used for training computer vision models. We offer a comprehensive ethical framework that addresses these challenges regarding the protection of individual rights, minimization of bias as well as openness and responsibility. We aim to encourage AI development that will take into account societal values as well as ethical standards to avoid any public harm.",
+  "tldr": "[ethical survey / policy analysis] This paper analyzes ethical risks in publicly available computer vision datasets, focusing on privacy violations from re-identification and systemic bias in demographic representation. It introduces a structured ethical framework grounded in informed consent, anonymization efficacy, and bias mitigation through metrics like Disparate Impact and fairness metrics (e.g., Demographic Parity), while highlighting real-world harms such as racial misidentification in facial recognition systems due to underrepresentation of dark-skinned individuals in training data.",
+  "categories": [
+    "cs.CV",
+    "cs.CR",
+    "cs.CY"
+  ],
+  "keywords": [
+    "anonymization effectiveness",
+    "re-identification risk",
+    "disparate impact ratio",
+    "informed consent in data collection",
+    "bias in facial recognition datasets"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 7255,
+  "sections": [
+    {
+      "name": "I Introduction",
+      "tldr": "This paper introduces a novel framework for designing ethical computer vision datasets by integrating privacy protection, bias mitigation, and transparency through regulated informed consent and risk quantification, addressing the critical problem of unethically sourced data that perpetuates privacy violations and societal bias.",
+      "token_count": 644
+    },
+    {
+      "name": "II Ethical Principles in Computer Vision",
+      "tldr": "Computer vision technologies must uphold human dignity and privacy through informed consent, effective anonymization, transparency, and bias prevention to ensure fairness and avoid perpetuating societal inequities.",
+      "token_count": 1108
+    },
+    {
+      "name": "III Case Studies of Publicly Available Datasets: Ethical Considerations",
+      "tldr": "This section examines major ethical concerns—such as privacy violations, bias, and lack of consent—in publicly available computer vision datasets like COCO, LFW, ImageNet, and CelebA, and recommends anonymization, bias auditing, and regular ethical reviews to ensure responsible AI development.",
+      "token_count": 1070
+    },
+    {
+      "name": "IV Proposed Ethical Framework for Computer Vision Dataset Development",
+      "tldr": "This section proposes an ethical framework for computer vision dataset development that prioritizes informed consent and anonymization, bias detection and mitigation, and sensitive content filtering to ensure fairness, privacy, and social responsibility.",
+      "token_count": 1538
+    },
+    {
+      "name": "V Conclusion",
+      "tldr": "This section presents a comprehensive ethical framework for computer vision dataset development to ensure human dignity, privacy, bias mitigation, and transparency, emphasizing that ethical responsibility is both a technical necessity and a moral obligation in AI development.",
+      "token_count": 250
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

@@ -1,0 +1,366 @@
+{
+  "workshop_id": 89,
+  "title": "Force-Grounded, Cross-View Articulated Manipulation",
+  "short_name": "HOI",
+  "edition_number": 1,
+  "official_workshop_url": "https://timengelbracht.github.io/Hoi-Dataset-Website/workshop.html",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "half-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Zuria Bauer",
+      "role": "organizer",
+      "email": "zbauer@ethz.ch",
+      "affiliation": "ETH Zurich"
+    },
+    {
+      "name": "Tim Engelbracht",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "ETH Zurich"
+    },
+    {
+      "name": "René Zurbrügg",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "ETH Zurich"
+    },
+    {
+      "name": "Martin Büchner",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Freiburg"
+    },
+    {
+      "name": "Gülhan Sikaroglu",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Bonn"
+    },
+    {
+      "name": "Tifanny Portela",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "ETH Zurich"
+    },
+    {
+      "name": "Abhinav Valada",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Freiburg"
+    },
+    {
+      "name": "Stefan Leutenegger",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "ETH Zurich"
+    },
+    {
+      "name": "Marco Hutter",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "ETH Zurich & RAI"
+    },
+    {
+      "name": "James Fort",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Meta"
+    },
+    {
+      "name": "Mingfei Yan",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Meta"
+    },
+    {
+      "name": "Jakob Engel",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Meta"
+    },
+    {
+      "name": "Marc Pollefeys",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "ETH / Microsoft"
+    },
+    {
+      "name": "Hermann Blum",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Bonn"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": "2026-08-01",
+    "notification_date": "2026-08-07",
+    "camera_ready": "2026-08-15",
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": ">1月",
+  "days_until_deadline": 36,
+  "tracks": [
+    "Full-length papers",
+    "Extended abstracts",
+    "T1 Cross-View Articulation Estimation",
+    "T2 Force Estimation"
+  ],
+  "challenges": [
+    {
+      "challenge_name": "Hoi! Cross-View Articulation Estimation",
+      "challenge_url": "https://timengelbracht.github.io/Hoi-Dataset-Website/workshop.html#challenge",
+      "platform": "Official Hoi! challenge website",
+      "registration_url": "https://timengelbracht.github.io/Hoi-Dataset-Website/workshop.html#challenge",
+      "registration_deadline": null,
+      "submission_deadline": "2026-08-21",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Estimate parameters governing manipulation of articulated object parts across embodiment viewpoints.",
+      "input": "Any Hoi! video stream excluding depth or poses.",
+      "output": "Revolute/prismatic class, motion axis, and articulation limits.",
+      "dataset": {
+        "name": "Hoi! dataset",
+        "download_url": "https://timengelbracht.github.io/Hoi-Dataset-Website/",
+        "size": "3,048 sequences; 381 articulated objects; 38 indoor environments; four embodiments",
+        "format": "synchronized visual, force and tactile streams",
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": [
+          "revolute/prismatic classification",
+          "motion axis estimation",
+          "articulation limits estimation"
+        ],
+        "evaluation_server_url": null,
+        "test_set_availability": "organizer evaluation"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": "https://arxiv.org/abs/2512.04884",
+        "performance": null
+      },
+      "leaderboard_url": null,
+      "prizes": {
+        "has_prize": true,
+        "total_amount": null,
+        "breakdown": "Prize eligibility requires reproducible code and open-source release commitment."
+      },
+      "rules_url": "https://timengelbracht.github.io/Hoi-Dataset-Website/workshop.html#challenge"
+    },
+    {
+      "challenge_name": "Hoi! Force Estimation",
+      "challenge_url": "https://timengelbracht.github.io/Hoi-Dataset-Website/workshop.html#challenge",
+      "platform": "Official Hoi! challenge website",
+      "registration_url": "https://timengelbracht.github.io/Hoi-Dataset-Website/workshop.html#challenge",
+      "registration_deadline": null,
+      "submission_deadline": "2026-08-21",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Estimate contact forces from video alone during articulated object interaction.",
+      "input": "Egocentric interaction video.",
+      "output": "Estimated interaction force over the demonstrated interaction.",
+      "dataset": {
+        "name": "Hoi! dataset",
+        "download_url": "https://timengelbracht.github.io/Hoi-Dataset-Website/",
+        "size": "3,048 sequences; 381 articulated objects; 38 indoor environments; four embodiments",
+        "format": "synchronized visual, force and tactile streams",
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": [
+          "RMSE of estimated interaction force"
+        ],
+        "evaluation_server_url": null,
+        "test_set_availability": "organizer evaluation"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": "https://arxiv.org/abs/2512.04884",
+        "performance": null
+      },
+      "leaderboard_url": null,
+      "prizes": {
+        "has_prize": true,
+        "total_amount": null,
+        "breakdown": "Prize eligibility requires reproducible code and open-source release commitment."
+      },
+      "rules_url": "https://timengelbracht.github.io/Hoi-Dataset-Website/workshop.html#challenge"
+    }
+  ],
+  "challenge_details": [
+    {
+      "challenge_name": "Hoi! Cross-View Articulation Estimation",
+      "challenge_url": "https://timengelbracht.github.io/Hoi-Dataset-Website/workshop.html#challenge",
+      "platform": "Official Hoi! challenge website",
+      "registration_url": "https://timengelbracht.github.io/Hoi-Dataset-Website/workshop.html#challenge",
+      "registration_deadline": null,
+      "submission_deadline": "2026-08-21",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Estimate parameters governing manipulation of articulated object parts across embodiment viewpoints.",
+      "input": "Any Hoi! video stream excluding depth or poses.",
+      "output": "Revolute/prismatic class, motion axis, and articulation limits.",
+      "dataset": {
+        "name": "Hoi! dataset",
+        "download_url": "https://timengelbracht.github.io/Hoi-Dataset-Website/",
+        "size": "3,048 sequences; 381 articulated objects; 38 indoor environments; four embodiments",
+        "format": "synchronized visual, force and tactile streams",
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": [
+          "revolute/prismatic classification",
+          "motion axis estimation",
+          "articulation limits estimation"
+        ],
+        "evaluation_server_url": null,
+        "test_set_availability": "organizer evaluation"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": "https://arxiv.org/abs/2512.04884",
+        "performance": null
+      },
+      "leaderboard_url": null,
+      "prizes": {
+        "has_prize": true,
+        "total_amount": null,
+        "breakdown": "Prize eligibility requires reproducible code and open-source release commitment."
+      },
+      "rules_url": "https://timengelbracht.github.io/Hoi-Dataset-Website/workshop.html#challenge"
+    },
+    {
+      "challenge_name": "Hoi! Force Estimation",
+      "challenge_url": "https://timengelbracht.github.io/Hoi-Dataset-Website/workshop.html#challenge",
+      "platform": "Official Hoi! challenge website",
+      "registration_url": "https://timengelbracht.github.io/Hoi-Dataset-Website/workshop.html#challenge",
+      "registration_deadline": null,
+      "submission_deadline": "2026-08-21",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Estimate contact forces from video alone during articulated object interaction.",
+      "input": "Egocentric interaction video.",
+      "output": "Estimated interaction force over the demonstrated interaction.",
+      "dataset": {
+        "name": "Hoi! dataset",
+        "download_url": "https://timengelbracht.github.io/Hoi-Dataset-Website/",
+        "size": "3,048 sequences; 381 articulated objects; 38 indoor environments; four embodiments",
+        "format": "synchronized visual, force and tactile streams",
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": [
+          "RMSE of estimated interaction force"
+        ],
+        "evaluation_server_url": null,
+        "test_set_availability": "organizer evaluation"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": "https://arxiv.org/abs/2512.04884",
+        "performance": null
+      },
+      "leaderboard_url": null,
+      "prizes": {
+        "has_prize": true,
+        "total_amount": null,
+        "breakdown": "Prize eligibility requires reproducible code and open-source release commitment."
+      },
+      "rules_url": "https://timengelbracht.github.io/Hoi-Dataset-Website/workshop.html#challenge"
+    }
+  ],
+  "prizes": "Challenge prize eligibility is stated, but amount/breakdown is not public.",
+  "related_resources": [
+    "https://timengelbracht.github.io/Hoi-Dataset-Website/workshop.html",
+    "https://timengelbracht.github.io/Hoi-Dataset-Website/",
+    "https://arxiv.org/abs/2512.04884",
+    "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/HOI"
+  ],
+  "papers": [
+    {
+      "paper_id": "2512.04884",
+      "title": "Hoi! -- A Multimodal Dataset for Force-Grounded, Cross-View Articulated Manipulation",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2512.04884",
+      "pdf_url": "https://arxiv.org/pdf/2512.04884.pdf",
+      "pdf_path": "papers/01-2512.04884/2512.04884.pdf",
+      "metadata_path": "papers/01-2512.04884/paper_metadata.json",
+      "interpretation_path": "papers/01-2512.04884/paper_interpretation.md",
+      "publish_date": "2025-12-04",
+      "citation_count": 4,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Force-Grounded, Cross-View Articulated Manipulation”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Force-Grounded, Cross-View Articulated Manipulation"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "Full papers up to 8 content pages plus references; extended abstracts up to 4 content pages plus references; ECCV 2026 format.",
+    "review_type": "double-blind review",
+    "publication_venue": "Accepted full-length papers included in workshop proceedings; extended abstracts non-archival",
+    "double_blind": true,
+    "supplementary_allowed": null,
+    "arxiv_policy": null
+  },
+  "keynotes": [],
+  "previous_editions": [],
+  "previous_winners": [],
+  "previous_top_scores": [],
+  "trend_analysis": null,
+  "participation_feasibility": {
+    "participation_difficulty": "高",
+    "required_compute": "多卡优先；需要视频/3D/机器人操作建模",
+    "required_expertise": [
+      "robot learning",
+      "egocentric video",
+      "force/tactile sensing",
+      "articulated object estimation"
+    ],
+    "data_availability": "Hoi! dataset public site; evaluation submission details still sparse",
+    "baseline_availability": null,
+    "team_size_recommendation": "3-5 人",
+    "estimated_time_investment": "5-8 周",
+    "registration_required": true,
+    "registration_url": "https://timengelbracht.github.io/Hoi-Dataset-Website/workshop.html#challenge",
+    "deadline_urgency": ">1月",
+    "days_until_deadline": 56,
+    "is_deadline_passed": false
+  },
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方列表确认标题、半天时长与主联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://timengelbracht.github.io/Hoi-Dataset-Website/workshop.html",
+      "accessed_at": "2026-06-26",
+      "note": "官网确认主题、日期、CFP、challenge、schedule、organizers 和 OpenReview。"
+    },
+    {
+      "type": "openreview",
+      "url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/HOI",
+      "accessed_at": "2026-06-26",
+      "note": "OpenReview group 和 submission invitation 确认投稿入口及截止时间。"
+    }
+  ],
+  "gaps": [
+    "Challenge registration/evaluation server/leaderboard、cash prize amount、daily limit、team size、dataset license 未公开。",
+    "Invited speakers names are still TBD."
+  ],
+  "student_action_items": [
+    "先读 Hoi! paper 和数据网站，确认四种 embodiment 与 force/tactile stream 格式。",
+    "按 T1/T2 选一个赛道，优先建立可复现实验 pipeline；prize 需要开源代码。"
+  ],
+  "last_verified_at": "2026-06-26",
+  "evidence_note": "Only public and verifiable information clearly tied to ECCV 2026 was recorded; uncertain fields remain null."
+}

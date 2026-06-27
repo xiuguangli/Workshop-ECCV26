@@ -1,0 +1,17 @@
+[
+  {
+    "paper_id": "2301.02211",
+    "title": "Teaching Computer Vision for Ecology",
+    "source_type": "related_representative",
+    "paper_url": "https://arxiv.org/abs/2301.02211",
+    "pdf_url": "https://arxiv.org/pdf/2301.02211.pdf",
+    "pdf_path": "papers/01-2301.02211/2301.02211.pdf",
+    "metadata_path": "papers/01-2301.02211/paper_metadata.json",
+    "interpretation_path": "papers/01-2301.02211/paper_interpretation.md",
+    "publish_date": "2023-01-05",
+    "citation_count": 4,
+    "evidence_status": "full_text_available",
+    "selection_reason_zh": "这篇论文与 workshop“3rd Workshop on Computer Vision for Ecology”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+    "query_used": "3rd Workshop on Computer Vision for Ecology"
+  }
+]

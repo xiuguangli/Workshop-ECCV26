@@ -1,0 +1,829 @@
+{
+  "workshop_id": 82,
+  "title": "Event-Based Multimodal Vision: Imaging, Perception, and Understanding",
+  "short_name": "EBMV",
+  "edition_number": 1,
+  "official_workshop_url": "https://eventbasemultimodalvision.github.io/",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "full-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Hanyu Zhou",
+      "role": "organizer",
+      "email": "hyzhouboy@gmail.com",
+      "affiliation": "National University of Singapore"
+    },
+    {
+      "name": "Yunfan Lu",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Hong Kong University of Science and Technology (Guangzhou)"
+    },
+    {
+      "name": "Shaoyu Liu",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Xidian University"
+    },
+    {
+      "name": "Haoyue Liu",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Huazhong University of Science and Technology"
+    },
+    {
+      "name": "Peiqi Duan",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Peking University"
+    },
+    {
+      "name": "Shihan Peng",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Huazhong University of Science and Technology"
+    },
+    {
+      "name": "Yinqiang Zheng",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Tokyo"
+    },
+    {
+      "name": "Boxin Shi",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Peking University"
+    },
+    {
+      "name": "Kuk-Jin Yoon",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "KAIST"
+    },
+    {
+      "name": "Hui Xiong",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Hong Kong University of Science and Technology (Guangzhou)"
+    },
+    {
+      "name": "Gim Hee Lee",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "National University of Singapore"
+    },
+    {
+      "name": "Davide Scaramuzza",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Zurich"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": "2026-07-20",
+    "notification_date": "2026-08-05",
+    "camera_ready": "2026-08-12",
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": "<1月",
+  "days_until_deadline": 24,
+  "tracks": [
+    "Full Paper Track (8-14 pages)",
+    "Technical Report Track (4-6 pages)",
+    "Seven event-based multimodal vision challenges"
+  ],
+  "challenges": [
+    {
+      "challenge_name": "Low-Level Imaging Challenge: Event-Guided Brightness Adjustment with SEE 600K",
+      "challenge_url": "https://www.codabench.org/competitions/16195/#/pages-tab",
+      "platform": "CodaBench",
+      "registration_url": "https://www.codabench.org/competitions/16195/#/pages-tab",
+      "registration_deadline": null,
+      "submission_deadline": "2026-07-05",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Restore well-exposed, structurally faithful images under low light, over-exposure, mixed illumination and high contrast.",
+      "input": "RGB frames and event streams",
+      "output": "Brightness-adjusted/restored images",
+      "dataset": {
+        "name": "SEE-600K",
+        "download_url": "https://huggingface.co/datasets/yunfanlu/SEE-600K",
+        "size": null,
+        "format": null,
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": [
+          "overall benchmark score"
+        ],
+        "evaluation_server_url": "https://www.codabench.org/competitions/16195/#/participate-tab",
+        "test_set_availability": "hidden/server-based"
+      },
+      "baseline": {
+        "code_url": "https://github.com/yunfanLu/SEE",
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": "https://www.codabench.org/competitions/16195/#/results-tab",
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://www.codabench.org/competitions/16195/#/pages-tab"
+    },
+    {
+      "challenge_name": "Low-Level Imaging Challenge: Event-Guided High-frame-rate Video Reconstruction on EventAid and ERF-X170FPS",
+      "challenge_url": "https://www.codabench.org/competitions/16375/",
+      "platform": "CodaBench",
+      "registration_url": "https://www.codabench.org/competitions/16375/",
+      "registration_deadline": null,
+      "submission_deadline": "2026-07-05",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Recover high-frame-rate videos with accurate restoration of fast motion.",
+      "input": "Low-frame-rate RGB videos and event streams",
+      "output": "High-frame-rate video",
+      "dataset": {
+        "name": "EventAid/ERF-X170FPS",
+        "download_url": null,
+        "size": null,
+        "format": null,
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": [
+          "reconstruction quality metrics"
+        ],
+        "evaluation_server_url": "https://www.codabench.org/competitions/16375/#/participate-tab",
+        "test_set_availability": "hidden/server-based"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": "https://www.codabench.org/competitions/16375/#/results-tab",
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://www.codabench.org/competitions/16375/"
+    },
+    {
+      "challenge_name": "Low-Level Imaging Challenge: Event-Guided Low-Light Video Depth Estimation on SDE",
+      "challenge_url": "https://www.codabench.org/competitions/16281/",
+      "platform": "CodaBench",
+      "registration_url": "https://www.codabench.org/competitions/16281/",
+      "registration_deadline": null,
+      "submission_deadline": "2026-07-05",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Recover accurate depth maps in low-light video scenes.",
+      "input": "RGB frames and event streams",
+      "output": "Depth maps",
+      "dataset": {
+        "name": "SDE",
+        "download_url": "https://huggingface.co/datasets/Ethanliang99/ECCV_Event_Video_Depth_Estimation/tree/main",
+        "size": null,
+        "format": null,
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": [
+          "depth estimation metrics"
+        ],
+        "evaluation_server_url": "https://www.codabench.org/competitions/16281/#/participate-tab",
+        "test_set_availability": "hidden/server-based"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": "https://www.codabench.org/competitions/16281/#/results-tab",
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://www.codabench.org/competitions/16281/"
+    },
+    {
+      "challenge_name": "Mid-Level Perception Challenge: Event-Guided Monocular Depth Estimation with CoSEC",
+      "challenge_url": "https://www.codabench.org/competitions/16218/#/pages-tab",
+      "platform": "CodaBench",
+      "registration_url": "https://www.codabench.org/competitions/16218/#/pages-tab",
+      "registration_deadline": null,
+      "submission_deadline": "2026-07-05",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Predict monocular depth in real-world scenes using event guidance.",
+      "input": "RGB frames and event streams",
+      "output": "Depth maps",
+      "dataset": {
+        "name": "CoSEC Depth",
+        "download_url": "https://cosec.org.cn/",
+        "size": null,
+        "format": null,
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": [
+          "depth estimation metrics"
+        ],
+        "evaluation_server_url": "https://www.codabench.org/competitions/16218/#/participate-tab",
+        "test_set_availability": "hidden/server-based"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": "https://www.codabench.org/competitions/16218/#/results-tab",
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://www.codabench.org/competitions/16218/#/pages-tab"
+    },
+    {
+      "challenge_name": "Mid-Level Perception Challenge: Event-Guided Semantic Segmentation with CoSEC",
+      "challenge_url": "https://www.codabench.org/competitions/16261/#/pages-tab",
+      "platform": "CodaBench",
+      "registration_url": "https://www.codabench.org/competitions/16261/#/pages-tab",
+      "registration_deadline": null,
+      "submission_deadline": "2026-07-05",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Predict pixel-level semantic labels in real-world scenes using event guidance.",
+      "input": "RGB frames and event streams",
+      "output": "Semantic segmentation maps",
+      "dataset": {
+        "name": "CoSEC Segmentation",
+        "download_url": "https://cosec.org.cn/",
+        "size": null,
+        "format": null,
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": [
+          "semantic segmentation metrics"
+        ],
+        "evaluation_server_url": "https://www.codabench.org/competitions/16261/#/participate-tab",
+        "test_set_availability": "hidden/server-based"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": "https://www.codabench.org/competitions/16261/#/results-tab",
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://www.codabench.org/competitions/16261/#/pages-tab"
+    },
+    {
+      "challenge_name": "High-Level Understanding Challenge: Event-Guided Spatial Reasoning with EventBench",
+      "challenge_url": "https://www.codabench.org/competitions/16303/",
+      "platform": "CodaBench",
+      "registration_url": "https://www.codabench.org/competitions/16303/",
+      "registration_deadline": null,
+      "submission_deadline": "2026-07-05",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Benchmark MLLM spatial reasoning on event-based vision.",
+      "input": "Event-based visual data/questions",
+      "output": "Object counting, distance and spatial relation answers",
+      "dataset": {
+        "name": "EventBench Spatial",
+        "download_url": null,
+        "size": null,
+        "format": null,
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": [
+          "spatial reasoning accuracy"
+        ],
+        "evaluation_server_url": "https://www.codabench.org/competitions/16303/",
+        "test_set_availability": "hidden/server-based"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": "https://www.codabench.org/competitions/16303/",
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://www.codabench.org/competitions/16303/"
+    },
+    {
+      "challenge_name": "High-Level Understanding Challenge: Event Stream Understanding with EventBench",
+      "challenge_url": "https://www.codabench.org/competitions/16100/",
+      "platform": "CodaBench",
+      "registration_url": "https://www.codabench.org/competitions/16100/",
+      "registration_deadline": null,
+      "submission_deadline": "2026-07-05",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Evaluate MLLMs for semantic comprehension, spatiotemporal reasoning and fine-grained recognition over event streams.",
+      "input": "Event streams and multimodal prompts",
+      "output": "Reasoning/recognition answers",
+      "dataset": {
+        "name": "EventBench Stream",
+        "download_url": null,
+        "size": null,
+        "format": null,
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": [
+          "event understanding accuracy"
+        ],
+        "evaluation_server_url": "https://www.codabench.org/competitions/16100/",
+        "test_set_availability": "hidden/server-based"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": "https://www.codabench.org/competitions/16100/",
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://www.codabench.org/competitions/16100/"
+    }
+  ],
+  "challenge_details": [
+    {
+      "challenge_name": "Low-Level Imaging Challenge: Event-Guided Brightness Adjustment with SEE 600K",
+      "challenge_url": "https://www.codabench.org/competitions/16195/#/pages-tab",
+      "platform": "CodaBench",
+      "registration_url": "https://www.codabench.org/competitions/16195/#/pages-tab",
+      "registration_deadline": null,
+      "submission_deadline": "2026-07-05",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Restore well-exposed, structurally faithful images under low light, over-exposure, mixed illumination and high contrast.",
+      "input": "RGB frames and event streams",
+      "output": "Brightness-adjusted/restored images",
+      "dataset": {
+        "name": "SEE-600K",
+        "download_url": "https://huggingface.co/datasets/yunfanlu/SEE-600K",
+        "size": null,
+        "format": null,
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": [
+          "overall benchmark score"
+        ],
+        "evaluation_server_url": "https://www.codabench.org/competitions/16195/#/participate-tab",
+        "test_set_availability": "hidden/server-based"
+      },
+      "baseline": {
+        "code_url": "https://github.com/yunfanLu/SEE",
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": "https://www.codabench.org/competitions/16195/#/results-tab",
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://www.codabench.org/competitions/16195/#/pages-tab"
+    },
+    {
+      "challenge_name": "Low-Level Imaging Challenge: Event-Guided High-frame-rate Video Reconstruction on EventAid and ERF-X170FPS",
+      "challenge_url": "https://www.codabench.org/competitions/16375/",
+      "platform": "CodaBench",
+      "registration_url": "https://www.codabench.org/competitions/16375/",
+      "registration_deadline": null,
+      "submission_deadline": "2026-07-05",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Recover high-frame-rate videos with accurate restoration of fast motion.",
+      "input": "Low-frame-rate RGB videos and event streams",
+      "output": "High-frame-rate video",
+      "dataset": {
+        "name": "EventAid/ERF-X170FPS",
+        "download_url": null,
+        "size": null,
+        "format": null,
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": [
+          "reconstruction quality metrics"
+        ],
+        "evaluation_server_url": "https://www.codabench.org/competitions/16375/#/participate-tab",
+        "test_set_availability": "hidden/server-based"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": "https://www.codabench.org/competitions/16375/#/results-tab",
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://www.codabench.org/competitions/16375/"
+    },
+    {
+      "challenge_name": "Low-Level Imaging Challenge: Event-Guided Low-Light Video Depth Estimation on SDE",
+      "challenge_url": "https://www.codabench.org/competitions/16281/",
+      "platform": "CodaBench",
+      "registration_url": "https://www.codabench.org/competitions/16281/",
+      "registration_deadline": null,
+      "submission_deadline": "2026-07-05",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Recover accurate depth maps in low-light video scenes.",
+      "input": "RGB frames and event streams",
+      "output": "Depth maps",
+      "dataset": {
+        "name": "SDE",
+        "download_url": "https://huggingface.co/datasets/Ethanliang99/ECCV_Event_Video_Depth_Estimation/tree/main",
+        "size": null,
+        "format": null,
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": [
+          "depth estimation metrics"
+        ],
+        "evaluation_server_url": "https://www.codabench.org/competitions/16281/#/participate-tab",
+        "test_set_availability": "hidden/server-based"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": "https://www.codabench.org/competitions/16281/#/results-tab",
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://www.codabench.org/competitions/16281/"
+    },
+    {
+      "challenge_name": "Mid-Level Perception Challenge: Event-Guided Monocular Depth Estimation with CoSEC",
+      "challenge_url": "https://www.codabench.org/competitions/16218/#/pages-tab",
+      "platform": "CodaBench",
+      "registration_url": "https://www.codabench.org/competitions/16218/#/pages-tab",
+      "registration_deadline": null,
+      "submission_deadline": "2026-07-05",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Predict monocular depth in real-world scenes using event guidance.",
+      "input": "RGB frames and event streams",
+      "output": "Depth maps",
+      "dataset": {
+        "name": "CoSEC Depth",
+        "download_url": "https://cosec.org.cn/",
+        "size": null,
+        "format": null,
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": [
+          "depth estimation metrics"
+        ],
+        "evaluation_server_url": "https://www.codabench.org/competitions/16218/#/participate-tab",
+        "test_set_availability": "hidden/server-based"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": "https://www.codabench.org/competitions/16218/#/results-tab",
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://www.codabench.org/competitions/16218/#/pages-tab"
+    },
+    {
+      "challenge_name": "Mid-Level Perception Challenge: Event-Guided Semantic Segmentation with CoSEC",
+      "challenge_url": "https://www.codabench.org/competitions/16261/#/pages-tab",
+      "platform": "CodaBench",
+      "registration_url": "https://www.codabench.org/competitions/16261/#/pages-tab",
+      "registration_deadline": null,
+      "submission_deadline": "2026-07-05",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Predict pixel-level semantic labels in real-world scenes using event guidance.",
+      "input": "RGB frames and event streams",
+      "output": "Semantic segmentation maps",
+      "dataset": {
+        "name": "CoSEC Segmentation",
+        "download_url": "https://cosec.org.cn/",
+        "size": null,
+        "format": null,
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": [
+          "semantic segmentation metrics"
+        ],
+        "evaluation_server_url": "https://www.codabench.org/competitions/16261/#/participate-tab",
+        "test_set_availability": "hidden/server-based"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": "https://www.codabench.org/competitions/16261/#/results-tab",
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://www.codabench.org/competitions/16261/#/pages-tab"
+    },
+    {
+      "challenge_name": "High-Level Understanding Challenge: Event-Guided Spatial Reasoning with EventBench",
+      "challenge_url": "https://www.codabench.org/competitions/16303/",
+      "platform": "CodaBench",
+      "registration_url": "https://www.codabench.org/competitions/16303/",
+      "registration_deadline": null,
+      "submission_deadline": "2026-07-05",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Benchmark MLLM spatial reasoning on event-based vision.",
+      "input": "Event-based visual data/questions",
+      "output": "Object counting, distance and spatial relation answers",
+      "dataset": {
+        "name": "EventBench Spatial",
+        "download_url": null,
+        "size": null,
+        "format": null,
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": [
+          "spatial reasoning accuracy"
+        ],
+        "evaluation_server_url": "https://www.codabench.org/competitions/16303/",
+        "test_set_availability": "hidden/server-based"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": "https://www.codabench.org/competitions/16303/",
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://www.codabench.org/competitions/16303/"
+    },
+    {
+      "challenge_name": "High-Level Understanding Challenge: Event Stream Understanding with EventBench",
+      "challenge_url": "https://www.codabench.org/competitions/16100/",
+      "platform": "CodaBench",
+      "registration_url": "https://www.codabench.org/competitions/16100/",
+      "registration_deadline": null,
+      "submission_deadline": "2026-07-05",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Evaluate MLLMs for semantic comprehension, spatiotemporal reasoning and fine-grained recognition over event streams.",
+      "input": "Event streams and multimodal prompts",
+      "output": "Reasoning/recognition answers",
+      "dataset": {
+        "name": "EventBench Stream",
+        "download_url": null,
+        "size": null,
+        "format": null,
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": [
+          "event understanding accuracy"
+        ],
+        "evaluation_server_url": "https://www.codabench.org/competitions/16100/",
+        "test_set_availability": "hidden/server-based"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": "https://www.codabench.org/competitions/16100/",
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://www.codabench.org/competitions/16100/"
+    }
+  ],
+  "prizes": null,
+  "related_resources": [
+    "https://eventbasemultimodalvision.github.io/",
+    "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/EBMV",
+    "https://cosec.org.cn/",
+    "https://github.com/yunfanLu/SEE",
+    "https://huggingface.co/datasets/Ethanliang99/ECCV_Event_Video_Depth_Estimation/tree/main",
+    "https://huggingface.co/datasets/yunfanlu/SEE-600K",
+    "https://www.codabench.org/competitions/16100/",
+    "https://www.codabench.org/competitions/16195/#/pages-tab",
+    "https://www.codabench.org/competitions/16195/#/participate-tab",
+    "https://www.codabench.org/competitions/16195/#/results-tab",
+    "https://www.codabench.org/competitions/16218/#/pages-tab",
+    "https://www.codabench.org/competitions/16218/#/participate-tab",
+    "https://www.codabench.org/competitions/16218/#/results-tab",
+    "https://www.codabench.org/competitions/16261/#/pages-tab",
+    "https://www.codabench.org/competitions/16261/#/participate-tab",
+    "https://www.codabench.org/competitions/16261/#/results-tab",
+    "https://www.codabench.org/competitions/16281/",
+    "https://www.codabench.org/competitions/16281/#/participate-tab",
+    "https://www.codabench.org/competitions/16281/#/results-tab",
+    "https://www.codabench.org/competitions/16303/",
+    "https://www.codabench.org/competitions/16375/",
+    "https://www.codabench.org/competitions/16375/#/participate-tab",
+    "https://www.codabench.org/competitions/16375/#/results-tab"
+  ],
+  "papers": [
+    {
+      "paper_id": "2501.13707",
+      "title": "EventVL: Understand Event Streams via Multimodal Large Language Model",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2501.13707",
+      "pdf_url": "https://arxiv.org/pdf/2501.13707.pdf",
+      "pdf_path": "papers/01-2501.13707/2501.13707.pdf",
+      "metadata_path": "papers/01-2501.13707/paper_metadata.json",
+      "interpretation_path": "papers/01-2501.13707/paper_interpretation.md",
+      "publish_date": "2025-01-23",
+      "citation_count": 12,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Event-Based Multimodal Vision: Imaging, Perception, and Understanding”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Event-Based Multimodal Vision: Imaging, Perception, and Understanding"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "Full Paper Track 8-14 pages; Technical Report Track 4-6 pages; ECCV 2026 template.",
+    "review_type": "peer review by workshop program committee",
+    "publication_venue": "ECCV 2026 workshop program/proceedings depending on track",
+    "double_blind": null,
+    "supplementary_allowed": null,
+    "arxiv_policy": null
+  },
+  "keynotes": [
+    {
+      "speaker_name": "Kostas Daniilidis",
+      "affiliation": "University of Pennsylvania",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Guillermo Gallego",
+      "affiliation": "Technical University of Berlin",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Priyadarshini Panda",
+      "affiliation": "University of Southern California",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Shintaro Shiba",
+      "affiliation": "The University of Tokyo",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Federico Becattini",
+      "affiliation": "University of Siena",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Liyuan Pan",
+      "affiliation": "Beijing Institute of Technology",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Daniel Gehrig",
+      "affiliation": "University of Pennsylvania",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Bo Mu",
+      "affiliation": "OmniVision Technologies",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Min Liu",
+      "affiliation": "DVSense Technology",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Jian Deng",
+      "affiliation": "AlpsenTek",
+      "talk_title": null,
+      "speaker_homepage": null
+    }
+  ],
+  "previous_editions": [],
+  "previous_winners": [],
+  "previous_top_scores": [],
+  "trend_analysis": null,
+  "participation_feasibility": {
+    "participation_difficulty": "高",
+    "required_compute": "多卡优先；部分低层任务可单卡起步",
+    "required_expertise": [
+      "event cameras",
+      "multimodal fusion",
+      "restoration/depth/segmentation",
+      "MLLM evaluation"
+    ],
+    "data_availability": "多个 CodaBench/HuggingFace/Cosec 入口；需逐赛道确认数据大小和格式",
+    "baseline_availability": true,
+    "team_size_recommendation": "3-5 人",
+    "estimated_time_investment": "2-6 周",
+    "registration_required": true,
+    "registration_url": "https://eventbasemultimodalvision.github.io/#challenges",
+    "deadline_urgency": "<2周",
+    "days_until_deadline": 9,
+    "is_deadline_passed": false
+  },
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方列表确认标题、全天时长与主联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://eventbasemultimodalvision.github.io/",
+      "accessed_at": "2026-06-26",
+      "note": "官网确认主题、重要日期、投稿 tracks、challenge、schedule、speakers 和组织者。"
+    },
+    {
+      "type": "openreview",
+      "url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/EBMV",
+      "accessed_at": "2026-06-26",
+      "note": "OpenReview group 确认投稿入口和 submission timeline。"
+    }
+  ],
+  "gaps": [
+    "Challenge Results Announcement 写为 2026-07-05，早于 paper submission deadline，需后续复核是否仅指 challenge。",
+    "各 challenge 的奖项、daily limit、team size、许可证和精确指标需进入 CodaBench 页面逐项确认。"
+  ],
+  "student_action_items": [
+    "先选一条赛道，不要同时铺开七个 challenge。",
+    "优先确认 CodaBench 赛道 deadline 和提交格式；低层成像赛道已有 SEE baseline。"
+  ],
+  "last_verified_at": "2026-06-26",
+  "evidence_note": "Only public and verifiable information clearly tied to ECCV 2026 was recorded; uncertain fields remain null."
+}

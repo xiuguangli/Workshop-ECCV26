@@ -1,0 +1,92 @@
+{
+  "id": 23,
+  "slug": "cvnh-computer-vision-for-natural-heritage",
+  "title": "CVNH – Computer Vision for Natural Heritage",
+  "short_name": "CVNH",
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://computer-vision-for-natural-heritage.github.io/",
+  "main_organizer": "Juan Miguel Valverde",
+  "main_contact_email": "jmvma@dtu.dk",
+  "organizers": [
+    {
+      "name": "Juan Miguel Valverde",
+      "role": "main organizer",
+      "email": "jmvma@dtu.dk",
+      "affiliation": "Technical University of Denmark"
+    }
+  ],
+  "topics_zh": [
+    "自然遗产数字化"
+  ],
+  "topics_en": [
+    "heritage computing"
+  ],
+  "summary_zh": "CVNH 聚焦计算机视觉在自然遗产（动植物与地质标本）数字化与分析中的应用。包含 'Foram2026' 有孔虫 3D CT 分类 challenge 和 'MuseumSCAT2026' 标本标签手写体 OCR Kaggle 比赛。常规论文投稿截止日期为 2026-07-08。",
+  "summary_en": "This workshop centers on heritage computing in the context of \"CVNH – Computer Vision for Natural Heritage\". The ECCV 2026 official workshops page currently confirms it as a half-day event. This workspace also adds openly downloadable representative papers because many official accepted-paper lists are not yet public.",
+  "cfp_url": "https://computer-vision-for-natural-heritage.github.io/",
+  "submission_url": "https://openreview.net/group?id=ECCV2026/Workshop/CVNH",
+  "important_dates": {
+    "submission_deadline": "2026-07-08",
+    "notification_date": null,
+    "camera_ready": null,
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": true,
+    "has_keynote": true,
+    "has_panel": true,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://computer-vision-for-natural-heritage.github.io/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2508.00849",
+      "title": "A Modular, Low-Cost IoT System for Environmental and Behavioural Monitoring in Cultural Heritage Sites",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2508.00849",
+      "pdf_url": "https://arxiv.org/pdf/2508.00849.pdf",
+      "pdf_path": "papers/01-2508.00849/2508.00849.pdf",
+      "metadata_path": "papers/01-2508.00849/paper_metadata.json",
+      "interpretation_path": "papers/01-2508.00849/paper_interpretation.md",
+      "publish_date": "2025-07-11",
+      "citation_count": 2,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“CVNH – Computer Vision for Natural Heritage”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "CVNH – Computer Vision for Natural Heritage"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [
+    "important_dates.notification_date",
+    "important_dates.camera_ready"
+  ],
+  "status": "partially_enriched"
+}

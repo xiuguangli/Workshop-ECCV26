@@ -1,0 +1,17 @@
+[
+  {
+    "paper_id": "2504.18875",
+    "title": "Generative to Agentic AI: Survey, Conceptualization, and Challenges",
+    "source_type": "related_representative",
+    "paper_url": "https://arxiv.org/abs/2504.18875",
+    "pdf_url": "https://arxiv.org/pdf/2504.18875.pdf",
+    "pdf_path": "papers/01-2504.18875/2504.18875.pdf",
+    "metadata_path": "papers/01-2504.18875/paper_metadata.json",
+    "interpretation_path": "papers/01-2504.18875/paper_interpretation.md",
+    "publish_date": "2025-04-26",
+    "citation_count": 69,
+    "evidence_status": "full_text_available",
+    "selection_reason_zh": "这篇论文与 workshop“Low-Level Vision Frontiers with Generative AI, Preference Optimization, and Agentic Systems”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+    "query_used": "Low-Level Vision Frontiers with Generative AI, Preference Optimization, and Agentic Systems"
+  }
+]

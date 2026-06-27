@@ -1,0 +1,121 @@
+{
+  "workshop_id": 62,
+  "title": "3rd Neural SLAM Workshop (NeuSLAM)",
+  "short_name": "NeuSLAM",
+  "edition_number": 3,
+  "official_workshop_url": "https://sites.google.com/view/neuslam",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "half-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Martin R. Oswald",
+      "role": "main organizer",
+      "email": "m.r.oswald@uva.nl",
+      "affiliation": "University of Amsterdam"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": "2026-08-01",
+    "notification_date": null,
+    "camera_ready": null,
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": ">1月",
+  "days_until_deadline": 36,
+  "tracks": [
+    "Main Paper Track"
+  ],
+  "challenges": [],
+  "challenge_details": [],
+  "prizes": null,
+  "related_resources": [
+    "https://sites.google.com/view/neuslam",
+    "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/NeuSLAM"
+  ],
+  "papers": [
+    {
+      "paper_id": "2209.09357",
+      "title": "MeSLAM: Memory Efficient SLAM based on Neural Fields",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2209.09357",
+      "pdf_url": "https://arxiv.org/pdf/2209.09357.pdf",
+      "pdf_path": "papers/01-2209.09357/2209.09357.pdf",
+      "metadata_path": "papers/01-2209.09357/paper_metadata.json",
+      "interpretation_path": "papers/01-2209.09357/paper_interpretation.md",
+      "publish_date": "2022-09-19",
+      "citation_count": 23,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“3rd Neural SLAM Workshop (NeuSLAM)”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "3rd Neural SLAM Workshop (NeuSLAM)"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "OpenReview paper submission; exact page limit not captured from stable public text",
+    "review_type": "peer review via OpenReview",
+    "publication_venue": null,
+    "double_blind": null,
+    "supplementary_allowed": null,
+    "arxiv_policy": null
+  },
+  "keynotes": [],
+  "previous_editions": [
+    {
+      "year": 2024,
+      "url": "https://sites.google.com/view/neuslam/previous-editions/1st-neuslam"
+    },
+    {
+      "year": 2025,
+      "url": "https://sites.google.com/view/neuslam/previous-editions/2nd-neuslam"
+    }
+  ],
+  "participation_feasibility": {
+    "participation_difficulty": "中等",
+    "required_compute": "单卡到多卡",
+    "required_expertise": [
+      "SLAM",
+      "neural fields",
+      "3D reconstruction",
+      "robotics"
+    ],
+    "data_availability": "论文投稿为主；未发现公开 challenge 数据集",
+    "baseline_availability": null,
+    "team_size_recommendation": "1-3 人",
+    "estimated_time_investment": "3-5 周",
+    "registration_required": true,
+    "registration_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/NeuSLAM",
+    "deadline_urgency": ">1月",
+    "days_until_deadline": 36,
+    "is_deadline_passed": false
+  },
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方 workshop 列表确认标题、半天时长与联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://sites.google.com/view/neuslam",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 官方列表与 OpenReview group 均指向该网站；Google Sites 正文抓取不稳定。"
+    },
+    {
+      "type": "openreview",
+      "url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/NeuSLAM",
+      "accessed_at": "2026-06-26",
+      "note": "OpenReview group 和 submission invitation 确认投稿入口及 2026-08-01 截止。"
+    }
+  ],
+  "gaps": [
+    "Google Sites 正文在本轮抓取中不稳定；notification、camera-ready、keynote、panel、schedule 需后续人工复核。"
+  ],
+  "student_action_items": [
+    "8月1日前通过 NeuSLAM OpenReview group 提交 neural SLAM / 3D mapping 相关论文。",
+    "优先整理神经场 SLAM、动态场景建图、开放词汇/语义地图或机器人导航评测相关贡献。"
+  ],
+  "last_updated": "2026-06-26"
+}

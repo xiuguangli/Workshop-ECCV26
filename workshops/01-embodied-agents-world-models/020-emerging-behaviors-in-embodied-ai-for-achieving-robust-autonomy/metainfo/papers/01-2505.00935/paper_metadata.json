@@ -1,0 +1,62 @@
+{
+  "paper_id": "2505.00935",
+  "title": "Autonomous Embodied Agents: When Robotics Meets Deep Learning Reasoning",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2505.00935",
+  "pdf_url": "https://arxiv.org/pdf/2505.00935.pdf",
+  "pdf_path": "papers/01-2505.00935/2505.00935.pdf",
+  "metadata_path": "papers/01-2505.00935/paper_metadata.json",
+  "interpretation_path": "papers/01-2505.00935/paper_interpretation.md",
+  "publish_date": "2025-05-02",
+  "citation_count": 0,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Emerging Behaviors in Embodied AI for Achieving Robust Autonomy”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Emerging Behaviors in Embodied AI for Achieving Robust Autonomy",
+  "authors": [
+    {
+      "name": "Roberto Bigazzi",
+      "affiliations": []
+    }
+  ],
+  "abstract": "The increase in available computing power and the Deep Learning revolution have allowed the exploration of new topics and frontiers in Artificial Intelligence research. A new field called Embodied Artificial Intelligence, which places at the intersection of Computer Vision, Robotics, and Decision Making, has been gaining importance during the last few years, as it aims to foster the development of smart autonomous robots and their deployment in society. The recent availability of large collections of 3D models for photorealistic robotic simulation has allowed faster and safe training of learning-based agents for millions of frames and a careful evaluation of their behavior before deploying the models on real robotic platforms. These intelligent agents are intended to perform a certain task in a possibly unknown environment. To this end, during the training in simulation, the agents learn to perform continuous interactions with the surroundings, such as gathering information from the environment, encoding and extracting useful cues for the task, and performing actions towards the final goal; where every action of the agent influences the interactions. This dissertation follows the complete creation process of embodied agents for indoor environments, from their concept to their implementation and deployment. We aim to contribute to research in Embodied AI and autonomous agents, in order to foster future work in this field. We present a detailed analysis of the procedure behind implementing an intelligent embodied agent, comprehending a thorough description of the current state-of-the-art in literature, technical explanations of the proposed methods, and accurate experimental studies on relevant robotic tasks.",
+  "tldr": "[research paper (Ph.D. dissertation)] This work advances embodied AI by proposing intrinsic motivation mechanisms—Impact and Curiosity—to enable autonomous agents to explore and learn in simulated environments without annotated data. The methods implicitly reward state transitions that maximize knowledge gain or novelty, improving exploration efficiency and task performance in indoor navigation tasks. A novel 3D photorealistic art gallery dataset is introduced to support real-world robot navigation research, addressing simulation-to-reality transfer challenges through architectural alignment and behavioral evaluation.",
+  "categories": [
+    "cs.RO",
+    "cs.AI",
+    "cs.CV"
+  ],
+  "keywords": [
+    "implicit rewards",
+    "intrinsic motivation",
+    "embodied agents",
+    "simulation-to-reality transfer",
+    "navigation in 3D environments"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 384,
+  "sections": [
+    {
+      "name": "Exploration With Intrinsic Motivation 17",
+      "tldr": "This section presents a comprehensive framework for intrinsic motivation-driven exploration in embodied agents, integrating navigation, scene understanding, and real-world adaptation across diverse environments.",
+      "token_count": 937
+    },
+    {
+      "name": "Introduction#2",
+      "tldr": "This paper introduces a novel framework within Embodied AI that enables robots to learn and reason about their physical environment through deep learning and simulation, addressing the critical problem of creating intelligent, adaptive agents capable of natural, human-like interaction and decision-making in real-world settings.",
+      "token_count": 70188
+    },
+    {
+      "name": "Conclusions",
+      "tldr": "This dissertation advances Embodied AI through innovative approaches to exploration, navigation, and real-world deployment, addressing key challenges and proposing scalable, generalizable solutions for complex and dynamic environments.",
+      "token_count": 1953
+    },
+    {
+      "name": "Footnotes",
+      "tldr": "The footnotes list relevant publications, datasets, and resources related to the chapter's work on embodied navigation and intrinsic motivation in real-world and indoor environments.",
+      "token_count": 480
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

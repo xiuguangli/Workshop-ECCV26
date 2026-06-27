@@ -1,0 +1,216 @@
+{
+  "workshop_id": 63,
+  "title": "2nd Workshop on MUCG: Multimodal Large Language Models for Unified Comprehension and Generation",
+  "short_name": "MUCG",
+  "edition_number": 2,
+  "official_workshop_url": "https://mllm-mucg.github.io/ECCV2026/",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "full-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Shengqiong Wu",
+      "role": "main organizer",
+      "email": "shengqiong.wu@cs.ox.ac.uk",
+      "affiliation": "University of Oxford"
+    },
+    {
+      "name": "Jinheng Xie",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "National University of Singapore"
+    },
+    {
+      "name": "Haozhe Liu",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "NVIDIA Research"
+    },
+    {
+      "name": "Tian Ye",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "HKUST(GZ) / NVIDIA Research"
+    },
+    {
+      "name": "Yanguang Zhao",
+      "role": "executor",
+      "email": null,
+      "affiliation": "National University of Singapore"
+    },
+    {
+      "name": "Enze Xie",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "NVIDIA Research / MIT HAN Lab"
+    },
+    {
+      "name": "Sivan Doveh",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Stanford University"
+    },
+    {
+      "name": "Anna Kukleva",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Meta / Max Planck Institute for Informatics"
+    },
+    {
+      "name": "Jehanzeb Mirza",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Xero"
+    },
+    {
+      "name": "Mingchen Zhuge",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "KAUST"
+    },
+    {
+      "name": "Hao Fei",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Oxford"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": "2026-07-01",
+    "notification_date": "2026-07-18",
+    "camera_ready": "2026-08-12",
+    "workshop_date": null,
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": "<2周",
+  "days_until_deadline": 5,
+  "tracks": [
+    "Regular Archival Submissions",
+    "Non-Archival Submissions"
+  ],
+  "challenges": [],
+  "challenge_details": [],
+  "prizes": "Best Paper Awards; amount not public.",
+  "related_resources": [
+    "https://mllm-mucg.github.io/ECCV2026/",
+    "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/MUCG"
+  ],
+  "papers": [
+    {
+      "paper_id": "2501.12327",
+      "title": "VARGPT: Unified Understanding and Generation in a Visual Autoregressive Multimodal Large Language Model",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2501.12327",
+      "pdf_url": "https://arxiv.org/pdf/2501.12327.pdf",
+      "pdf_path": "papers/01-2501.12327/2501.12327.pdf",
+      "metadata_path": "papers/01-2501.12327/paper_metadata.json",
+      "interpretation_path": "papers/01-2501.12327/paper_interpretation.md",
+      "publish_date": "2025-01-21",
+      "citation_count": 43,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“2nd Workshop on MUCG: Multimodal Large Language Models for Unified Comprehension and Generation”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "2nd Workshop on MUCG: Multimodal Large Language Models for Unified Comprehension and Generation"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "Archival up to 14 pages in Springer LNCS/ECCV 2026 format; non-archival at least 4 pages",
+    "review_type": "double-blind review for unpublished submissions; topical-fit check for already published non-archival work",
+    "publication_venue": "ECCV workshop proceedings for archival papers; non-archival posters do not necessarily enter proceedings",
+    "double_blind": true,
+    "supplementary_allowed": true,
+    "arxiv_policy": null
+  },
+  "keynotes": [
+    {
+      "speaker_name": "Mike Z. Shou",
+      "affiliation": "National University of Singapore",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Mohit Bansal",
+      "affiliation": "University of North Carolina Chapel Hill",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Chen Change Loy",
+      "affiliation": "Nanyang Technological University",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Rogerio Schmidt Feris",
+      "affiliation": "MIT-IBM Watson AI Lab",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Jaemin Cho",
+      "affiliation": "Allen Institute for AI / Johns Hopkins University",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Yuren Cong",
+      "affiliation": "Meta",
+      "talk_title": null,
+      "speaker_homepage": null
+    }
+  ],
+  "previous_editions": [
+    {
+      "year": 2025,
+      "url": null
+    }
+  ],
+  "participation_feasibility": {
+    "participation_difficulty": "中等",
+    "required_compute": "单卡到多卡",
+    "required_expertise": [
+      "multimodal LLMs",
+      "vision-language understanding",
+      "generation models",
+      "benchmarking"
+    ],
+    "data_availability": "论文投稿为主；无公开 challenge 数据集要求",
+    "baseline_availability": null,
+    "team_size_recommendation": "1-3 人",
+    "estimated_time_investment": "2-4 周",
+    "registration_required": true,
+    "registration_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/MUCG",
+    "deadline_urgency": "<2周",
+    "days_until_deadline": 5,
+    "is_deadline_passed": false
+  },
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方 workshop 列表确认标题、全天时长与联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://mllm-mucg.github.io/ECCV2026/",
+      "accessed_at": "2026-06-26",
+      "note": "官网确认主题、tracks、重要日期、日程、speaker、panel、组织者与投稿说明。"
+    },
+    {
+      "type": "openreview",
+      "url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/MUCG",
+      "accessed_at": "2026-06-26",
+      "note": "OpenReview group 确认投稿入口。"
+    }
+  ],
+  "gaps": [
+    "官网仅给出 workshop 在 ECCV 2026 期间 Sep 8-12，未确认具体日期。",
+    "arXiv policy 未明确说明。"
+  ],
+  "student_action_items": [
+    "若目标是 archival 论文，7月1日前提交；若已有相关工作或希望非归档展示，7月25日前提交 non-archival track。",
+    "准备统一理解/生成、多模态生成、评测基准或高效训练方向的清晰实验和 poster 版本。"
+  ],
+  "last_updated": "2026-06-26"
+}

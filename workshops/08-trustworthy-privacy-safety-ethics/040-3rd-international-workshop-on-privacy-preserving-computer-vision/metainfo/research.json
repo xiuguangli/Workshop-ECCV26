@@ -1,0 +1,117 @@
+{
+  "workshop_id": 40,
+  "title": "3rd International Workshop on Privacy-Preserving Computer Vision",
+  "short_name": null,
+  "edition_number": 3,
+  "official_workshop_url": "https://privacy-preserving-computer-vision.github.io/",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "half-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Vivek Sharma",
+      "role": "main organizer",
+      "email": "sharma.vivek@live.in",
+      "affiliation": "Sony Research"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": null,
+    "notification_date": null,
+    "camera_ready": null,
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": "待定",
+  "days_until_deadline": null,
+  "tracks": [
+    "Main Paper Track"
+  ],
+  "challenges": [],
+  "challenge_details": [],
+  "prizes": null,
+  "related_resources": [
+    "https://privacy-preserving-computer-vision.github.io/"
+  ],
+  "papers": [
+    {
+      "paper_id": "2303.16408",
+      "title": "The Need for Inherently Privacy-Preserving Vision in Trustworthy Autonomous Systems",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2303.16408",
+      "pdf_url": "https://arxiv.org/pdf/2303.16408.pdf",
+      "pdf_path": "papers/01-2303.16408/2303.16408.pdf",
+      "metadata_path": "papers/01-2303.16408/paper_metadata.json",
+      "interpretation_path": "papers/01-2303.16408/paper_interpretation.md",
+      "publish_date": "2023-03-29",
+      "citation_count": 1,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“3rd International Workshop on Privacy-Preserving Computer Vision”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "3rd International Workshop on Privacy-Preserving Computer Vision"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "ECCV format, standard LNCS style",
+    "review_type": "peer review",
+    "publication_venue": "ECCV 2026 workshop proceedings",
+    "double_blind": true,
+    "supplementary_allowed": true,
+    "arxiv_policy": true
+  },
+  "keynotes": [],
+  "previous_editions": [
+    {
+      "year": 2024,
+      "url": "https://privacy-preserving-computer-vision.github.io/eccv24.html"
+    },
+    {
+      "year": 2024,
+      "url": "https://privacy-preserving-computer-vision.github.io/wacv24.html"
+    }
+  ],
+  "participation_feasibility": {
+    "participation_difficulty": "中到高",
+    "required_compute": "单卡到多卡",
+    "required_expertise": [
+      "differential privacy",
+      "federated learning",
+      "data obfuscation",
+      "privacy-preserving computer vision"
+    ],
+    "data_availability": "公开",
+    "baseline_availability": null,
+    "team_size_recommendation": "1-2 人",
+    "estimated_time_investment": "2-3 周",
+    "registration_required": false,
+    "registration_url": null,
+    "deadline_urgency": "待定",
+    "days_until_deadline": null,
+    "is_deadline_passed": false
+  },
+  "student_action_items": [
+    "当前官方页面暂未发布 2026 年具体日期，请密切关注网页更新以获取最新投稿渠道和截止日期"
+  ],
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://privacy-preserving-computer-vision.github.io/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "gaps": [
+    "cfp_url",
+    "submission_url",
+    "important_dates.submission_deadline",
+    "important_dates.notification_date",
+    "important_dates.camera_ready"
+  ],
+  "last_updated": "2026-06-26"
+}

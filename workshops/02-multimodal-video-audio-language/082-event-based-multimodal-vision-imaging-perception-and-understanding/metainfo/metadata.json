@@ -1,0 +1,172 @@
+{
+  "id": 82,
+  "slug": "event-based-multimodal-vision-imaging-perception-and-understanding",
+  "title": "Event-Based Multimodal Vision: Imaging, Perception, and Understanding",
+  "short_name": "EBMV",
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "full-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://eventbasemultimodalvision.github.io/",
+  "main_organizer": "Hanyu Zhou",
+  "main_contact_email": "hyzhouboy@gmail.com",
+  "organizers": [
+    {
+      "name": "Hanyu Zhou",
+      "role": "organizer",
+      "email": "hyzhouboy@gmail.com",
+      "affiliation": "National University of Singapore"
+    },
+    {
+      "name": "Yunfan Lu",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Hong Kong University of Science and Technology (Guangzhou)"
+    },
+    {
+      "name": "Shaoyu Liu",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Xidian University"
+    },
+    {
+      "name": "Haoyue Liu",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Huazhong University of Science and Technology"
+    },
+    {
+      "name": "Peiqi Duan",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Peking University"
+    },
+    {
+      "name": "Shihan Peng",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Huazhong University of Science and Technology"
+    },
+    {
+      "name": "Yinqiang Zheng",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Tokyo"
+    },
+    {
+      "name": "Boxin Shi",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Peking University"
+    },
+    {
+      "name": "Kuk-Jin Yoon",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "KAIST"
+    },
+    {
+      "name": "Hui Xiong",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Hong Kong University of Science and Technology (Guangzhou)"
+    },
+    {
+      "name": "Gim Hee Lee",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "National University of Singapore"
+    },
+    {
+      "name": "Davide Scaramuzza",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Zurich"
+    }
+  ],
+  "topics_zh": [
+    "事件相机",
+    "多模态视觉",
+    "计算成像",
+    "事件流理解",
+    "神经形态感知"
+  ],
+  "topics_en": [
+    "event-based vision",
+    "multimodal vision",
+    "computational imaging",
+    "event stream understanding",
+    "neuromorphic perception"
+  ],
+  "summary_zh": "EBMV 聚焦事件相机与多模态视觉，从 sensing systems、低层成像、中层感知到高层理解，涵盖 RGB/LiDAR/IMU/language 融合、event-guided reconstruction/depth/segmentation、event-based MLLM 与 robotics/autonomous driving 应用，并设置多条 CodaBench challenge。",
+  "summary_en": "EBMV focuses on event-based sensing and multimodal vision from imaging to perception and understanding, including event-camera multimodal fusion, reconstruction, depth, segmentation, event-based MLLMs, robotics, and autonomous driving, with multiple CodaBench challenges.",
+  "cfp_url": "https://eventbasemultimodalvision.github.io/#submissions",
+  "submission_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/EBMV",
+  "important_dates": {
+    "submission_deadline": "2026-07-20",
+    "notification_date": "2026-08-05",
+    "camera_ready": "2026-08-12",
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": true,
+    "has_keynote": true,
+    "has_panel": false,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方列表确认标题、全天时长与主联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://eventbasemultimodalvision.github.io/",
+      "accessed_at": "2026-06-26",
+      "note": "官网确认主题、重要日期、投稿 tracks、challenge、schedule、speakers 和组织者。"
+    },
+    {
+      "type": "openreview",
+      "url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/EBMV",
+      "accessed_at": "2026-06-26",
+      "note": "OpenReview group 确认投稿入口和 submission timeline。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2501.13707",
+      "title": "EventVL: Understand Event Streams via Multimodal Large Language Model",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2501.13707",
+      "pdf_url": "https://arxiv.org/pdf/2501.13707.pdf",
+      "pdf_path": "papers/01-2501.13707/2501.13707.pdf",
+      "metadata_path": "papers/01-2501.13707/paper_metadata.json",
+      "interpretation_path": "papers/01-2501.13707/paper_interpretation.md",
+      "publish_date": "2025-01-23",
+      "citation_count": 12,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Event-Based Multimodal Vision: Imaging, Perception, and Understanding”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Event-Based Multimodal Vision: Imaging, Perception, and Understanding"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [
+    "Challenge Results Announcement 写为 2026-07-05，早于 paper submission deadline，需后续复核是否仅指 challenge。",
+    "各 challenge 的奖项、daily limit、team size、许可证和精确指标需进入 CodaBench 页面逐项确认。"
+  ],
+  "status": "enriched"
+}

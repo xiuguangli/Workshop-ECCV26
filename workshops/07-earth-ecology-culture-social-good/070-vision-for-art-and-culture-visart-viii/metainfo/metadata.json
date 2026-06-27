@@ -1,0 +1,131 @@
+{
+  "id": 70,
+  "slug": "vision-for-art-and-culture-visart-viii",
+  "title": "Vision for Art and Culture (VISART) VIII",
+  "short_name": "VISART",
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://visarts.eu/",
+  "main_organizer": "Stuart James",
+  "main_contact_email": "stuart.a.james@durham.ac.uk",
+  "organizers": [
+    {
+      "name": "Stuart James",
+      "role": "main organizer",
+      "email": "stuart.a.james@durham.ac.uk",
+      "affiliation": "Durham University / IIT"
+    },
+    {
+      "name": "Piera Riccio",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Amsterdam"
+    },
+    {
+      "name": "Eva Cetinic",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Zurich"
+    },
+    {
+      "name": "Amanda Wasielewski",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Uppsala University"
+    },
+    {
+      "name": "Nanne van Noord",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Amsterdam"
+    },
+    {
+      "name": "Peter Bell",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Marburg"
+    }
+  ],
+  "topics_zh": [
+    "艺术与文化计算",
+    "数字人文",
+    "文化遗产视觉",
+    "视觉文化批判"
+  ],
+  "topics_en": [
+    "art and culture computing",
+    "digital humanities",
+    "cultural heritage vision",
+    "visual culture critique"
+  ],
+  "summary_zh": "VISART VIII 聚焦计算机视觉与艺术、文化遗产和数字人文的交叉研究，设立 archival 技术论文轨道和 non-archival 批判/反思 extended abstract 轨道。官网确认投稿延期到 2026-06-29 22:00 UTC，通知为 2026-08-05，camera-ready 为 2026-08-15，workshop 标为 2026-09-08/09。",
+  "summary_en": "VISART VIII studies computer vision for art, culture, digital humanities, and visual culture, with archival technical papers and non-archival reflective extended abstracts.",
+  "cfp_url": "https://visarts.eu/",
+  "submission_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/VISART",
+  "important_dates": {
+    "submission_deadline": "2026-06-29",
+    "notification_date": "2026-08-05",
+    "camera_ready": "2026-08-15",
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": false,
+    "has_keynote": true,
+    "has_panel": true,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方 workshop 列表确认标题、半天时长与联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://visarts.eu/",
+      "accessed_at": "2026-06-26",
+      "note": "官网确认 tracks、投稿说明、日期、组织者、往届链接和 OpenReview。"
+    },
+    {
+      "type": "openreview",
+      "url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/VISART",
+      "accessed_at": "2026-06-26",
+      "note": "OpenReview group 确认投稿入口。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2112.03111",
+      "title": "Ethics and Creativity in Computer Vision",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2112.03111",
+      "pdf_url": "https://arxiv.org/pdf/2112.03111.pdf",
+      "pdf_path": "papers/01-2112.03111/2112.03111.pdf",
+      "metadata_path": "papers/01-2112.03111/paper_metadata.json",
+      "interpretation_path": "papers/01-2112.03111/paper_interpretation.md",
+      "publish_date": "2021-12-06",
+      "citation_count": 24,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Vision for Art and Culture (VISART) VIII”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Vision for Art and Culture (VISART) VIII"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [],
+  "status": "enriched"
+}

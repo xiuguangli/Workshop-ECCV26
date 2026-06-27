@@ -1,0 +1,17 @@
+[
+  {
+    "paper_id": "2304.03784",
+    "title": "Generative AI for learning: Investigating the potential of synthetic learning videos",
+    "source_type": "related_representative",
+    "paper_url": "https://arxiv.org/abs/2304.03784",
+    "pdf_url": "https://arxiv.org/pdf/2304.03784.pdf",
+    "pdf_path": "papers/01-2304.03784/2304.03784.pdf",
+    "metadata_path": "papers/01-2304.03784/paper_metadata.json",
+    "interpretation_path": "papers/01-2304.03784/paper_interpretation.md",
+    "publish_date": "2023-04-07",
+    "citation_count": 32,
+    "evidence_status": "full_text_available",
+    "selection_reason_zh": "这篇论文与 workshop“The 2nd Workshop on Generative AI for Audio-Visual Content Creation”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+    "query_used": "The 2nd Workshop on Generative AI for Audio-Visual Content Creation"
+  }
+]

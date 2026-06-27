@@ -1,0 +1,79 @@
+{
+  "paper_id": "2402.01764",
+  "title": "XP2021 Experience Report: Five Strategies for the Future of Work: Accelerating Innovation through Tech Transfer",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2402.01764",
+  "pdf_url": "https://arxiv.org/pdf/2402.01764.pdf",
+  "pdf_path": "papers/01-2402.01764/2402.01764.pdf",
+  "metadata_path": "papers/01-2402.01764/paper_metadata.json",
+  "interpretation_path": "papers/01-2402.01764/paper_interpretation.md",
+  "publish_date": "2024-01-31",
+  "citation_count": 0,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“2nd Workshop on Foundation Data for Industrial Tech Transfer”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "2nd Workshop on Foundation Data for Industrial Tech Transfer",
+  "authors": [
+    {
+      "name": "Steven Fraser",
+      "affiliations": [
+        "Innoxec",
+        "Santa Clara, CA, USA"
+      ]
+    }
+  ],
+  "abstract": "This experience report outlines five tech transfer strategies developed over a period of 25 years at four Global 1000 companies (HP, Cisco, Qualcomm, and Nortel) to mitigate R&D challenges associated with duplicated effort, product quality, and time-to-market. The five strategies accelerate innovation through open knowledge sharing, rather than licensing intellectual property rights (IPR) such as patents, trade secrets, and copyrights. The strategies are based on corporate tech forums, conference panels, exploratory workshops, research reviews (at universities and companies), and talent exchanges. While the initial objective was to foster the corporate adoption of software best practices, over time the strategies had broader impact on company innovation, including incubating cross-company R&D collaborations, capturing organizational memory, cultivating and leveraging external research partnerships, and feeding company talent pipelines.",
+  "tldr": "[Experience Report] Over 25 years at Global 1000 tech firms, the author developed five technology-agnostic tech transfer strategies to accelerate innovation through open knowledge sharing—avoiding IP licensing. These strategies include global corporate tech forums, conference panels, exploratory workshops, research reviews (university/company), and talent exchanges. The core mechanism is shared learning ecosystems that reduce duplication, improve quality, shorten time-to-market, and foster cross-organizational collaboration by building organizational memory and enabling serendipitous knowledge discovery across engineering teams and academic partners.",
+  "categories": [
+    "cs.CY",
+    "cs.SE"
+  ],
+  "keywords": [
+    "shared learning ecosystems",
+    "organizational memory",
+    "open knowledge sharing",
+    "cross-company R&D collaboration",
+    "talent exchange"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 9194,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "The novel contribution of this paper is a technology-agnostic framework of five shared learning strategies—global tech forums, conference panels, workshops, research reviews, and talent exchanges—that collectively solve the problem of inefficient knowledge dissemination in tech transfer by fostering a culture of learning, collaboration, and visibility across organizations and academic communities.",
+      "token_count": 1506
+    },
+    {
+      "name": "Global Corporate Tech Forums: Accelerating Tech Transfer Through Shared Learning",
+      "tldr": "To overcome limitations in internal knowledge sharing, the author initiated global design forums that fostered cross-business unit collaboration, peer-driven learning, and scalable tech transfer through structured, executive-sponsored, and widely accessible technical events.",
+      "token_count": 2421
+    },
+    {
+      "name": "Conference Panels: Inspiring Innovation Through Expert Discussions And Debates",
+      "tldr": "By acting as a conference panel impresario, the researcher successfully organized 100+ diverse, contrarian panels that fostered dynamic discussions and generated actionable insights, achieving high engagement through structured facilitation, audience polling, and post-event reporting—despite challenges in securing copyright releases due to the nature of panel content.",
+      "token_count": 568
+    },
+    {
+      "name": "Exploratory Workshops: Identifying Team Norms, Mental Models, And Vocabulary",
+      "tldr": "The paper proposes an interactive, facilitation-driven exploratory workshop method that uses a trigger question and techniques like Nominal Group Technique, categorization, and Interpretive Structural Modeling to help teams identify software reuse opportunities, uncover duplications, and co-create visions for future work.",
+      "token_count": 537
+    },
+    {
+      "name": "Results",
+      "tldr": "Virtual university review meetings and internal research forums significantly enhance tech transfer by reducing costs, increasing accessibility, and fostering connections between academia, industry, and students, as evidenced by improved collaboration, new research programs, and expanded participation across global locations.",
+      "token_count": 483
+    },
+    {
+      "name": "Talent Exchanges: Promoting Shared Learning And Innovation",
+      "tldr": "Talent exchanges, including internships and visiting programs, foster innovation and shared learning by bringing fresh perspectives into organizations, though they require careful management of confidentiality, scheduling, and continuity amid corporate changes.",
+      "token_count": 484
+    },
+    {
+      "name": "Summary: The Future Of Work—Accelerating Innovation Through \"Tech Transfer\"",
+      "tldr": "Accelerating innovation through tech transfer requires a three-step iterative approach rooted in organizational diagnosis, stakeholder engagement, and measurable outcomes, with strong executive sponsorship and diversified funding being critical for sustained success.",
+      "token_count": 1535
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

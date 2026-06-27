@@ -1,0 +1,173 @@
+{
+  "workshop_id": 70,
+  "title": "Vision for Art and Culture (VISART) VIII",
+  "short_name": "VISART",
+  "edition_number": 8,
+  "official_workshop_url": "https://visarts.eu/",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "half-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Stuart James",
+      "role": "main organizer",
+      "email": "stuart.a.james@durham.ac.uk",
+      "affiliation": "Durham University / IIT"
+    },
+    {
+      "name": "Piera Riccio",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Amsterdam"
+    },
+    {
+      "name": "Eva Cetinic",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Zurich"
+    },
+    {
+      "name": "Amanda Wasielewski",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Uppsala University"
+    },
+    {
+      "name": "Nanne van Noord",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Amsterdam"
+    },
+    {
+      "name": "Peter Bell",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Marburg"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": "2026-06-29",
+    "notification_date": "2026-08-05",
+    "camera_ready": "2026-08-15",
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": "<2周",
+  "days_until_deadline": 3,
+  "tracks": [
+    "Computer Vision for Art & Culture (Archival Track)",
+    "Uses and Reflection of Computer Vision for Art (Non-Archival Track)"
+  ],
+  "challenges": [],
+  "challenge_details": [],
+  "prizes": null,
+  "related_resources": [
+    "https://visarts.eu/",
+    "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/VISART"
+  ],
+  "papers": [
+    {
+      "paper_id": "2112.03111",
+      "title": "Ethics and Creativity in Computer Vision",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2112.03111",
+      "pdf_url": "https://arxiv.org/pdf/2112.03111.pdf",
+      "pdf_path": "papers/01-2112.03111/2112.03111.pdf",
+      "metadata_path": "papers/01-2112.03111/paper_metadata.json",
+      "interpretation_path": "papers/01-2112.03111/paper_interpretation.md",
+      "publish_date": "2021-12-06",
+      "citation_count": 24,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Vision for Art and Culture (VISART) VIII”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Vision for Art and Culture (VISART) VIII"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "14 pages for full papers or 4 pages for extended abstracts, including figures/tables, LNCS/ECCV 2026 style; references may use additional pages",
+    "review_type": "double-blind peer review by at least three reviewers",
+    "publication_venue": "ECCV workshop proceedings for full/archival track; extended abstracts do not appear in proceedings",
+    "double_blind": true,
+    "supplementary_allowed": true,
+    "arxiv_policy": null
+  },
+  "keynotes": [],
+  "previous_editions": [
+    {
+      "year": 2012,
+      "url": "http://printart.isr.ist.utl.pt/visart2012/"
+    },
+    {
+      "year": 2014,
+      "url": "http://printart.isr.ist.utl.pt/visart2014/"
+    },
+    {
+      "year": 2016,
+      "url": "http://printart.isr.ist.utl.pt/visart/"
+    },
+    {
+      "year": 2018,
+      "url": "https://visarts.eu/past-workshops/2018/"
+    },
+    {
+      "year": 2020,
+      "url": "https://visarts.eu/past-events/visart-2020"
+    },
+    {
+      "year": 2022,
+      "url": "https://visarts.eu/past-events/visart-2022"
+    },
+    {
+      "year": 2024,
+      "url": "https://visarts.eu/past-events/visart-2024"
+    }
+  ],
+  "participation_feasibility": {
+    "participation_difficulty": "中等",
+    "required_compute": "单卡或无需大规模训练",
+    "required_expertise": [
+      "computer vision for art",
+      "digital humanities",
+      "vision-language models",
+      "cultural heritage"
+    ],
+    "data_availability": "论文投稿为主；无公开 challenge 数据集要求",
+    "baseline_availability": null,
+    "team_size_recommendation": "1-2 人",
+    "estimated_time_investment": "1-3 周",
+    "registration_required": true,
+    "registration_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/VISART",
+    "deadline_urgency": "<2周",
+    "days_until_deadline": 3,
+    "is_deadline_passed": false
+  },
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方 workshop 列表确认标题、半天时长与联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://visarts.eu/",
+      "accessed_at": "2026-06-26",
+      "note": "官网确认 tracks、投稿说明、日期、组织者、往届链接和 OpenReview。"
+    },
+    {
+      "type": "openreview",
+      "url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/VISART",
+      "accessed_at": "2026-06-26",
+      "note": "OpenReview group 确认投稿入口。"
+    }
+  ],
+  "gaps": [
+    "Keynote 和 panel 具体人名/题目未在当前页面文本中公开。",
+    "arXiv policy 未明确说明。"
+  ],
+  "student_action_items": [
+    "6月29日 22:00 UTC 前提交 full paper 或 extended abstract。",
+    "若技术实验不足，可考虑走 non-archival reflective extended abstract，但需明确艺术/文化/视觉批判问题意识。"
+  ],
+  "last_updated": "2026-06-26"
+}

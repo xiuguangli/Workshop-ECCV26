@@ -1,0 +1,137 @@
+{
+  "id": 83,
+  "slug": "human-inspired-computer-vision",
+  "title": "Human-inspired Computer Vision",
+  "short_name": "HCV",
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://sites.google.com/view/hcvworkshop2026/",
+  "main_organizer": "Lucia Schiatti",
+  "main_contact_email": "lucia.schiatti@iit.it",
+  "organizers": [
+    {
+      "name": "Lucia Schiatti",
+      "role": "organizer",
+      "email": "lucia.schiatti@iit.it",
+      "affiliation": "University of Genoa / Italian Institute of Technology"
+    },
+    {
+      "name": "Mengmi Zhang",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Nanyang Technological University"
+    },
+    {
+      "name": "Yen-Ling Kuo",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Virginia"
+    },
+    {
+      "name": "Vittorio Cuculo",
+      "role": "organizer",
+      "email": "vittorio.cuculo@unimore.it",
+      "affiliation": "University of Modena and Reggio Emilia"
+    },
+    {
+      "name": "Andrei Barbu",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Amazon"
+    }
+  ],
+  "topics_zh": [
+    "人类启发视觉",
+    "神经科学与计算机视觉",
+    "认知视觉",
+    "生物启发感知"
+  ],
+  "topics_en": [
+    "human-inspired computer vision",
+    "neuroscience and computer vision",
+    "cognitive vision",
+    "bio-inspired perception"
+  ],
+  "summary_zh": "HCV 第三届希望连接机器感知与生物视觉系统，把神经科学、心理学与认知科学的发现引入计算机视觉，主题包括仿生视觉、视觉注意、皮层识别网络、多模态感觉融合、retinal processing、认知架构和 social context 中的视觉建模。",
+  "summary_en": "The 3rd HCV workshop bridges machine perception and biological vision by integrating neuroscience, psychology, and cognitive science into computer vision, covering computational, biological, and cognitive aspects of vision.",
+  "cfp_url": "https://sites.google.com/view/hcvworkshop2026/call-for-papers",
+  "submission_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/HCV",
+  "important_dates": {
+    "submission_deadline": "2026-07-10",
+    "notification_date": "2026-08-07",
+    "camera_ready": "2026-08-13",
+    "workshop_date": null,
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": false,
+    "has_keynote": true,
+    "has_panel": null,
+    "has_schedule": null
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方列表确认标题、半天时长与主联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://sites.google.com/view/hcvworkshop2026/",
+      "accessed_at": "2026-06-26",
+      "note": "官网确认主题、speakers、组织者和往届链接。"
+    },
+    {
+      "type": "official_dates",
+      "url": "https://sites.google.com/view/hcvworkshop2026/important-dates",
+      "accessed_at": "2026-06-26",
+      "note": "Important Dates 页面确认 regular/extended 两条投稿时间线。"
+    },
+    {
+      "type": "openreview",
+      "url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/HCV",
+      "accessed_at": "2026-06-26",
+      "note": "OpenReview group 确认 archival submission venue；另有 extended abstracts venue。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "1808.03998",
+      "title": "Enhancing camera surveillance using computer vision: a research note",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/1808.03998",
+      "pdf_url": "https://arxiv.org/pdf/1808.03998.pdf",
+      "pdf_path": "papers/01-1808.03998/1808.03998.pdf",
+      "metadata_path": "papers/01-1808.03998/paper_metadata.json",
+      "interpretation_path": "papers/01-1808.03998/paper_interpretation.md",
+      "publish_date": "2018-08-12",
+      "citation_count": 35,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Human-inspired Computer Vision”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Human-inspired Computer Vision"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [
+    "important_dates.workshop_date",
+    "activities.has_panel",
+    "activities.has_schedule",
+    "官网只写 8th or 9th September 2026，未确认 exact workshop date。",
+    "supplementary、arXiv policy、panel/schedule 未明确公开。"
+  ],
+  "status": "enriched"
+}

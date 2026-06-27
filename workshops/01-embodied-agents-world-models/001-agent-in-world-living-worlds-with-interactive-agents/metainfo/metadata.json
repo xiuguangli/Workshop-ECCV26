@@ -1,0 +1,90 @@
+{
+  "id": 1,
+  "slug": "agent-in-world-living-worlds-with-interactive-agents",
+  "title": "Agent in World: Living Worlds with Interactive Agents",
+  "short_name": null,
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": null,
+  "main_organizer": "Zhixiang Wang",
+  "main_contact_email": "wangzx1994@gmail.com",
+  "organizers": [
+    {
+      "name": "Zhixiang Wang",
+      "role": "main organizer",
+      "email": "wangzx1994@gmail.com",
+      "affiliation": "Shanda AI Research Tokyo"
+    }
+  ],
+  "topics_zh": [
+    "智能体"
+  ],
+  "topics_en": [
+    "intelligent agents"
+  ],
+  "summary_zh": "该 workshop 主要围绕交互式智能体以及在生活化虚拟世界中运行的 Agent 展开。聚焦物理级生成仿真、因果关系分析与人机协同。由东京大学博士、Shanda AI Research 团队负责人汪智祥主导。本目录除整理结构化日程信息外，还补充了代表性前沿论文以助于快速理清该领域脉络。",
+  "summary_en": "This workshop centers on intelligent agents in the context of \"Agent in World: Living Worlds with Interactive Agents\". The ECCV 2026 official workshops page currently confirms it as a half-day event. This workspace also adds openly downloadable representative papers because many official accepted-paper lists are not yet public.",
+  "cfp_url": null,
+  "submission_url": null,
+  "important_dates": {
+    "submission_deadline": null,
+    "notification_date": null,
+    "camera_ready": null,
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": false,
+    "has_keynote": true,
+    "has_panel": true,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2605.14398",
+      "title": "Coding Agent Is Good As World Simulator",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2605.14398",
+      "pdf_url": "https://arxiv.org/pdf/2605.14398.pdf",
+      "pdf_path": "papers/01-2605.14398/2605.14398.pdf",
+      "metadata_path": "papers/01-2605.14398/paper_metadata.json",
+      "interpretation_path": "papers/01-2605.14398/paper_interpretation.md",
+      "publish_date": "2026-05-14",
+      "citation_count": null,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Agent in World: Living Worlds with Interactive Agents”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Agent in World: Living Worlds with Interactive Agents"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [
+    "official_workshop_url",
+    "cfp_url",
+    "submission_url",
+    "important_dates.submission_deadline",
+    "important_dates.notification_date",
+    "important_dates.camera_ready"
+  ],
+  "status": "partially_enriched"
+}

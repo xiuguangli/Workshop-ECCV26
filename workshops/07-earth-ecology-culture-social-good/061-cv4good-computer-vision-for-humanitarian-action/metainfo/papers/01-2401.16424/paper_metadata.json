@@ -1,0 +1,246 @@
+{
+  "paper_id": "2401.16424",
+  "title": "Computer Vision for Primate Behavior Analysis in the Wild",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2401.16424",
+  "pdf_url": "https://arxiv.org/pdf/2401.16424.pdf",
+  "pdf_path": "papers/01-2401.16424/2401.16424.pdf",
+  "metadata_path": "papers/01-2401.16424/paper_metadata.json",
+  "interpretation_path": "papers/01-2401.16424/paper_interpretation.md",
+  "publish_date": "2024-01-29",
+  "citation_count": 19,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“CV4GOOD: Computer Vision for Humanitarian Action”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "CV4GOOD: Computer Vision for Humanitarian Action",
+  "authors": [
+    {
+      "name": "Richard Vogg",
+      "affiliations": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "name": "Timo Lüddecke",
+      "affiliations": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "name": "Jonathan Henrich",
+      "affiliations": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "name": "Sharmita Dey",
+      "affiliations": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "name": "Matthias Nuske",
+      "affiliations": [
+        "3",
+        "3"
+      ]
+    },
+    {
+      "name": "Valentin Hassler",
+      "affiliations": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "name": "Derek Murphy",
+      "affiliations": [
+        "4",
+        "5",
+        "4",
+        "5",
+        "6",
+        "7"
+      ]
+    },
+    {
+      "name": "Julia Fischer",
+      "affiliations": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "6",
+        "7"
+      ]
+    },
+    {
+      "name": "Julia Ostner",
+      "affiliations": [
+        "6",
+        "8",
+        "9",
+        "6",
+        "8",
+        "9"
+      ]
+    },
+    {
+      "name": "Oliver Schülke",
+      "affiliations": [
+        "6",
+        "8",
+        "9",
+        "6",
+        "8",
+        "9"
+      ]
+    },
+    {
+      "name": "Peter M. Kappeler",
+      "affiliations": [
+        "6",
+        "10",
+        "11",
+        "6",
+        "10",
+        "11"
+      ]
+    },
+    {
+      "name": "Claudia Fichtel",
+      "affiliations": [
+        "6",
+        "10",
+        "6",
+        "10"
+      ]
+    },
+    {
+      "name": "Alexander Gail",
+      "affiliations": [
+        "6",
+        "7",
+        "12",
+        "13",
+        "6",
+        "7",
+        "12",
+        "13"
+      ]
+    },
+    {
+      "name": "Stefan Treue",
+      "affiliations": [
+        "6",
+        "7",
+        "12",
+        "13",
+        "6",
+        "7",
+        "12",
+        "13"
+      ]
+    },
+    {
+      "name": "Hansjörg Scherberger",
+      "affiliations": [
+        "6",
+        "7",
+        "14",
+        "15",
+        "6",
+        "7",
+        "14",
+        "15"
+      ]
+    },
+    {
+      "name": "Florentin Wörgötter",
+      "affiliations": [
+        "3",
+        "6",
+        "7",
+        "3",
+        "6",
+        "7"
+      ]
+    },
+    {
+      "name": "Alexander S. Ecker",
+      "affiliations": [
+        "1",
+        "6",
+        "7",
+        "16",
+        "1",
+        "6",
+        "7",
+        "16"
+      ]
+    }
+  ],
+  "abstract": "Advances in computer vision as well as increasingly widespread video-based behavioral monitoring have great potential for transforming how we study animal cognition and behavior. However, there is still a fairly large gap between the exciting prospects and what can actually be achieved in practice today, especially in videos from the wild. With this perspective paper, we want to contribute towards closing this gap, by guiding behavioral scientists in what can be expected from current methods and steering computer vision researchers towards problems that are relevant to advance research in animal behavior. We start with a survey of the state-of-the-art methods for computer vision problems that are directly relevant to the video-based study of animal behavior, including object detection, multi-individual tracking, individual identification, and (inter)action recognition. We then review methods for effort-efficient learning, which is one of the biggest challenges from a practical perspective. Finally, we close with an outlook into the future of the emerging field of computer vision for animal behavior, where we argue that the field should develop approaches to unify detection, tracking, identification and (inter)action recognition in a single, video-based framework.",
+  "tldr": "This perspective paper identifies four core computer vision tasks—animal detection, multi-animal tracking, individual identification, and action understanding—as essential for automated primate behavior analysis in wild settings. It highlights the current limitations of existing methods in natural environments due to visual complexity, occlusion, and lack of labeled data, and advocates for a shift from frame-by-frame processing to video-level modeling. The paper emphasizes effort-efficient learning strategies, such as selective annotation and weak supervision, to reduce labeling costs, and calls for future research to treat video as a first-class data structure rather than a sequence of frames.",
+  "categories": [
+    "cs.CV",
+    "q-bio.QM"
+  ],
+  "keywords": [
+    "wild animal tracking",
+    "action recognition in natural scenes",
+    "multi-individual behavior analysis",
+    "effort-efficient learning",
+    "video-level modeling"
+  ],
+  "venue": "Nature Methods",
+  "journal_name": "Nature Methods",
+  "token_count": 43644,
+  "sections": [
+    {
+      "name": "Methods for primate behavior analysis",
+      "tldr": "The paper proposes a computer vision methodology centered on bounding box-based object detection, multi-animal tracking, individual identification, and action understanding to enable structured, individualized analysis of primate behavior in wild videos, with bounding boxes identified as a flexible and efficient intermediate representation for building generalizable models.",
+      "token_count": 4120
+    },
+    {
+      "name": "Methods for effort-efficient learning",
+      "tldr": "The paper proposes effort-efficient learning techniques—such as transfer learning, self-supervised learning, and weakly supervised learning—to maximize model performance while minimizing manual annotation costs, particularly in scenarios with limited or imperfect labels like animal behavior analysis in the wild.",
+      "token_count": 1515
+    },
+    {
+      "name": "Avenues for Future Research",
+      "tldr": "Future research in animal behavior analysis should prioritize video-level methods over frame-by-frame image-based approaches to better capture spatio-temporal dynamics, handle occlusion, and improve robustness in complex, real-world scenarios.",
+      "token_count": 3137
+    },
+    {
+      "name": "Conclusion",
+      "tldr": "The section concludes that generic computer vision methods show promise for surpassing specialized techniques in wild animal behavior analysis, but greater focus is needed on effort-efficient learning, task unification, and interdisciplinary collaboration to develop practical and comprehensive behavioral analysis tools.",
+      "token_count": 267
+    },
+    {
+      "name": "Appendix A Foundations",
+      "tldr": "This section outlines the foundational components of neural networks in computer vision, including backbones, pre-training, transfer learning, and task heads, emphasizing how pre-trained models enable efficient and effective learning for specific tasks.",
+      "token_count": 939
+    },
+    {
+      "name": "Appendix B Methods for Primate Behavior Analysis",
+      "tldr": "The paper proposes a detection transformer (DETR) approach that uses a transformer architecture to directly predict object bounding boxes and class labels in a single end-to-end framework, eliminating the need for anchor boxes or intermediate feature maps by modeling the detection task as a set prediction problem.",
+      "token_count": 8043
+    },
+    {
+      "name": "Appendix C Methods for effort-efficient learning",
+      "tldr": "The paper proposes a transfer learning approach that leverages self-supervised pre-training on large unlabeled datasets to learn generalizable features, enabling zero-shot adaptation to target tasks through foundation models that understand both visual and textual information.",
+      "token_count": 3844
+    },
+    {
+      "name": "Appendix D GPT4-V Image Descriptions",
+      "tldr": "GPT4-V produces generally accurate but often erroneous descriptions of in-the-wild primate images, making it unsuitable as a standalone tool for primate behavior analysis.",
+      "token_count": 164
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

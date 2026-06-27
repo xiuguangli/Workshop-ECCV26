@@ -1,0 +1,255 @@
+{
+  "workshop_id": 28,
+  "title": "DriveX – Foundation Models for Autonomous Driving",
+  "short_name": "DriveX",
+  "edition_number": 1,
+  "official_workshop_url": "https://drivex-workshop.github.io/eccv2026/",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "full-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Walter Zimmer",
+      "role": "main organizer",
+      "email": "wz@ucla.edu",
+      "affiliation": "University of California, Los Angeles & Technical University of Munich"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": "2026-07-15",
+    "notification_date": "2026-08-01",
+    "camera_ready": "2026-08-15",
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": "可参赛",
+  "days_until_deadline": 19,
+  "tracks": [
+    "Archival Track",
+    "Non-Archival Track"
+  ],
+  "challenges": [
+    "TUMTraf-V2X",
+    "doScenes",
+    "MDrive",
+    "nuReasoning",
+    "HetroD",
+    "UrbanTwin Sim2Real LUMPI",
+    "UrbanTwin Sim2Real V2X-Real"
+  ],
+  "challenge_details": [
+    {
+      "challenge_name": "TUMTraf-V2X",
+      "challenge_url": "https://www.codabench.org/competitions/14044",
+      "platform": "CodaBench",
+      "registration_url": "https://www.codabench.org/competitions/14044",
+      "registration_deadline": null,
+      "submission_deadline": "2026-08-15",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "dataset": {
+        "name": "TUMTraf V2X cooperative perception dataset",
+        "download_url": "https://www.codabench.org/competitions/14044",
+        "size": "TUMTraf-V2X dataset with 3D boxes",
+        "format": "Point clouds / LiDAR / Camera images",
+        "license": "open",
+        "requires_application": false
+      },
+      "evaluation": {
+        "metrics": [
+          "3D Object Detection mAP",
+          "3D Tracking MOTA"
+        ],
+        "evaluation_server_url": null,
+        "test_set_availability": "hidden"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": "https://www.codabench.org/competitions/14044",
+      "prizes": {
+        "has_prize": true,
+        "total_amount": "$100 + certificate",
+        "breakdown": "1st place: $100"
+      },
+      "rules_url": "https://www.codabench.org/competitions/14044"
+    },
+    {
+      "challenge_name": "doScenes",
+      "challenge_url": "https://mi3-lab.github.io/doScenes_challenge",
+      "platform": "Custom / GitHub",
+      "registration_url": "https://mi3-lab.github.io/doScenes_challenge",
+      "registration_deadline": null,
+      "submission_deadline": "2026-08-15",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "dataset": {
+        "name": "doScenes natural language instruction dataset",
+        "download_url": "https://mi3-lab.github.io/doScenes_challenge",
+        "size": "Lidar-camera text sequence data",
+        "format": "JSON / Python dataloader",
+        "license": "open",
+        "requires_application": false
+      },
+      "evaluation": {
+        "metrics": [
+          "FID",
+          "FVD",
+          "Adherence score"
+        ],
+        "evaluation_server_url": null,
+        "test_set_availability": "submission-based"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": null,
+      "prizes": {
+        "has_prize": true,
+        "total_amount": "$100 + certificate",
+        "breakdown": "1st place: $100"
+      },
+      "rules_url": "https://mi3-lab.github.io/doScenes_challenge"
+    },
+    {
+      "challenge_name": "MDrive",
+      "challenge_url": "https://mdrive-challenge.github.io/",
+      "platform": "Custom / GitHub",
+      "registration_url": "https://mdrive-challenge.github.io/",
+      "registration_deadline": null,
+      "submission_deadline": "2026-08-15",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "dataset": {
+        "name": "MDrive multi-agent reasoning dataset",
+        "download_url": "https://mdrive-challenge.github.io/",
+        "size": "Multi-agent trajectory simulation files",
+        "format": "JSON / ROSBAG",
+        "license": "open",
+        "requires_application": false
+      },
+      "evaluation": {
+        "metrics": [
+          "Collision Rate",
+          "Goal Success Rate"
+        ],
+        "evaluation_server_url": null,
+        "test_set_availability": "submission-based"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": null,
+      "prizes": {
+        "has_prize": true,
+        "total_amount": "$100 + certificate",
+        "breakdown": "1st place: $100"
+      },
+      "rules_url": "https://mdrive-challenge.github.io/"
+    }
+  ],
+  "prizes": "Winner prizes of $100 for top challenges and award certificates",
+  "related_resources": [
+    "https://drivex-workshop.github.io/eccv2026/",
+    "https://www.codabench.org/competitions/14044"
+  ],
+  "papers": [
+    {
+      "paper_id": "2401.08045",
+      "title": "Forging Vision Foundation Models for Autonomous Driving: Challenges, Methodologies, and Opportunities",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2401.08045",
+      "pdf_url": "https://arxiv.org/pdf/2401.08045.pdf",
+      "pdf_path": "papers/01-2401.08045/2401.08045.pdf",
+      "metadata_path": "papers/01-2401.08045/paper_metadata.json",
+      "interpretation_path": "papers/01-2401.08045/paper_interpretation.md",
+      "publish_date": "2024-01-16",
+      "citation_count": 30,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“DriveX – Foundation Models for Autonomous Driving”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "DriveX – Foundation Models for Autonomous Driving"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "ECCV format, up to 14 pages for archival papers, 4-8 pages for non-archival",
+    "review_type": "peer review",
+    "publication_venue": "ECCV 2026 workshop proceedings",
+    "double_blind": true,
+    "supplementary_allowed": true,
+    "arxiv_policy": true
+  },
+  "keynotes": [
+    {
+      "speaker_name": "Andreas Geiger",
+      "affiliation": "University of Tübingen",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Cordelia Schmid",
+      "affiliation": "INRIA",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Marco Pavone",
+      "affiliation": "Stanford University & NVIDIA",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Ashok Elluswamy",
+      "affiliation": "Tesla",
+      "talk_title": null,
+      "speaker_homepage": null
+    }
+  ],
+  "previous_editions": [],
+  "participation_feasibility": {
+    "participation_difficulty": "高",
+    "required_compute": "集群/多卡",
+    "required_expertise": [
+      "cooperative autonomy",
+      "foundation models",
+      "3D lidar perception",
+      "sim-to-real"
+    ],
+    "data_availability": "公开",
+    "baseline_availability": null,
+    "team_size_recommendation": "2-4 人",
+    "estimated_time_investment": "3-6 周",
+    "registration_required": true,
+    "registration_url": "https://drivex-workshop.github.io/eccv2026/",
+    "deadline_urgency": "可参赛",
+    "days_until_deadline": 19,
+    "is_deadline_passed": false
+  },
+  "student_action_items": [
+    "在 CodaBench 上注册参加 TUMTraf-V2X 协同感知挑战赛",
+    "下载 doScenes、MDrive 或 nuReasoning 的长尾仿真驾驶场景数据集",
+    "在 7月15日前将 Archival 论文提交至 OpenReview"
+  ],
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://drivex-workshop.github.io/eccv2026/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "gaps": [],
+  "last_updated": "2026-06-26"
+}

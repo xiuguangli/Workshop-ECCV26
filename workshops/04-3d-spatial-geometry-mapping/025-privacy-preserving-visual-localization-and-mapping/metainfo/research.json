@@ -1,0 +1,99 @@
+{
+  "workshop_id": 25,
+  "title": "Privacy-Preserving Visual Localization and Mapping",
+  "short_name": null,
+  "edition_number": 1,
+  "official_workshop_url": null,
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "half-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Torsten Sattler",
+      "role": "main organizer",
+      "email": "torsten.sattler@cvut.cz",
+      "affiliation": "Czech Technical University in Prague"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": null,
+    "notification_date": null,
+    "camera_ready": null,
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": "已过期",
+  "days_until_deadline": null,
+  "tracks": [],
+  "challenges": [],
+  "challenge_details": [],
+  "prizes": null,
+  "related_resources": [],
+  "papers": [
+    {
+      "paper_id": "2604.12068",
+      "title": "Privacy-Preserving Structureless Visual Localization via Image Obfuscation",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2604.12068",
+      "pdf_url": "https://arxiv.org/pdf/2604.12068.pdf",
+      "pdf_path": "papers/01-2604.12068/2604.12068.pdf",
+      "metadata_path": "papers/01-2604.12068/paper_metadata.json",
+      "interpretation_path": "papers/01-2604.12068/paper_interpretation.md",
+      "publish_date": "2026-04-13",
+      "citation_count": 0,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Privacy-Preserving Visual Localization and Mapping”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Privacy-Preserving Visual Localization and Mapping"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "ECCV format, submission details unavailable",
+    "review_type": "peer review",
+    "publication_venue": "ECCV 2026 workshop proceedings",
+    "double_blind": true,
+    "supplementary_allowed": null,
+    "arxiv_policy": null
+  },
+  "keynotes": [],
+  "previous_editions": [],
+  "participation_feasibility": {
+    "participation_difficulty": "高",
+    "required_compute": "单卡到多卡",
+    "required_expertise": [
+      "visual localization",
+      "structure-from-motion",
+      "privacy protection",
+      "representation learning"
+    ],
+    "data_availability": "公开",
+    "baseline_availability": null,
+    "team_size_recommendation": "1-2 人",
+    "estimated_time_investment": "2-3 周",
+    "registration_required": false,
+    "registration_url": null,
+    "deadline_urgency": "已过期",
+    "days_until_deadline": null,
+    "is_deadline_passed": true
+  },
+  "student_action_items": [
+    "关注 Torsten Sattler 等组织者发布的安全视觉定位与重建的研讨会日程"
+  ],
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    }
+  ],
+  "gaps": [
+    "official_workshop_url",
+    "cfp_url",
+    "submission_url",
+    "important_dates.submission_deadline",
+    "important_dates.notification_date",
+    "important_dates.camera_ready"
+  ],
+  "last_updated": "2026-06-26"
+}

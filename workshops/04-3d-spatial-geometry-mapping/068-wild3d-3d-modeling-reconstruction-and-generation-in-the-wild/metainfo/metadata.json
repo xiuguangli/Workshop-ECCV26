@@ -1,0 +1,101 @@
+{
+  "id": 68,
+  "slug": "wild3d-3d-modeling-reconstruction-and-generation-in-the-wild",
+  "title": "Wild3D: 3D Modeling, Reconstruction, and Generation in the Wild",
+  "short_name": "Wild3D",
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": null,
+  "main_organizer": "Wei-Chiu Ma",
+  "main_contact_email": "weichiu@cornell.edu",
+  "organizers": [
+    {
+      "name": "Wei-Chiu Ma",
+      "role": "main organizer",
+      "email": "weichiu@cornell.edu",
+      "affiliation": "Cornell University"
+    }
+  ],
+  "topics_zh": [
+    "野外三维视觉",
+    "三维建模",
+    "三维重建",
+    "三维生成"
+  ],
+  "topics_en": [
+    "in-the-wild 3D vision",
+    "3D modeling",
+    "3D reconstruction",
+    "3D generation"
+  ],
+  "summary_zh": "Wild3D 关注真实开放环境中的 3D 建模、重建与生成。ECCV 官方列表确认该 workshop 为半天活动，主联系人为 Wei-Chiu Ma；本轮未找到能够明确对应 ECCV 2026 的公开官网、CFP 或 OpenReview 页面，因此重要日期、投稿信息和活动形态保持空值。",
+  "summary_en": "Wild3D focuses on 3D modeling, reconstruction, and generation in unconstrained real-world settings. No public ECCV 2026-specific website or submission page was verified in this pass.",
+  "cfp_url": null,
+  "submission_url": null,
+  "important_dates": {
+    "submission_deadline": null,
+    "notification_date": null,
+    "camera_ready": null,
+    "workshop_date": null,
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": null,
+    "has_keynote": null,
+    "has_panel": null,
+    "has_schedule": null
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方 workshop 列表确认标题、半天时长与联系人。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2603.16816",
+      "title": "WildDepth: A Multimodal Dataset for 3D Wildlife Perception and Depth Estimation",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2603.16816",
+      "pdf_url": "https://arxiv.org/pdf/2603.16816.pdf",
+      "pdf_path": "papers/01-2603.16816/2603.16816.pdf",
+      "metadata_path": "papers/01-2603.16816/paper_metadata.json",
+      "interpretation_path": "papers/01-2603.16816/paper_interpretation.md",
+      "publish_date": "2026-03-17",
+      "citation_count": null,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Wild3D: 3D Modeling, Reconstruction, and Generation in the Wild”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Wild3D: 3D Modeling, Reconstruction, and Generation in the Wild"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [
+    "official_workshop_url",
+    "cfp_url",
+    "submission_url",
+    "important_dates.submission_deadline",
+    "important_dates.notification_date",
+    "important_dates.camera_ready",
+    "important_dates.workshop_date",
+    "activities.has_challenge",
+    "activities.has_keynote",
+    "activities.has_panel",
+    "activities.has_schedule"
+  ],
+  "status": "partially_enriched"
+}

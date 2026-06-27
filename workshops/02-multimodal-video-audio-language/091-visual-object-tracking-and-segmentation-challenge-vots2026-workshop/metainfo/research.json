@@ -1,0 +1,467 @@
+{
+  "workshop_id": 91,
+  "title": "Visual Object Tracking and Segmentation Challenge VOTS2026 Workshop",
+  "short_name": "VOTS2026",
+  "edition_number": null,
+  "official_workshop_url": "https://www.votchallenge.net/vots2026/",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "half-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Matej Kristan",
+      "role": "organizer",
+      "email": "matej.kristan@fri.uni-lj.si",
+      "affiliation": "University of Ljubljana"
+    },
+    {
+      "name": "Jiri Matas",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Czech Technical University in Prague"
+    },
+    {
+      "name": "Alan Lukezic",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Ljubljana"
+    },
+    {
+      "name": "Pavel Tokmakov",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Toyota Research Institute"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": "2026-06-28",
+    "notification_date": "2026-07-13",
+    "camera_ready": null,
+    "workshop_date": "2026-09-09",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": "<2周",
+  "days_until_deadline": 2,
+  "tracks": [
+    "VOTS2026 Challenge",
+    "VOTSt2026 Challenge",
+    "VOTSp2026 Challenge",
+    "VOTSr2026 Challenge"
+  ],
+  "challenges": [
+    {
+      "challenge_name": "VOTS2026 Challenge",
+      "challenge_url": "https://www.votchallenge.net/vots2026/challenges.html",
+      "platform": "VOT challenge toolkit + AIHub evaluation server",
+      "registration_url": "https://forms.gle/rJWGNdRrWsY5gPB68",
+      "registration_deadline": null,
+      "submission_deadline": "2026-06-28",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Track and segment one or more visual objects initialized by segmentation masks in the first frame.",
+      "input": "Video sequence plus one or more first-frame segmentation masks.",
+      "output": "Segmentation masks for the initialized target objects in subsequent frames.",
+      "dataset": {
+        "name": "VOTS2026 dataset",
+        "download_url": "https://www.votchallenge.net/vots2026/dataset.html",
+        "size": "Development set has 4 sequences; competition ground truth is server-side/hidden.",
+        "format": "video sequences with segmentation masks",
+        "license": null,
+        "requires_application": false
+      },
+      "evaluation": {
+        "metrics": null,
+        "evaluation_server_url": "https://eu.aihub.ml/competitions/262",
+        "test_set_availability": "hidden / submission-based"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": "Official page lists AOT as the baseline; numeric score not publicly confirmed."
+      },
+      "leaderboard_url": "https://www.votchallenge.net/vots2026/leaderboards.html",
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://www.votchallenge.net/vots2026/participation.html"
+    },
+    {
+      "challenge_name": "VOTSt2026 Challenge",
+      "challenge_url": "https://www.votchallenge.net/vots2026/challenges.html",
+      "platform": "VOT challenge toolkit + AIHub evaluation server",
+      "registration_url": "https://forms.gle/32okSSRfhbbg2t3Z8",
+      "registration_deadline": null,
+      "submission_deadline": "2026-06-28",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Track general objects that undergo topological transformations.",
+      "input": "Video sequence with target initialization, including transformative object cases.",
+      "output": "Target segmentation/tracking results over time.",
+      "dataset": {
+        "name": "VOTSt2026 / VOST-related transformative tracking data",
+        "download_url": "https://www.vostdataset.org/",
+        "size": null,
+        "format": "video object segmentation/tracking data",
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": null,
+        "evaluation_server_url": "https://eu.aihub.ml/competitions/261",
+        "test_set_availability": "hidden / submission-based"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": "Official page lists RMem as the baseline; numeric score not publicly confirmed."
+      },
+      "leaderboard_url": "https://www.votchallenge.net/vots2026/leaderboards.html",
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://www.votchallenge.net/vots2026/participation.html"
+    },
+    {
+      "challenge_name": "VOTSp2026 Challenge",
+      "challenge_url": "https://www.votchallenge.net/vots2026/challenges.html",
+      "platform": "VOT challenge toolkit + AIHub evaluation server",
+      "registration_url": "https://forms.gle/CWMNkgap61AS2Wuw6",
+      "registration_deadline": null,
+      "submission_deadline": "2026-06-28",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Point tracking challenge for tracking dense or sparse points through video.",
+      "input": "Video sequence and point initialization/query information.",
+      "output": "Tracked point trajectories or point locations over subsequent frames.",
+      "dataset": {
+        "name": "VOTSp2026 point-tracking dataset",
+        "download_url": "https://www.votchallenge.net/vots2026/dataset.html",
+        "size": null,
+        "format": "video point-tracking data",
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": null,
+        "evaluation_server_url": "https://eu.aihub.ml/competitions/263",
+        "test_set_availability": "hidden / submission-based"
+      },
+      "baseline": {
+        "code_url": "https://github.com/aharley/votsp-starter",
+        "paper_url": "https://arxiv.org/abs/2506.07310",
+        "performance": "Official page points to AllTracker/starter resources; numeric score not publicly confirmed."
+      },
+      "leaderboard_url": "https://www.votchallenge.net/vots2026/leaderboards.html",
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://www.votchallenge.net/vots2026/participation.html"
+    },
+    {
+      "challenge_name": "VOTSr2026 Challenge",
+      "challenge_url": "https://www.votchallenge.net/vots2026/challenges.html",
+      "platform": "VOT challenge toolkit + AIHub evaluation server",
+      "registration_url": "https://forms.gle/eVKQGqWNT5uU6U1E7",
+      "registration_deadline": null,
+      "submission_deadline": "2026-06-28",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Referral tracking / tracking-by-description, where targets are specified by natural-language descriptions.",
+      "input": "Video sequence plus referring expression or textual description for the target object.",
+      "output": "Tracked target masks/locations matching the description.",
+      "dataset": {
+        "name": "VOTSr2026 referral tracking data / Referring Everything related resources",
+        "download_url": "https://refereverything.github.io",
+        "size": null,
+        "format": "video tracking data with referring expressions",
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": null,
+        "evaluation_server_url": "https://eu.aihub.ml/competitions/260",
+        "test_set_availability": "hidden / submission-based"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": "Official page lists REM as the baseline; numeric score not publicly confirmed."
+      },
+      "leaderboard_url": "https://www.votchallenge.net/vots2026/leaderboards.html",
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://www.votchallenge.net/vots2026/participation.html"
+    }
+  ],
+  "challenge_details": [
+    {
+      "challenge_name": "VOTS2026 Challenge",
+      "challenge_url": "https://www.votchallenge.net/vots2026/challenges.html",
+      "platform": "VOT challenge toolkit + AIHub evaluation server",
+      "registration_url": "https://forms.gle/rJWGNdRrWsY5gPB68",
+      "registration_deadline": null,
+      "submission_deadline": "2026-06-28",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Track and segment one or more visual objects initialized by segmentation masks in the first frame.",
+      "input": "Video sequence plus one or more first-frame segmentation masks.",
+      "output": "Segmentation masks for the initialized target objects in subsequent frames.",
+      "dataset": {
+        "name": "VOTS2026 dataset",
+        "download_url": "https://www.votchallenge.net/vots2026/dataset.html",
+        "size": "Development set has 4 sequences; competition ground truth is server-side/hidden.",
+        "format": "video sequences with segmentation masks",
+        "license": null,
+        "requires_application": false
+      },
+      "evaluation": {
+        "metrics": null,
+        "evaluation_server_url": "https://eu.aihub.ml/competitions/262",
+        "test_set_availability": "hidden / submission-based"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": "Official page lists AOT as the baseline; numeric score not publicly confirmed."
+      },
+      "leaderboard_url": "https://www.votchallenge.net/vots2026/leaderboards.html",
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://www.votchallenge.net/vots2026/participation.html"
+    },
+    {
+      "challenge_name": "VOTSt2026 Challenge",
+      "challenge_url": "https://www.votchallenge.net/vots2026/challenges.html",
+      "platform": "VOT challenge toolkit + AIHub evaluation server",
+      "registration_url": "https://forms.gle/32okSSRfhbbg2t3Z8",
+      "registration_deadline": null,
+      "submission_deadline": "2026-06-28",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Track general objects that undergo topological transformations.",
+      "input": "Video sequence with target initialization, including transformative object cases.",
+      "output": "Target segmentation/tracking results over time.",
+      "dataset": {
+        "name": "VOTSt2026 / VOST-related transformative tracking data",
+        "download_url": "https://www.vostdataset.org/",
+        "size": null,
+        "format": "video object segmentation/tracking data",
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": null,
+        "evaluation_server_url": "https://eu.aihub.ml/competitions/261",
+        "test_set_availability": "hidden / submission-based"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": "Official page lists RMem as the baseline; numeric score not publicly confirmed."
+      },
+      "leaderboard_url": "https://www.votchallenge.net/vots2026/leaderboards.html",
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://www.votchallenge.net/vots2026/participation.html"
+    },
+    {
+      "challenge_name": "VOTSp2026 Challenge",
+      "challenge_url": "https://www.votchallenge.net/vots2026/challenges.html",
+      "platform": "VOT challenge toolkit + AIHub evaluation server",
+      "registration_url": "https://forms.gle/CWMNkgap61AS2Wuw6",
+      "registration_deadline": null,
+      "submission_deadline": "2026-06-28",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Point tracking challenge for tracking dense or sparse points through video.",
+      "input": "Video sequence and point initialization/query information.",
+      "output": "Tracked point trajectories or point locations over subsequent frames.",
+      "dataset": {
+        "name": "VOTSp2026 point-tracking dataset",
+        "download_url": "https://www.votchallenge.net/vots2026/dataset.html",
+        "size": null,
+        "format": "video point-tracking data",
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": null,
+        "evaluation_server_url": "https://eu.aihub.ml/competitions/263",
+        "test_set_availability": "hidden / submission-based"
+      },
+      "baseline": {
+        "code_url": "https://github.com/aharley/votsp-starter",
+        "paper_url": "https://arxiv.org/abs/2506.07310",
+        "performance": "Official page points to AllTracker/starter resources; numeric score not publicly confirmed."
+      },
+      "leaderboard_url": "https://www.votchallenge.net/vots2026/leaderboards.html",
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://www.votchallenge.net/vots2026/participation.html"
+    },
+    {
+      "challenge_name": "VOTSr2026 Challenge",
+      "challenge_url": "https://www.votchallenge.net/vots2026/challenges.html",
+      "platform": "VOT challenge toolkit + AIHub evaluation server",
+      "registration_url": "https://forms.gle/eVKQGqWNT5uU6U1E7",
+      "registration_deadline": null,
+      "submission_deadline": "2026-06-28",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Referral tracking / tracking-by-description, where targets are specified by natural-language descriptions.",
+      "input": "Video sequence plus referring expression or textual description for the target object.",
+      "output": "Tracked target masks/locations matching the description.",
+      "dataset": {
+        "name": "VOTSr2026 referral tracking data / Referring Everything related resources",
+        "download_url": "https://refereverything.github.io",
+        "size": null,
+        "format": "video tracking data with referring expressions",
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": null,
+        "evaluation_server_url": "https://eu.aihub.ml/competitions/260",
+        "test_set_availability": "hidden / submission-based"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": "Official page lists REM as the baseline; numeric score not publicly confirmed."
+      },
+      "leaderboard_url": "https://www.votchallenge.net/vots2026/leaderboards.html",
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://www.votchallenge.net/vots2026/participation.html"
+    }
+  ],
+  "prizes": {
+    "has_prize": null,
+    "total_amount": null,
+    "breakdown": "Officially confirmed benefit is co-authorship opportunity for trackers outperforming baselines and satisfying source-code requirements; cash prizes not publicly confirmed."
+  },
+  "related_resources": [
+    "https://www.votchallenge.net/vots2026/",
+    "https://www.votchallenge.net/vots2026/challenges.html",
+    "https://www.votchallenge.net/vots2026/participation.html",
+    "https://www.votchallenge.net/vots2026/dataset.html",
+    "https://www.votchallenge.net/vots2026/leaderboards.html",
+    "https://github.com/aharley/votsp-starter",
+    "https://arxiv.org/abs/2506.07310"
+  ],
+  "papers": [
+    {
+      "paper_id": "2505.18111",
+      "title": "Adapting SAM 2 for Visual Object Tracking: 1st Place Solution for MMVPR Challenge Multi-Modal Tracking",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2505.18111",
+      "pdf_url": "https://arxiv.org/pdf/2505.18111.pdf",
+      "pdf_path": "papers/01-2505.18111/2505.18111.pdf",
+      "metadata_path": "papers/01-2505.18111/paper_metadata.json",
+      "interpretation_path": "papers/01-2505.18111/paper_interpretation.md",
+      "publish_date": "2025-05-23",
+      "citation_count": 0,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Visual Object Tracking and Segmentation Challenge VOTS2026 Workshop”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Visual Object Tracking and Segmentation Challenge VOTS2026 Workshop"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "Challenge result submissions through VOTS toolkit / AIHub servers; no separate paper CFP was confirmed on the public VOTS2026 pages.",
+    "review_type": "challenge evaluation and organizer analysis",
+    "publication_venue": "VOTS2026 results paper / workshop report for qualifying trackers",
+    "double_blind": null,
+    "supplementary_allowed": null,
+    "arxiv_policy": null
+  },
+  "keynotes": [],
+  "previous_editions": [
+    {
+      "year": 2025,
+      "url": "https://www.votchallenge.net/vots2025/"
+    }
+  ],
+  "previous_winners": [],
+  "previous_top_scores": [],
+  "trend_analysis": "VOTS 系列从传统单目标跟踪逐步扩展到分割式跟踪、拓扑变化对象、点跟踪和基于描述的开放词汇/语言条件跟踪。",
+  "participation_feasibility": {
+    "participation_difficulty": "高",
+    "required_compute": "多卡 GPU 更稳妥；轻量 tracker 可单卡完成实验但需要多次 server 验证",
+    "required_expertise": [
+      "visual object tracking",
+      "video object segmentation",
+      "point tracking",
+      "language-conditioned tracking",
+      "VOTS toolkit integration"
+    ],
+    "data_availability": "公开开发集 + server-side hidden competition set；通过 VOTS toolkit 和 AIHub evaluation server 提交。",
+    "baseline_availability": true,
+    "team_size_recommendation": "2-4 人",
+    "estimated_time_investment": "1-3 周冲刺验证；若从零开发强方法通常需要 1-2 个月",
+    "registration_required": true,
+    "registration_url": "https://www.votchallenge.net/vots2026/participation.html",
+    "deadline_urgency": "<2周",
+    "days_until_deadline": 2,
+    "is_deadline_passed": false
+  },
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方列表确认标题、半天时长与主联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://www.votchallenge.net/vots2026/",
+      "accessed_at": "2026-06-26",
+      "note": "官网确认 VOTS2026 日期、地点、四个子挑战和延期提交截止。"
+    },
+    {
+      "type": "challenge_page",
+      "url": "https://www.votchallenge.net/vots2026/challenges.html",
+      "accessed_at": "2026-06-26",
+      "note": "Challenges 页面确认 VOTS、VOTSt、VOTSp、VOTSr 的任务方向、评测服务器和注册入口。"
+    },
+    {
+      "type": "participation_page",
+      "url": "https://www.votchallenge.net/vots2026/participation.html",
+      "accessed_at": "2026-06-26",
+      "note": "Participation 页面确认工具链、提交流程、隐藏排行榜、co-authorship 与代码公开规则。"
+    }
+  ],
+  "gaps": [
+    "Cash prize、daily submission limit、team size、dataset license 和各指标数值未在公开页面明确确认。",
+    "Keynote / panel 信息未在 VOTS2026 公共页面明确确认。"
+  ],
+  "student_action_items": [
+    "立即确认是否赶得上 2026-06-28 结果提交截止。",
+    "安装最新版 VOTS toolkit 并跑通一个 baseline / existing tracker。",
+    "按目标子挑战分别完成 Google Form 注册和 AIHub server 提交。",
+    "若目标 co-authorship，提前准备可公开或会后公开的代码仓库。"
+  ],
+  "last_verified_at": "2026-06-26",
+  "evidence_note": "只记录能公开访问并能明确对应 ECCV 2026 workshop 的信息；未公开确认字段保持 null 或写入 gaps。"
+}

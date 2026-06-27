@@ -1,0 +1,107 @@
+{
+  "paper_id": "2410.03759",
+  "title": "Intelligent CAD 2.0",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2410.03759",
+  "pdf_url": "https://arxiv.org/pdf/2410.03759.pdf",
+  "pdf_path": "papers/01-2410.03759/2410.03759.pdf",
+  "metadata_path": "papers/01-2410.03759/paper_metadata.json",
+  "interpretation_path": "papers/01-2410.03759/paper_interpretation.md",
+  "publish_date": "2024-10-02",
+  "citation_count": 14,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“The Path to Manufacturing: Evolving 3D Generation to Intelligent Computer-Aided Design”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "The Path to Manufacturing: Evolving 3D Generation to Intelligent Computer-Aided Design",
+  "authors": [
+    {
+      "name": "Qiang Zou",
+      "affiliations": [
+        "State Key Laboratory of CAD&CG",
+        "Zhejiang University",
+        "Hangzhou, 310058",
+        "China"
+      ]
+    },
+    {
+      "name": "Yincai Wu",
+      "affiliations": [
+        "State Key Laboratory of CAD&CG",
+        "Zhejiang University",
+        "Hangzhou, 310058",
+        "China"
+      ]
+    },
+    {
+      "name": "Zhenyu Liu",
+      "affiliations": [
+        "State Key Laboratory of CAD&CG",
+        "Zhejiang University",
+        "Hangzhou, 310058",
+        "China"
+      ]
+    },
+    {
+      "name": "Weiwei Xu",
+      "affiliations": [
+        "State Key Laboratory of CAD&CG",
+        "Zhejiang University",
+        "Hangzhou, 310058",
+        "China"
+      ]
+    },
+    {
+      "name": "Shuming Gao",
+      "affiliations": [
+        "State Key Laboratory of CAD&CG",
+        "Zhejiang University",
+        "Hangzhou, 310058",
+        "China"
+      ]
+    }
+  ],
+  "abstract": "Integrating modern artificial intelligence (AI) techniques, particularly generative AI, holds the promise of revolutionizing computer-aided design (CAD) tools and the engineering design process. However, the direction of \"AI+CAD\" remains unclear: how will the current generation of intelligent CAD (ICAD) differ from its predecessor in the 1980s and 1990s, what strategic pathways should researchers and engineers pursue for its implementation, and what potential technical challenges might arise?\\\n  As an attempt to address these questions, this paper investigates the transformative role of modern AI techniques in advancing CAD towards ICAD. It first analyzes the design process and reconsiders the roles AI techniques can assume in this process, highlighting how they can restructure the path humans, computers, and designs interact with each other. The primary conclusion is that ICAD systems should assume an intensional rather than extensional role in the design process. This offers insights into the evaluation of the previous generation of ICAD (ICAD 1.0) and outlines a prospective framework and trajectory for the next generation of ICAD (ICAD 2.0).",
+  "tldr": "[research paper] ICAD 2.0 redefines the role of AI in design by shifting from extensional (task automation) to intensional (semantic understanding and creative generation), enabling AI to operate at the abstract, ambiguous early stages of design—such as conceptual and functional phases—where human creativity dominates. This contrasts with ICAD 1.0, which relied on hand-crafted knowledge bases for prescriptive design; ICAD 2.0 leverages data-driven AI to extract and generate design patterns, support iterative concept exploration, and bridge the gap between human intuition and machine precision through multimodal, semantically aware modeling. The framework proposes a new trajectory for AI+CAD that prioritizes dynamic, iterative, and uncertainty-aware design processes over rigid, rule-based workflows.",
+  "categories": [
+    "cs.HC",
+    "cs.GR"
+  ],
+  "keywords": [
+    "intensional AI",
+    "conceptual design automation",
+    "3D multimodal modeling",
+    "design uncertainty",
+    "creative generative modeling"
+  ],
+  "venue": "Visual Informatics",
+  "journal_name": "Vis. Informatics",
+  "token_count": 12148,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces ICAD 2.0, a novel AI-driven CAD framework that bridges the gap between creative, unstructured design processes and rigid computational systems by leveraging data-driven machine learning to enable personalized, innovative design—addressing the stagnation and limitations of earlier, knowledge-engineered ICAD 1.0 systems.",
+      "token_count": 817
+    },
+    {
+      "name": "The Design Process",
+      "tldr": "The engineering design process is an iterative, structured workflow—from vague conceptual sketches to precise, verifiable designs—where designers progressively refine ideas through functional analysis, qualitative judgment, and increasingly accurate modeling to meet performance, manufacturability, and aesthetic requirements.",
+      "token_count": 1128
+    },
+    {
+      "name": "Intelligent CAD in What Sense?",
+      "tldr": "This section defines CAD fundamentally as the use of computers to aid in the creation, analysis, and modification of design representations—specifically product models—emphasizing that these representations and their manipulations form the core of the design process and enable human-computer collaboration.",
+      "token_count": 8213
+    },
+    {
+      "name": "Conclusions",
+      "tldr": "This section argues that next-generation ICAD should be a human-computer collaborative system that deeply engages with designers' intentions, leveraging AI to enable creative, predictive, and interactive support throughout the entire design process—from early stages to integrated development.",
+      "token_count": 226
+    },
+    {
+      "name": "Footnotes",
+      "tldr": "This section defines key concepts in solid modeling, including solids, solid models, boundary representation, constructive solid geometry, and features as engineering-meaningful geometric portions with associated physical information.",
+      "token_count": 207
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

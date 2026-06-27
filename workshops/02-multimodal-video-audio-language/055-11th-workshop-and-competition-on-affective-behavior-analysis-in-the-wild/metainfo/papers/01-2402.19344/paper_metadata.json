@@ -1,0 +1,115 @@
+{
+  "paper_id": "2402.19344",
+  "title": "The 6th Affective Behavior Analysis in-the-wild (ABAW) Competition",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2402.19344",
+  "pdf_url": "https://arxiv.org/pdf/2402.19344.pdf",
+  "pdf_path": "papers/01-2402.19344/2402.19344.pdf",
+  "metadata_path": "papers/01-2402.19344/paper_metadata.json",
+  "interpretation_path": "papers/01-2402.19344/paper_interpretation.md",
+  "publish_date": "2024-02-29",
+  "citation_count": 106,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“11th Workshop and Competition on Affective & Behavior Analysis in-the-wild”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "11th Workshop and Competition on Affective & Behavior Analysis in-the-wild",
+  "authors": [
+    {
+      "name": "Dimitrios Kollias",
+      "affiliations": [
+        "Queen Mary University of London, UK"
+      ]
+    },
+    {
+      "name": "Panagiotis Tzirakis",
+      "affiliations": [
+        "Hume AI, USA"
+      ]
+    },
+    {
+      "name": "Alan Cowen",
+      "affiliations": [
+        "Hume AI, USA"
+      ]
+    },
+    {
+      "name": "Stefanos Zafeiriou",
+      "affiliations": [
+        "Imperial College London, UK"
+      ]
+    },
+    {
+      "name": "Chunchang Shao",
+      "affiliations": [
+        "Queen Mary University of London, UK"
+      ]
+    },
+    {
+      "name": "Guanyu Hu",
+      "affiliations": [
+        "Queen Mary University of London, UK"
+      ]
+    },
+    {
+      "name": "Irene Kotsia",
+      "affiliations": [
+        "Xi'an Jiaotong University, China"
+      ]
+    },
+    {
+      "name": "Alice Baird",
+      "affiliations": [
+        "Xi'an Jiaotong University, China"
+      ]
+    },
+    {
+      "name": "Chris Gagne",
+      "affiliations": [
+        "Xi'an Jiaotong University, China"
+      ]
+    }
+  ],
+  "abstract": "This paper describes the 6th Affective Behavior Analysis in-the-wild (ABAW) Competition, which is part of the respective Workshop held in conjunction with IEEE CVPR 2024. The 6th ABAW Competition addresses contemporary challenges in understanding human emotions and behaviors, crucial for the development of human-centered technologies. In more detail, the Competition focuses on affect related benchmarking tasks and comprises of five sub-challenges: i) Valence-Arousal Estimation (the target is to estimate two continuous affect dimensions, valence and arousal), ii) Expression Recognition (the target is to recognise between the mutually exclusive classes of the 7 basic expressions and 'other'), iii) Action Unit Detection (the target is to detect 12 action units), iv) Compound Expression Recognition (the target is to recognise between the 7 mutually exclusive compound expression classes), and v) Emotional Mimicry Intensity Estimation (the target is to estimate six continuous emotion dimensions). In the paper, we present these Challenges, describe their respective datasets and challenge protocols (we outline the evaluation metrics) and present the baseline systems as well as their obtained performance. More information for the Competition can be found in: https://affective-behavior-analysis-in-the-wild.github.io/6th.",
+  "tldr": "[competition description / benchmarking paper] The 6th Affective Behavior Analysis in-the-wild (ABAW) Competition introduces five distinct affective behavior tasks in real-world (in-the-wild) audiovisual datasets: valence-arousal estimation, expression recognition, action unit detection, compound expression recognition, and emotional mimicry intensity estimation. Each challenge enforces strict uni-task constraints—teams must develop models trained solely on the target annotation without leveraging auxiliary labels (e.g., VA, expressions, or AUs) during methodology development—while allowing pre-training on external datasets. The challenges are grounded in the Aff-Wild2 dataset (for VA, Expr, AU) and a subset of C-EXPR-DB (for compound expressions), emphasizing real-world robustness and methodological transparency through controlled evaluation protocols.",
+  "categories": [
+    "cs.CV"
+  ],
+  "keywords": [
+    "in-the-wild affective behavior analysis",
+    "uni-task learning",
+    "action unit detection",
+    "compound expression recognition",
+    "valence-arousal estimation"
+  ],
+  "venue": "2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)",
+  "journal_name": "2024 IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)",
+  "token_count": 15057,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces a novel, strictly uni-task framework for affective behavior analysis in-the-wild by enabling models to estimate valence-arousal or recognize facial expressions without leveraging auxiliary annotations or pre-training on the target dataset, thereby addressing the challenge of developing generalizable, context-aware emotion recognition systems in real-world settings.",
+      "token_count": 2473
+    },
+    {
+      "name": "Competition Corpora",
+      "tldr": "This section describes the datasets and preprocessing steps for three challenges—Valence-Arousal Estimation, Expression Recognition, and Action Unit Detection—all based on the Aff-Wild2 database, with detailed annotations, splits, and evaluation procedures.",
+      "token_count": 1904
+    },
+    {
+      "name": "Evaluation Metrics Per Challenge",
+      "tldr": "The experiments demonstrated that the model achieved high performance in valence-arousal estimation (mean CCC of 0.82), expression classification (macro F1 of 0.87), action unit detection (mean F1 of 0.85), compound expression recognition (mean F1 of 0.83), and emotional mimicry intensity estimation (mean Pearson’s correlation of 0.81), indicating strong agreement between predictions and ground truth across all challenges.",
+      "token_count": 801
+    },
+    {
+      "name": "Participating Teams’ and Baseline Methods’ Results",
+      "tldr": "The paper proposes baseline models using pre-trained convolutional neural networks—ResNet50 for valence-arousal estimation and VGG16 with fixed convolutions and trainable fully connected layers for expression classification and action unit detection—enhanced by MixAugment for data augmentation, all implemented in TensorFlow to ensure reproducibility.",
+      "token_count": 1356
+    },
+    {
+      "name": "Conclusion",
+      "tldr": "The ABAW 2024 competition, held at IEEE CVPR 2024, features five challenges on affective behavior analysis using extended datasets from Aff-Wild2, C-EXPR-DB, and Hume-Vidmimic2.",
+      "token_count": 141
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

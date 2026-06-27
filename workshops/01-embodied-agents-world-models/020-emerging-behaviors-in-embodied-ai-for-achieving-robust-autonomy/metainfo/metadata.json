@@ -1,0 +1,89 @@
+{
+  "id": 20,
+  "slug": "emerging-behaviors-in-embodied-ai-for-achieving-robust-autonomy",
+  "title": "Emerging Behaviors in Embodied AI for Achieving Robust Autonomy",
+  "short_name": null,
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "full-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://emerging-ad.github.io/",
+  "main_organizer": "Faris Janjos",
+  "main_contact_email": "farisjanjos@gmail.com",
+  "organizers": [
+    {
+      "name": "Faris Janjos",
+      "role": "main organizer",
+      "email": "farisjanjos@gmail.com",
+      "affiliation": "Robert Bosch GmbH"
+    }
+  ],
+  "topics_zh": [
+    "具身智能"
+  ],
+  "topics_en": [
+    "embodied ai"
+  ],
+  "summary_zh": "该研讨会关注自动驾驶与具身智能在安全及鲁棒决策方面的演变，特别讨论多智能体强化学习、生成式世界模型和 VLA 模型的具体应用与 Sim-to-Real 迁移。常规论文投稿截止日期为 2026-07-20。",
+  "summary_en": "This workshop centers on embodied ai in the context of \"Emerging Behaviors in Embodied AI for Achieving Robust Autonomy\". The ECCV 2026 official workshops page currently confirms it as a full-day event. This workspace also adds openly downloadable representative papers because many official accepted-paper lists are not yet public.",
+  "cfp_url": "https://emerging-ad.github.io/",
+  "submission_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/EmergingAD",
+  "important_dates": {
+    "submission_deadline": "2026-07-20",
+    "notification_date": "2026-08-08",
+    "camera_ready": "2026-08-15",
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": false,
+    "has_keynote": true,
+    "has_panel": true,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://emerging-ad.github.io/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2505.00935",
+      "title": "Autonomous Embodied Agents: When Robotics Meets Deep Learning Reasoning",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2505.00935",
+      "pdf_url": "https://arxiv.org/pdf/2505.00935.pdf",
+      "pdf_path": "papers/01-2505.00935/2505.00935.pdf",
+      "metadata_path": "papers/01-2505.00935/paper_metadata.json",
+      "interpretation_path": "papers/01-2505.00935/paper_interpretation.md",
+      "publish_date": "2025-05-02",
+      "citation_count": 0,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Emerging Behaviors in Embodied AI for Achieving Robust Autonomy”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Emerging Behaviors in Embodied AI for Achieving Robust Autonomy"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [],
+  "status": "enriched"
+}

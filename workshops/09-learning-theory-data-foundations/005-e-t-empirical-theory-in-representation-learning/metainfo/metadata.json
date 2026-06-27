@@ -1,0 +1,92 @@
+{
+  "id": 5,
+  "slug": "e-t-empirical-theory-in-representation-learning",
+  "title": "E.T.: Empirical Theory in Representation Learning",
+  "short_name": null,
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://empiricaltheory.github.io/",
+  "main_organizer": "Jan van Gemert",
+  "main_contact_email": "j.c.vangemert@tudelft.nl",
+  "organizers": [
+    {
+      "name": "Jan van Gemert",
+      "role": "main organizer",
+      "email": "j.c.vangemert@tudelft.nl",
+      "affiliation": "Delft University of Technology"
+    }
+  ],
+  "topics_zh": [
+    "表示学习"
+  ],
+  "topics_en": [
+    "representation learning"
+  ],
+  "summary_zh": "E.T.: Empirical Theory in Representation Learning 主张以科学实证方法探究深度表示学习的作用机理、评估规律与经验理论。由代尔夫特理工大学的 Jan van Gemert 等人组织，录用论文将进入 Springer 会议录。",
+  "summary_en": "This workshop centers on representation learning in the context of \"E.T.: Empirical Theory in Representation Learning\". The ECCV 2026 official workshops page currently confirms it as a half-day event. This workspace also adds openly downloadable representative papers because many official accepted-paper lists are not yet public.",
+  "cfp_url": "https://empiricaltheory.github.io/submit/",
+  "submission_url": "https://empiricaltheory.github.io/submit/",
+  "important_dates": {
+    "submission_deadline": null,
+    "notification_date": null,
+    "camera_ready": "2026-08-14",
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": false,
+    "has_keynote": true,
+    "has_panel": true,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://empiricaltheory.github.io/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2204.08226",
+      "title": "Empirical Evaluation and Theoretical Analysis for Representation Learning: A Survey",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2204.08226",
+      "pdf_url": "https://arxiv.org/pdf/2204.08226.pdf",
+      "pdf_path": "papers/01-2204.08226/2204.08226.pdf",
+      "metadata_path": "papers/01-2204.08226/paper_metadata.json",
+      "interpretation_path": "papers/01-2204.08226/paper_interpretation.md",
+      "publish_date": "2022-04-18",
+      "citation_count": 5,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“E.T.: Empirical Theory in Representation Learning”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "E.T.: Empirical Theory in Representation Learning"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [
+    "important_dates.submission_deadline",
+    "important_dates.notification_date"
+  ],
+  "status": "partially_enriched"
+}

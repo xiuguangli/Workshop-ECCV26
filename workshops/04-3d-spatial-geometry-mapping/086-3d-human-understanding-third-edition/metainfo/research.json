@@ -1,0 +1,105 @@
+{
+  "workshop_id": 86,
+  "title": "3D Human Understanding (Third Edition)",
+  "short_name": "3DHU",
+  "edition_number": 3,
+  "official_workshop_url": null,
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "half-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Rawal Khirodkar",
+      "role": "main organizer",
+      "email": "rawalkhirodkar@gmail.com",
+      "affiliation": null
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": null,
+    "notification_date": null,
+    "camera_ready": null,
+    "workshop_date": null,
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": "未知",
+  "days_until_deadline": null,
+  "tracks": [],
+  "challenges": [],
+  "challenge_details": [],
+  "prizes": null,
+  "related_resources": [
+    "https://eccv.ecva.net/Conferences/2026/Workshops"
+  ],
+  "papers": [
+    {
+      "paper_id": "1905.05754",
+      "title": "Learnable Triangulation of Human Pose",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/1905.05754",
+      "pdf_url": "https://arxiv.org/pdf/1905.05754.pdf",
+      "pdf_path": "papers/01-1905.05754/1905.05754.pdf",
+      "metadata_path": "papers/01-1905.05754/paper_metadata.json",
+      "interpretation_path": "papers/01-1905.05754/paper_interpretation.md",
+      "publish_date": "2019-05-14",
+      "citation_count": 431,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“3D Human Understanding (Third Edition)”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "3D Human Understanding (Third Edition)"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": null,
+    "review_type": null,
+    "publication_venue": null,
+    "double_blind": null,
+    "supplementary_allowed": null,
+    "arxiv_policy": null
+  },
+  "keynotes": [],
+  "previous_editions": [
+    {
+      "year": 2024,
+      "url": "https://www.3dhumans.org/"
+    }
+  ],
+  "previous_winners": [],
+  "previous_top_scores": [],
+  "trend_analysis": null,
+  "participation_feasibility": {
+    "participation_difficulty": "未知",
+    "required_compute": null,
+    "required_expertise": [
+      "3D human pose",
+      "body shape",
+      "human reconstruction"
+    ],
+    "data_availability": "论文投稿为主；无公开 challenge 数据集要求",
+    "baseline_availability": false,
+    "team_size_recommendation": "1-3 人",
+    "estimated_time_investment": null,
+    "registration_required": false,
+    "registration_url": null,
+    "deadline_urgency": "未知",
+    "days_until_deadline": null,
+    "is_deadline_passed": false
+  },
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方列表确认标题、半天时长与主联系人。"
+    }
+  ],
+  "gaps": [
+    "未找到可公开验证的 ECCV 2026 official workshop URL。",
+    "未找到 CFP、OpenReview、重要日期、完整组织者、keynote、schedule 或 challenge 信息。"
+  ],
+  "student_action_items": [
+    "等待/人工复核 2026 专属官网或 OpenReview；当前不要把 2024/2025 往届页面当成 2026 CFP。"
+  ],
+  "last_verified_at": "2026-06-26",
+  "evidence_note": "Only public and verifiable information clearly tied to ECCV 2026 was recorded; uncertain fields remain null."
+}

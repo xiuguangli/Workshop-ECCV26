@@ -1,0 +1,138 @@
+{
+  "paper_id": "2501.13707",
+  "title": "EventVL: Understand Event Streams via Multimodal Large Language Model",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2501.13707",
+  "pdf_url": "https://arxiv.org/pdf/2501.13707.pdf",
+  "pdf_path": "papers/01-2501.13707/2501.13707.pdf",
+  "metadata_path": "papers/01-2501.13707/paper_metadata.json",
+  "interpretation_path": "papers/01-2501.13707/paper_interpretation.md",
+  "publish_date": "2025-01-23",
+  "citation_count": 12,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Event-Based Multimodal Vision: Imaging, Perception, and Understanding”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Event-Based Multimodal Vision: Imaging, Perception, and Understanding",
+  "authors": [
+    {
+      "name": "Pengteng Li",
+      "affiliations": [
+        "The Hong Kong University of Science and Technology (Guangzhou)",
+        "Thust of the Artificial Intelligence"
+      ]
+    },
+    {
+      "name": "Yunfan Lu",
+      "affiliations": [
+        "The Hong Kong University of Science and Technology (Guangzhou)",
+        "Thust of the Artificial Intelligence"
+      ]
+    },
+    {
+      "name": "Pinhao Song",
+      "affiliations": [
+        "KU Leuven"
+      ]
+    },
+    {
+      "name": "Wuyang Li",
+      "affiliations": [
+        "École Polytechnique Fédérale de Lausanne"
+      ]
+    },
+    {
+      "name": "Huizai Yao",
+      "affiliations": [
+        "The Hong Kong University of Science and Technology (Guangzhou)",
+        "Thust of the Artificial Intelligence"
+      ]
+    },
+    {
+      "name": "F. Richard Yu",
+      "affiliations": [
+        "Carleton University"
+      ]
+    },
+    {
+      "name": "Hui Xiong",
+      "affiliations": [
+        "The Hong Kong University of Science and Technology (Guangzhou)",
+        "Thust of the Artificial Intelligence"
+      ]
+    }
+  ],
+  "abstract": "The event-based Vision-Language Model (VLM) recently has made good progress for practical vision tasks. However, most of these works just utilize CLIP for focusing on traditional perception tasks, which obstruct model understanding explicitly the sufficient semantics and context from event streams. To address the deficiency, we propose EventVL, the first generative event-based MLLM (Multimodal Large Language Model) framework for explicit semantic understanding. Specifically, to bridge the data gap for connecting different modalities semantics, we first annotate a large event-image/video-text dataset, containing almost 1.4 million high-quality pairs of data, which enables effective learning across various scenes, e.g., drive scene or human motion. After that, we design Event Spatiotemporal Representation to fully explore the comprehensive information by diversely aggregating and segmenting the event stream. To further promote a compact semantic space, Dynamic Semantic Alignment is introduced to improve and complete sparse semantic spaces of events. Extensive experiments show that our EventVL can significantly surpass existing MLLM baselines in event captioning and scene description generation tasks. We hope our research could contribute to the development of the event vision community.",
+  "tldr": "[research paper] EventVL introduces the first event-based multimodal large language model (MLLM) framework that enables fine-grained semantic understanding of event streams through explicit language generation. It overcomes key limitations of CLIP-based methods by proposing Event Spatiotemporal Representation—using hierarchical temporal and adaptive spatial splits to capture rich spatiotemporal dynamics—and Dynamic Semantic Alignment to achieve precise, high-resolution feature alignment between images and events. The framework is trained on a large-scale, high-quality dataset of 1.4 million image-event-text triples, annotated via open-source MLLMs, enabling superior performance in zero/few-shot event captioning, description generation, and dialogue tasks with only 2.3B parameters, making it highly deployable in real-world applications like autonomous driving and navigation.",
+  "categories": [
+    "cs.CV",
+    "cs.AI"
+  ],
+  "keywords": [
+    "event spatiotemporal representation",
+    "dynamic semantic alignment",
+    "event-based MLLM",
+    "multimodal large language model",
+    "long video processing"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 20058,
+  "sections": [
+    {
+      "name": "I Introduction",
+      "tldr": "EventVL is the first event-based multilingual large language model (MLLM) that addresses the lack of fine-grained text annotations and spatiotemporal representation challenges by introducing an event spatiotemporal representation and dynamic semantic alignment, enabling high-resolution, fine-grained understanding of dynamic scenes through over 1.4 million high-quality image-event-text pairs.",
+      "token_count": 989
+    },
+    {
+      "name": "II Related Work",
+      "tldr": "This paper addresses the key problem of fine-grained event comprehension in event-based vision-language models by proposing a unified, language-compatible framework that advances beyond discriminative tasks toward generative, interactive understanding—positioning itself at the intersection of event understanding and multimodal large language models.",
+      "token_count": 368
+    },
+    {
+      "name": "III Method",
+      "tldr": "EventVL proposes a two-stage spatiotemporal representation method—Hierarchical Temporal Split and Adaptive Spatial Split—to extract fine-grained temporal and spatial semantics from event streams, followed by dynamic semantic alignment using a red-blue color map to project event data into a compact latent space aligned with image features.",
+      "token_count": 3270
+    },
+    {
+      "name": "IV Data Engineering",
+      "tldr": "To address the limitations of coarse and insufficient image-event annotations, this section proposes a two-stage annotation pipeline using an MLLM and manual verification to create high-quality, richly detailed multimodal datasets—EventVL-Base and EventVL-QA—enhancing event understanding and dialogue comprehension.",
+      "token_count": 291
+    },
+    {
+      "name": "V Experiments",
+      "tldr": "EventVL achieves state-of-the-art zero-shot event-based caption generation performance, outperforming existing models on key metrics such as CIDEr (up to 2.619 on N-ImageNet and 0.599 on N-Caltech101) and ROUGE-L (up to 0.637), demonstrating superior event understanding across diverse datasets.",
+      "token_count": 5735
+    },
+    {
+      "name": "VI Conclusion",
+      "tldr": "EventVL introduces a groundbreaking event-based multimodal large language model with advanced semantic understanding, spatiotemporal representation, and dynamic alignment, supported by a large-scale annotated dataset, paving a new path for event stream comprehension and community development.",
+      "token_count": 148
+    },
+    {
+      "name": "Appendix A Related Work",
+      "tldr": "This work positions itself at the intersection of event-based vision and multimodal large language models, addressing the unexplored potential of event data in enabling sparse, high-temporal-resolution event captioning for robust and safety-critical perception systems.",
+      "token_count": 434
+    },
+    {
+      "name": "Appendix B Data Engineering",
+      "tldr": "This section presents a comprehensive data engineering pipeline that leverages InternVL2-76B to generate high-quality, granular event descriptions for multimodal datasets, followed by manual validation and refinement to create the EventVL-Base and EventVL-QA datasets, significantly improving MLLM performance through precise and detailed annotations.",
+      "token_count": 751
+    },
+    {
+      "name": "Appendix C Preliminaries",
+      "tldr": "Event cameras generate high-dynamic-range, high-temporal-resolution event streams with spatial and temporal information, which are typically converted into frame-like representations for easier processing and cross-modal alignment.",
+      "token_count": 155
+    },
+    {
+      "name": "Appendix D Experiments",
+      "tldr": "Our proposed EventVL framework, using InternViT and InternLM2-1.8B with event data initialized from pretrained models, achieves a 1.769 CIDEr score (+46.3% over baseline) on N-ImageNet, demonstrating superior zero-shot captioning performance despite event data-induced representation confusion.",
+      "token_count": 3380
+    },
+    {
+      "name": "Appendix E Discussion",
+      "tldr": "The experiment concludes that full fine-tuning outperforms LoRA and adaptor-based methods in capturing event-based categorical knowledge and world semantics, achieving superior performance on diverse domains despite limitations in dataset scale and model parameter size.",
+      "token_count": 460
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

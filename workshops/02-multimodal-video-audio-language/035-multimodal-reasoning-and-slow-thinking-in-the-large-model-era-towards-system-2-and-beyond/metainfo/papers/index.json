@@ -1,0 +1,17 @@
+[
+  {
+    "paper_id": "2502.17419",
+    "title": "From System 1 to System 2: A Survey of Reasoning Large Language Models",
+    "source_type": "related_representative",
+    "paper_url": "https://arxiv.org/abs/2502.17419",
+    "pdf_url": "https://arxiv.org/pdf/2502.17419.pdf",
+    "pdf_path": "papers/01-2502.17419/2502.17419.pdf",
+    "metadata_path": "papers/01-2502.17419/paper_metadata.json",
+    "interpretation_path": "papers/01-2502.17419/paper_interpretation.md",
+    "publish_date": "2025-02-24",
+    "citation_count": 268,
+    "evidence_status": "full_text_available",
+    "selection_reason_zh": "这篇论文与 workshop“Multimodal Reasoning and Slow Thinking in the Large Model Era: Towards System 2 and Beyond”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+    "query_used": "Multimodal Reasoning and Slow Thinking in the Large Model Era: Towards System 2 and Beyond"
+  }
+]

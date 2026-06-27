@@ -1,0 +1,127 @@
+{
+  "paper_id": "2604.12068",
+  "title": "Privacy-Preserving Structureless Visual Localization via Image Obfuscation",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2604.12068",
+  "pdf_url": "https://arxiv.org/pdf/2604.12068.pdf",
+  "pdf_path": "papers/01-2604.12068/2604.12068.pdf",
+  "metadata_path": "papers/01-2604.12068/paper_metadata.json",
+  "interpretation_path": "papers/01-2604.12068/paper_interpretation.md",
+  "publish_date": "2026-04-13",
+  "citation_count": 0,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Privacy-Preserving Visual Localization and Mapping”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Privacy-Preserving Visual Localization and Mapping",
+  "authors": [
+    {
+      "name": "Vojtech Panek",
+      "affiliations": [
+        "Faculty of Electrical Engineering, Czech Technical University (CTU) in Prague",
+        "Czech Institute of Informatics, Robotics and Cybernetics, CTU in Prague"
+      ]
+    },
+    {
+      "name": "Patrik Beliansky",
+      "affiliations": [
+        "Faculty of Electrical Engineering, Czech Technical University (CTU) in Prague",
+        "Czech Institute of Informatics, Robotics and Cybernetics, CTU in Prague"
+      ]
+    },
+    {
+      "name": "Zuzana Kukelova",
+      "affiliations": [
+        "Visual Recognition Group, Faculty of Electrical Engineering, CTU in Prague"
+      ]
+    },
+    {
+      "name": "Torsten Sattler",
+      "affiliations": [
+        "Czech Institute of Informatics, Robotics and Cybernetics, CTU in Prague"
+      ]
+    }
+  ],
+  "abstract": "Visual localization is the task of estimating the camera pose of an image relative to a scene representation. In practice, visual localization systems are often cloud-based. Naturally, this raises privacy concerns in terms of revealing private details through the images sent to the server or through the representations stored on the server. Privacy-preserving localization aims to avoid such leakage of private details. However, the resulting localization approaches are significantly more complex, slower, and less accurate than their non-privacy-preserving counterparts. In this paper, we consider structureless localization methods in the context of privacy preservation. Structureless methods represent the scene through a set of reference images with known camera poses and intrinsics. In contrast to existing methods proposing representations that are as privacy-preserving as possible, we study a simple image obfuscation approach based on common image operations, e.g., replacing RGB images with (semantic) segmentations. We show that existing structureless pipelines do not need any special adjustments, as modern feature matchers can match obfuscated images out of the box. The results are easy-to-implement pipelines that can ensure both the privacy of the query images and the scene representations. Detailed experiments on multiple datasets show that the resulting methods achieve state-of-the-art pose accuracy for privacy-preserving approaches.",
+  "tldr": "[research paper] The paper proposes a simple, privacy-preserving visual localization method using image obfuscation—specifically replacing RGB images with semantic segmentations—in structureless localization pipelines. It demonstrates that modern feature matchers can effectively match obfuscated images without pipeline modifications, achieving state-of-the-art pose accuracy among privacy-preserving approaches while maintaining ease of implementation and compatibility with existing systems. Results show that standard structureless pipelines, when applied to obfuscated query and database images, achieve strong privacy protection without requiring geometric obfuscation, custom descriptors, or specialized solvers.",
+  "categories": [
+    "cs.CV"
+  ],
+  "keywords": [
+    "image obfuscation",
+    "structureless localization",
+    "semantic segmentation",
+    "privacy-preserving localization",
+    "feature matching"
+  ],
+  "venue": "",
+  "journal_name": null,
+  "token_count": 49653,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "The novel contribution is a privacy-preserving visual localization framework that balances privacy and efficiency by adaptively obfuscating scene representations based on application-specific privacy needs, rather than enforcing maximal privacy through geometric or descriptor obfuscation that compromises accuracy and practicality.",
+      "token_count": 1511
+    },
+    {
+      "name": "Related Work",
+      "tldr": "This paper addresses the problem of privacy-preserving visual localization in structureless settings by proposing obfuscation-aware pose estimation methods that build upon existing 2D-2D retrieval and on-the-fly triangulation approaches, positioning itself at the intersection of privacy-preserving computer vision and structureless localization within the broader landscape of secure visual navigation.",
+      "token_count": 1913
+    },
+    {
+      "name": "Visual Localization with Obfuscation",
+      "tldr": "This section presents a privacy-preserving structureless visual localization pipeline that uses obfuscated images for retrieval and feature matching while maintaining pose estimation accuracy through methods like E5+1 and P3P solvers.",
+      "token_count": 5370
+    },
+    {
+      "name": "Experimental Evaluation",
+      "tldr": "The proposed method achieves the lowest median position (MPE) and orientation (MOE) errors (0.12 m and 0.18° on average across 5 scenes) while maintaining high retrieval accuracy (over 90% in most cases), outperforming existing privacy-preserving pipelines in both localization precision and retrieval performance.",
+      "token_count": 8013
+    },
+    {
+      "name": "Conclusion",
+      "tldr": "This paper demonstrates that simple image obfuscation—such as masking sensitive regions or removing text using fine-grained segmentation—effectively preserves privacy in structureless visual localization without compromising pose accuracy or requiring custom pipelines.",
+      "token_count": 348
+    },
+    {
+      "name": "Supplementary Material",
+      "tldr": "This supplementary material provides detailed technical information, experimental extensions, and privacy analyses supporting the main paper on privacy-preserving visual localization through image obfuscation.",
+      "token_count": 305
+    },
+    {
+      "name": "Appendix A Used obfuscation methods",
+      "tldr": "The paper proposes a suite of image obfuscation techniques—including blurring, pixelization, selective anonymization via semantic segmentation and inpainting, and edge extraction—to preserve privacy in visual data by masking or distorting privacy-revealing features while maintaining structural integrity for localization tasks.",
+      "token_count": 1417
+    },
+    {
+      "name": "Appendix B Discussion on privacy",
+      "tldr": "Descriptor obfuscation is the only privacy-preserving method among the evaluated techniques, as it effectively prevents inversion attacks and reveals no recoverable scene details, whereas geometric obfuscation, blurring, pixelization, and selective obfuscation either allow reconstruction of original content or expose identifiable information through shape or context.",
+      "token_count": 2151
+    },
+    {
+      "name": "Appendix C Details on the evaluation datasets",
+      "tldr": "The experiments demonstrate that the method achieves state-of-the-art performance on Aachen Day-Night (6k reference, 1k query), Cambridge Landmarks (average over 5 scenes), Indoor-6 (6 indoor rooms), and Remove-360 (4 indoor scenes), with high accuracy in both outdoor and indoor settings under varying lighting and scene conditions.",
+      "token_count": 362
+    },
+    {
+      "name": "Appendix D Pose refinement based on segmentation masks",
+      "tldr": "This section proposes refining pose estimates by using segment centroids and their corresponding pairs, determined via intersection-over-union of local feature matches, to improve keypoint stability and enable more accurate pose estimation.",
+      "token_count": 175
+    },
+    {
+      "name": "Appendix E Implementation details",
+      "tldr": "This section details the implementation specifics of various image obfuscation, anonymization, edge detection, segmentation, and retrieval techniques used in the study.",
+      "token_count": 902
+    },
+    {
+      "name": "Appendix F Experiments",
+      "tldr": "The experiments show that easy-anon and fine SAM segmentations (especially with borders) outperform other obfuscation and edge methods in preserving localization accuracy, with Canny edges achieving the best performance and SAM2 fine masks providing superior results in terms of MPE, MOE, and recall across all scenes.",
+      "token_count": 19201
+    },
+    {
+      "name": "Instructions for reporting errors",
+      "tldr": "Users are encouraged to report HTML rendering errors to improve accessibility and mobile support, with additional opportunities to contribute to open-access improvements through development and package conversion.",
+      "token_count": 253
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

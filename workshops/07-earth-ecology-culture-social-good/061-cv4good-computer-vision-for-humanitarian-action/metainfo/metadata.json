@@ -1,0 +1,179 @@
+{
+  "id": 61,
+  "slug": "cv4good-computer-vision-for-humanitarian-action",
+  "title": "CV4GOOD: Computer Vision for Humanitarian Action",
+  "short_name": "CV4GOOD",
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://cv4good.thegoodailab.org/",
+  "main_organizer": "Pier Luigi Dovesi",
+  "main_contact_email": "pier@thegoodailab.org",
+  "organizers": [
+    {
+      "name": "Pier Luigi Dovesi",
+      "role": "main organizer",
+      "email": "pier@thegoodailab.org",
+      "affiliation": "The Good AI Lab / AMD Silo AI"
+    },
+    {
+      "name": "Matteo Poggi",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Bologna"
+    },
+    {
+      "name": "Federico Tombari",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "The Good AI Lab / Google / TU Munich"
+    },
+    {
+      "name": "Philip Torr",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Oxford"
+    },
+    {
+      "name": "Ann De Schutter",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Médecins Sans Frontières"
+    },
+    {
+      "name": "Giorgos Tolias",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "The Good AI Lab / Czech Technical University in Prague"
+    },
+    {
+      "name": "Noa Garcia",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "The University of Osaka"
+    },
+    {
+      "name": "Bill Psomas",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "The Good AI Lab / Czech Technical University in Prague"
+    },
+    {
+      "name": "Gianluca Villani",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "The Good AI Lab"
+    },
+    {
+      "name": "Theodoros Panagiotakopoulos",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "The Good AI Lab / King"
+    },
+    {
+      "name": "Rafailia Vlachou",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "The Good AI Lab / SEB"
+    },
+    {
+      "name": "Maria Rosaria Briglia",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "The Good AI Lab / Sapienza University of Rome"
+    },
+    {
+      "name": "Mattia Segu",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "The Good AI Lab / Google"
+    },
+    {
+      "name": "Carlo Rapisarda",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "The Good AI Lab / GeoGuessr"
+    }
+  ],
+  "topics_zh": [
+    "公益视觉",
+    "人道主义 AI",
+    "遥感与地球观测",
+    "可信 AI"
+  ],
+  "topics_en": [
+    "AI for social good",
+    "humanitarian computer vision",
+    "earth observation",
+    "trustworthy AI"
+  ],
+  "summary_zh": "CV4GOOD 是 ECCV 2026 首届半天 workshop，由 The Good AI Lab 与 Médecins Sans Frontières 合作，聚焦人道主义行动中的计算机视觉、遥感、冲突/灾害监测、营地/粮食安全分析和高风险部署治理。官网确认活动时间为 2026-09-08 08:00-12:00 CEST。",
+  "summary_en": "CV4GOOD connects computer vision and humanitarian practice, emphasizing earth observation, conflict and disaster response, food security, resource-constrained medical imaging, foundation models for EO, and responsible deployment.",
+  "cfp_url": null,
+  "submission_url": null,
+  "important_dates": {
+    "submission_deadline": null,
+    "notification_date": null,
+    "camera_ready": null,
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": false,
+    "has_keynote": true,
+    "has_panel": true,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方 workshop 列表确认标题、半天时长与联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://cv4good.thegoodailab.org/",
+      "accessed_at": "2026-06-26",
+      "note": "官网确认日期、地点、半天日程、speaker、panel、组织者与联系方式。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2401.16424",
+      "title": "Computer Vision for Primate Behavior Analysis in the Wild",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2401.16424",
+      "pdf_url": "https://arxiv.org/pdf/2401.16424.pdf",
+      "pdf_path": "papers/01-2401.16424/2401.16424.pdf",
+      "metadata_path": "papers/01-2401.16424/paper_metadata.json",
+      "interpretation_path": "papers/01-2401.16424/paper_interpretation.md",
+      "publish_date": "2024-01-29",
+      "citation_count": 19,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“CV4GOOD: Computer Vision for Humanitarian Action”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "CV4GOOD: Computer Vision for Humanitarian Action"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [
+    "cfp_url",
+    "submission_url",
+    "important_dates.submission_deadline",
+    "important_dates.notification_date",
+    "important_dates.camera_ready"
+  ],
+  "status": "partially_enriched"
+}

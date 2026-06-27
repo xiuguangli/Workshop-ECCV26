@@ -1,0 +1,91 @@
+{
+  "id": 18,
+  "slug": "safe-world-models-for-trustworthy-embodied-ai",
+  "title": "Safe World Models for Trustworthy Embodied AI",
+  "short_name": null,
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://trustworthy-world-models.github.io/ECCV2026/",
+  "main_organizer": "Dandan Zhang",
+  "main_contact_email": "d.zhang17@imperial.ac.uk",
+  "organizers": [
+    {
+      "name": "Dandan Zhang",
+      "role": "main organizer",
+      "email": "d.zhang17@imperial.ac.uk",
+      "affiliation": "Imperial College London"
+    }
+  ],
+  "topics_zh": [
+    "世界模型",
+    "具身智能"
+  ],
+  "topics_en": [
+    "world models",
+    "embodied ai"
+  ],
+  "summary_zh": "该研讨会关注具身智能中世界模型的可信性与安全性，涉及安全预测、风险感知决策和异常场景压力评估。包含“具身世界模型评估 (Action World Model)”挑战赛，常规论文投稿截止日期为 2026-07-15。",
+  "summary_en": "This workshop centers on world models, embodied ai in the context of \"Safe World Models for Trustworthy Embodied AI\". The ECCV 2026 official workshops page currently confirms it as a half-day event. This workspace also adds openly downloadable representative papers because many official accepted-paper lists are not yet public.",
+  "cfp_url": "https://trustworthy-world-models.github.io/ECCV2026/",
+  "submission_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/TEAI",
+  "important_dates": {
+    "submission_deadline": "2026-07-15",
+    "notification_date": "2026-08-05",
+    "camera_ready": "2026-08-12",
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": true,
+    "has_keynote": true,
+    "has_panel": true,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://trustworthy-world-models.github.io/ECCV2026/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2201.03413",
+      "title": "Systems Challenges for Trustworthy Embodied Systems",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2201.03413",
+      "pdf_url": "https://arxiv.org/pdf/2201.03413.pdf",
+      "pdf_path": "papers/01-2201.03413/2201.03413.pdf",
+      "metadata_path": "papers/01-2201.03413/paper_metadata.json",
+      "interpretation_path": "papers/01-2201.03413/paper_interpretation.md",
+      "publish_date": "2022-01-10",
+      "citation_count": 3,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Safe World Models for Trustworthy Embodied AI”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Safe World Models for Trustworthy Embodied AI"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [],
+  "status": "enriched"
+}

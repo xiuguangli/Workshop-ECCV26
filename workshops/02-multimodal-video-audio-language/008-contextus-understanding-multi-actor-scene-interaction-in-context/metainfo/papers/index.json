@@ -1,0 +1,17 @@
+[
+  {
+    "paper_id": "2303.16118",
+    "title": "CycleACR: Cycle Modeling of Actor-Context Relations for Video Action Detection",
+    "source_type": "related_representative",
+    "paper_url": "https://arxiv.org/abs/2303.16118",
+    "pdf_url": "https://arxiv.org/pdf/2303.16118.pdf",
+    "pdf_path": "papers/01-2303.16118/2303.16118.pdf",
+    "metadata_path": "papers/01-2303.16118/paper_metadata.json",
+    "interpretation_path": "papers/01-2303.16118/paper_interpretation.md",
+    "publish_date": "2023-03-28",
+    "citation_count": 4,
+    "evidence_status": "full_text_available",
+    "selection_reason_zh": "这篇论文与 workshop“CONTEXTUS: Understanding Multi-Actor Scene Interaction in Context”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+    "query_used": "CONTEXTUS: Understanding Multi-Actor Scene Interaction in Context"
+  }
+]

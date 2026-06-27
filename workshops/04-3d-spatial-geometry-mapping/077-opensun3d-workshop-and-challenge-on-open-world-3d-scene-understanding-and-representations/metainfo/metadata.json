@@ -1,0 +1,96 @@
+{
+  "id": 77,
+  "slug": "opensun3d-workshop-and-challenge-on-open-world-3d-scene-understanding-and-representations",
+  "title": "OpenSUN3D: Workshop and Challenge on Open-World 3D Scene Understanding and Representations",
+  "short_name": "OpenSUN3D",
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://opensun3d.github.io/",
+  "main_organizer": "Francis Engelmann",
+  "main_contact_email": "francis.engelmann@usi.ch",
+  "organizers": [
+    {
+      "name": "Francis Engelmann",
+      "role": "main organizer",
+      "email": "francis.engelmann@usi.ch",
+      "affiliation": "USI Lugano"
+    }
+  ],
+  "topics_zh": [
+    "三维视觉",
+    "场景理解",
+    "开放世界感知"
+  ],
+  "topics_en": [
+    "3d vision",
+    "scene understanding",
+    "open-world perception"
+  ],
+  "summary_zh": "OpenSUN3D 聚焦开放世界下的三维场景感知与理解，涵盖开放词表实体定位、功能性推理交互等，并举办 3D Interaction Perception 挑战赛。论文投稿截止日期为 2026-08-01。",
+  "summary_en": "OpenSUN3D centers on open-world 3D scene understanding and representations, emphasizing open 3D interaction perception in 2026 and relying on SceneFun3D / Articulate3D resources. The official page confirms challenge and paper-track timelines.",
+  "cfp_url": "https://opensun3d.github.io/",
+  "submission_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/OpenSUN3D",
+  "important_dates": {
+    "submission_deadline": "2026-08-01",
+    "notification_date": null,
+    "camera_ready": null,
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": true,
+    "has_keynote": true,
+    "has_panel": true,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://opensun3d.github.io/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2402.15321",
+      "title": "OpenSUN3D: 1st Workshop Challenge on Open-Vocabulary 3D Scene Understanding",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2402.15321",
+      "pdf_url": "https://arxiv.org/pdf/2402.15321.pdf",
+      "pdf_path": "papers/01-2402.15321/2402.15321.pdf",
+      "metadata_path": "papers/01-2402.15321/paper_metadata.json",
+      "interpretation_path": "papers/01-2402.15321/paper_interpretation.md",
+      "publish_date": "2024-02-23",
+      "citation_count": 5,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“OpenSUN3D: Workshop and Challenge on Open-World 3D Scene Understanding and Representations”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "OpenSUN3D: Workshop and Challenge on Open-World 3D Scene Understanding and Representations"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [
+    "important_dates.notification_date",
+    "important_dates.camera_ready"
+  ],
+  "status": "partially_enriched"
+}

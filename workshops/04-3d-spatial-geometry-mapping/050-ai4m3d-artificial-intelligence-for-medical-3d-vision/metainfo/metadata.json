@@ -1,0 +1,93 @@
+{
+  "id": 50,
+  "slug": "ai4m3d-artificial-intelligence-for-medical-3d-vision",
+  "title": "AI4M3D: Artificial Intelligence for Medical 3D Vision",
+  "short_name": "AI4M3D",
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://ai4m3d.github.io/",
+  "main_organizer": "Emanuele Balloni",
+  "main_contact_email": "e.balloni@pm.univpm.it",
+  "organizers": [
+    {
+      "name": "Emanuele Balloni",
+      "role": "main organizer",
+      "email": "e.balloni@pm.univpm.it",
+      "affiliation": "GAP Lab, Università Politecnica delle Marche"
+    }
+  ],
+  "topics_zh": [
+    "医学影像",
+    "三维视觉",
+    "医学三维视觉"
+  ],
+  "topics_en": [
+    "medical imaging",
+    "3d vision",
+    "medical 3d vision"
+  ],
+  "summary_zh": "AI4M3D 研讨会聚焦医学三维视觉、神经渲染与生成式AI在脑电图/磁共振三维数据上的最新突破，旨在推动临床辅助设计与手术仿真。常规论文投稿截止日期为 2026-07-10。",
+  "summary_en": "This workshop centers on medical imaging, 3d vision, medical 3d vision in the context of \"AI4M3D: Artificial Intelligence for Medical 3D Vision\". The ECCV 2026 official workshops page currently confirms it as a half-day event. This workspace also adds openly downloadable representative papers because many official accepted-paper lists are not yet public.",
+  "cfp_url": "https://ai4m3d.github.io/",
+  "submission_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/AI4M3D",
+  "important_dates": {
+    "submission_deadline": "2026-07-10",
+    "notification_date": "2026-08-06",
+    "camera_ready": "2026-08-15",
+    "workshop_date": "2026-09-09",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": false,
+    "has_keynote": true,
+    "has_panel": false,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://ai4m3d.github.io/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2103.01938",
+      "title": "Medical Imaging and Machine Learning",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2103.01938",
+      "pdf_url": "https://arxiv.org/pdf/2103.01938.pdf",
+      "pdf_path": "papers/01-2103.01938/2103.01938.pdf",
+      "metadata_path": "papers/01-2103.01938/paper_metadata.json",
+      "interpretation_path": "papers/01-2103.01938/paper_interpretation.md",
+      "publish_date": "2021-03-02",
+      "citation_count": 46,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“AI4M3D: Artificial Intelligence for Medical 3D Vision”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "AI4M3D: Artificial Intelligence for Medical 3D Vision"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [],
+  "status": "enriched"
+}

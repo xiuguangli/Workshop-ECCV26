@@ -1,0 +1,65 @@
+# Local secrets and machine-specific config
+.env
+.env.*
+!.env.example
+.agents/
+.angets/
+.codex/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# JavaScript/frontend dependencies and build outputs
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.vite/
+.parcel-cache/
+dist/
+build/
+coverage/
+
+# Local server/runtime artifacts
+*.log
+*.pid
+*.tmp
+*.temp
+tmp/
+temp/
+.cache/
+cache/
+
+# Downloaded paper binaries are large and reproducible.
+# Keep paper metadata/interpretations tracked, but do not add PDFs by default.
+workshops/**/metainfo/papers/**/*.pdf
+
+# Dataset/download/output scratch space
+data/
+datasets/
+downloads/
+outputs/
+artifacts/
+

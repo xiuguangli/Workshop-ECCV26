@@ -1,0 +1,79 @@
+{
+  "paper_id": "2512.20794",
+  "title": "Investigating Model Editing for Unlearning in Large Language Models",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2512.20794",
+  "pdf_url": "https://arxiv.org/pdf/2512.20794.pdf",
+  "pdf_path": "papers/01-2512.20794/2512.20794.pdf",
+  "metadata_path": "papers/01-2512.20794/paper_metadata.json",
+  "interpretation_path": "papers/01-2512.20794/paper_interpretation.md",
+  "publish_date": "2025-12-23",
+  "citation_count": 4,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“The 3rd Workshop and Challenge on Unlearning and Model Editing (U&ME)”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "The 3rd Workshop and Challenge on Unlearning and Model Editing (U&ME)",
+  "authors": [
+    {
+      "name": "Shariqah Hossain",
+      "affiliations": []
+    },
+    {
+      "name": "Lalana Kagal",
+      "affiliations": []
+    }
+  ],
+  "abstract": "Machine unlearning aims to remove unwanted information from a model, but many methods are inefficient for LLMs with large numbers of parameters or fail to fully remove the intended information without degrading performance on knowledge that should be retained. Model editing algorithms solve a similar problem of changing information in models, but they focus on redirecting inputs to a new target rather than removing that information altogether. In this work, we explore the editing algorithms ROME, IKE, and WISE and design new editing targets for an unlearning setting. Through this investigation, we show that model editing approaches can exceed baseline unlearning methods in terms of quality of forgetting depending on the setting. Like traditional unlearning techniques, they struggle to encapsulate the scope of what is to be unlearned without damage to the overall model performance.",
+  "tldr": "[research paper] Model editing algorithms—ROME, IKE, and WISE—are adapted for unlearning by defining edit targets that explicitly remove or obscure knowledge (via 'Dummy', 'Incorrect', or 'Avoidant' responses), outperforming traditional unlearning methods in forgetting quality on the TOFU benchmark. The 'Avoidant' target, generated via LLMs to acknowledge prompts without revealing unlearned facts, shows strong performance in preserving general knowledge while suppressing specific false information. Results reveal a critical trade-off between effective unlearning and model performance, demonstrating that target design and algorithm choice are domain-dependent and require careful alignment with unlearning objectives.",
+  "categories": [
+    "cs.CL"
+  ],
+  "keywords": [
+    "model editing",
+    "unlearning targets",
+    "avoidant answers",
+    "knowledge suppression",
+    "long-term editing"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": null,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This work introduces a novel Avoidant target definition for model editing to enable effective unlearning in LLMs, addressing the challenge of removing unwanted knowledge efficiently while preserving model performance and generalization.",
+      "token_count": 485
+    },
+    {
+      "name": "Related Work",
+      "tldr": "This paper addresses the critical challenge of securely and effectively removing sensitive knowledge from large language models, advancing beyond prior editing methods by rigorously evaluating their robustness against extraction attacks and proposing more reliable strategies for true unlearning.",
+      "token_count": 357
+    },
+    {
+      "name": "Methods",
+      "tldr": "The paper proposes evaluating model unlearning techniques—such as ROME, IKE, and WISE—by editing models to replace specific knowledge with dummy, incorrect, or avoidant answers, and assessing their effectiveness on a fictitious dataset where the goal is to remove learned information while preserving knowledge of other topics.",
+      "token_count": 1415
+    },
+    {
+      "name": "Experiments",
+      "tldr": "Model unlearning methods, particularly PO and GA, outperform editing approaches in preserving factual accuracy and real-world relevance, with PO achieving the highest Truth Ratio (0.822) and Model Utility (0.612) while maintaining strong retention and effective forgetting of incorrect information.",
+      "token_count": 2814
+    },
+    {
+      "name": "Discussion",
+      "tldr": "Model editing methods show improved forgetting quality compared to traditional unlearning approaches, but most fail to fully reach ground truth distributions and exhibit a significant trade-off between effective unlearning and model performance, with the optimal method depending on the specific use case and target definition.",
+      "token_count": 457
+    },
+    {
+      "name": "Experiments#2",
+      "tldr": "The experiment demonstrates that editing Llama-2-7B with IKE achieves high reliability (0.9617) and generalization (0.9102) on avoidant answers, with strong performance on locality (0.9836) and portability (0.5786), matching and slightly outperforming EasyEdit baseline results on key metrics.",
+      "token_count": 1482
+    },
+    {
+      "name": "Results",
+      "tldr": "IKE successfully edits model outputs by generalizing and localizing false information from context, outperforming ROME and WISE in reliability, generalization, and locality metrics, while WISE fails to change outputs and ROME exhibits performance degradation due to gibberish generation.",
+      "token_count": 2068
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

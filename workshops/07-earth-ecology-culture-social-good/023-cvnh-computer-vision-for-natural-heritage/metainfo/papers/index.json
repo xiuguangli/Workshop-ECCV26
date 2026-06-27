@@ -1,0 +1,17 @@
+[
+  {
+    "paper_id": "2508.00849",
+    "title": "A Modular, Low-Cost IoT System for Environmental and Behavioural Monitoring in Cultural Heritage Sites",
+    "source_type": "related_representative",
+    "paper_url": "https://arxiv.org/abs/2508.00849",
+    "pdf_url": "https://arxiv.org/pdf/2508.00849.pdf",
+    "pdf_path": "papers/01-2508.00849/2508.00849.pdf",
+    "metadata_path": "papers/01-2508.00849/paper_metadata.json",
+    "interpretation_path": "papers/01-2508.00849/paper_interpretation.md",
+    "publish_date": "2025-07-11",
+    "citation_count": 2,
+    "evidence_status": "full_text_available",
+    "selection_reason_zh": "这篇论文与 workshop“CVNH – Computer Vision for Natural Heritage”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+    "query_used": "CVNH – Computer Vision for Natural Heritage"
+  }
+]

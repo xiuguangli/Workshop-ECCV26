@@ -1,0 +1,17 @@
+[
+  {
+    "paper_id": "2503.15558",
+    "title": "Cosmos-Reason1: From Physical Common Sense To Embodied Reasoning",
+    "source_type": "related_representative",
+    "paper_url": "https://arxiv.org/abs/2503.15558",
+    "pdf_url": "https://arxiv.org/pdf/2503.15558.pdf",
+    "pdf_path": "papers/01-2503.15558/2503.15558.pdf",
+    "metadata_path": "papers/01-2503.15558/paper_metadata.json",
+    "interpretation_path": "papers/01-2503.15558/paper_interpretation.md",
+    "publish_date": "2025-03-18",
+    "citation_count": 120,
+    "evidence_status": "full_text_available",
+    "selection_reason_zh": "这篇论文与 workshop“Workshop on Embodied Multimodal Reasoning in Physical Environments”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+    "query_used": "Workshop on Embodied Multimodal Reasoning in Physical Environments"
+  }
+]

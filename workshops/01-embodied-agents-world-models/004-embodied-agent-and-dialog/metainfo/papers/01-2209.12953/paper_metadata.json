@@ -1,0 +1,109 @@
+{
+  "paper_id": "2209.12953",
+  "title": "Dialog Acts for Task-Driven Embodied Agents",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2209.12953",
+  "pdf_url": "https://arxiv.org/pdf/2209.12953.pdf",
+  "pdf_path": "papers/01-2209.12953/2209.12953.pdf",
+  "metadata_path": "papers/01-2209.12953/paper_metadata.json",
+  "interpretation_path": "papers/01-2209.12953/paper_interpretation.md",
+  "publish_date": "2022-09-26",
+  "citation_count": 22,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Embodied Agent and Dialog”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Embodied Agent and Dialog",
+  "authors": [
+    {
+      "name": "Spandana Gella",
+      "affiliations": [
+        "Amazon Alexa AI"
+      ]
+    },
+    {
+      "name": "Aishwarya Padmakumar",
+      "affiliations": [
+        "Amazon Alexa AI"
+      ]
+    },
+    {
+      "name": "Patrick Lange",
+      "affiliations": [
+        "Amazon Alexa AI"
+      ]
+    },
+    {
+      "name": "Dilek Hakkani-Tur",
+      "affiliations": [
+        "Amazon Alexa AI"
+      ]
+    }
+  ],
+  "abstract": "Embodied agents need to be able to interact in natural language understanding task descriptions and asking appropriate follow up questions to obtain necessary information to be effective at successfully accomplishing tasks for a wide range of users. In this work, we propose a set of dialog acts for modelling such dialogs and annotate the TEACh dataset that includes over 3,000 situated, task oriented conversations (consisting of 39.5k utterances in total) with dialog acts. TEACh-DA is one of the first large scale dataset of dialog act annotations for embodied task completion. Furthermore, we demonstrate the use of this annotated dataset in training models for tagging the dialog acts of a given utterance, predicting the dialog act of the next response given a dialog history, and use the dialog acts to guide agent's non-dialog behaviour. In particular, our experiments on the TEACh Execution from Dialog History task where the model predicts the sequence of low level actions to be executed in the environment for embodied task completion, demonstrate that dialog acts can improve end task success rate by up to 2 points compared to the system without dialog acts.",
+  "tldr": "[research paper] The paper introduces TEACH-DA, a large-scale, real-world annotated dataset of dialog acts for embodied task completion, featuring 3,000+ situated conversations with 39.5k utterances. It proposes a novel dialog act schema with 18 fine-grained acts—such as InfoObjectLocAndOD—that capture complex, multimodal communicative functions beyond traditional slot-value paradigms, allowing multiple acts per utterance. Experiments show that using dialog acts improves end-task success in action prediction tasks (e.g., Execution from Dialog History) by up to 2 points, demonstrating their value in grounding language understanding to physical action planning in unconstrained, human-like dialog environments.",
+  "categories": [
+    "cs.CL",
+    "cs.CV"
+  ],
+  "keywords": [
+    "agentic communication",
+    "dialog act annotation",
+    "embodied task completion",
+    "multimodal dialog modeling",
+    "action prediction from dialogue"
+  ],
+  "venue": "SIGDIAL Conferences",
+  "journal_name": "ArXiv",
+  "token_count": 15531,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces a novel dialog act annotation schema tailored to embodied task completion, addressing the lack of realistic, unconstrained human-agent dialog data by annotating the TEACH corpus to enable more natural, task-driven communication and support language understanding, action prediction, and plan execution in situated environments.",
+      "token_count": 544
+    },
+    {
+      "name": "Related Work",
+      "tldr": "This paper addresses the limitations of slot-value-based dialog act annotation in unconstrained, multimodal task-oriented dialogues by proposing a fine-grained, flexible dialog act framework that better captures complex, multi-functional utterances and supports both domain-specific and generalizable annotation schemes, positioning it as a significant advancement in multimodal dialog act annotation beyond existing standardized and constrained datasets.",
+      "token_count": 1217
+    },
+    {
+      "name": "TEACH-DA dataset",
+      "tldr": "The TEACH-DA dataset introduces a comprehensive set of 18 dialog acts—categorized into generic, instruction-related, and object/location functions—to systematically annotate and enhance understanding of natural language use in situated, task-oriented human-robot dialogues for embodied task completion.",
+      "token_count": 1900
+    },
+    {
+      "name": "Experiments",
+      "tldr": "Incorporating speaker tags, dialog history, and dialog act embeddings improves dialog act classification accuracy, with the best performance (up to 89.22% for Follower utterances) achieved using full context (DH + ST + DA-E), demonstrating that rich dialog context significantly enhances model performance across seen and unseen environments.",
+      "token_count": 6324
+    },
+    {
+      "name": "Future Work",
+      "tldr": "The TEACH dataset's lack of predefined dialog acts and turn-taking structure poses challenges for dialog act prediction but offers opportunities to develop more realistic dialog simulators, leverage visual cues, and build modular, embodied task completion models.",
+      "token_count": 204
+    },
+    {
+      "name": "Experiments#2",
+      "tldr": "The experiments show that dialog act classification and next turn prediction achieve strong performance with RoBERTa-base (5 epochs, 18 classes, 512-token context), while plan prediction using BART-base achieves effective plan generation (20 epochs, 8 effective batch size, 1024-token limit) with the TAGS_SPL_TOKENS insertion format yielding the best results in terms of action-object alignment and accuracy.",
+      "token_count": 1406
+    },
+    {
+      "name": "B Dialog Acts",
+      "tldr": "This section illustrates the diversity of dialog acts in the TEACH dataset by providing example utterances from various tasks, highlighting the distinct types of interactions between Commander and Follower agents.",
+      "token_count": 1657
+    }
+  ],
+  "section_excerpts": [
+    {
+      "name": "Introduction",
+      "excerpt": "Natural language communication has the potential to significantly improve the accessibility of embodied agents. Ideally, a user should be able to converse with an embodied agent as if they were conversing with another person and the agent should be able to understand tasks specified at varying levels of abstraction and request for help as needed, identifying any additional information that needs to be obtained in follow up questions. Human-human dialogs that demonstrate such behavior are critical to the development of effective human-agent communication. Annotation of such dialogs with dialog acts is beneficial to better understand common conversational situations an agent will need to\n\nhandle (Gervits et al., 2021). Dialog acts can also be used in building task oriented dialog systems to plan how an agent should react to the current situation (Williams et al., 2014).\n\nIn this paper, we design a dialog act annotation schema for embodied task completion based on the dialogs of the TEACH dialog corpus (Padmakumar et al., 2021). TEACH is a dataset of over 3,000 situated text conversations between human annotators role playing a user (Commander) and a robot (Follower) collaborating to complete household tasks such as making coffee and preparing breakfast in a simulated environment. The tasks are hierarchical, resulting in agents needing to understand task instructions provided at varying levels of abstraction across dialogs. The human annotators had a completely unconstrained chat interface for communication, so the dialogs reflect natural conversational behavior between humans, not moderated by predefined dialog acts or turn taking. Additionally, the Follower had to execute actions in the environment that caused physical state changes which were examined to determine whether a task was successfully completed. We believe that these annotations will enable the study of more realistic dialog behaviour in situated environments, unconstrained by turn taking.\n\nSummarizing our contributions:\n\n- We propose a new schema of dialog acts for task-driven embodied agents. This consists of 18 dialog acts capturing the most common communicative functions used in the TEACH dataset.  \n- We annotate the TEACH dataset according to the proposed schema to create the TEACH-DA dataset.  \n- We investigate the use of the proposed dialog acts in an extensive suite of tasks related to language understanding and action prediction for task-driven embodied agents.\n\nWe establish baseline models for classifying the dialog act of a given utterance in our dataset and predicting the next dialog act given an utterance and conversation history. Additionally, we explore whether dialog acts can aid in plan prediction - predicting the sequence of object manipulations the agent needs to make to complete the task, and Execution from Dialog History (EDH) - where the agent predicts low level actions that are executed in the virtual environment and directly evaluated on whether required state changes were achieved."
+    },
+    {
+      "name": "Related Work",
+      "excerpt": "Dialog act annotations are common in language-only task-oriented dialog datasets, and are commonly used to plan the next agent action in dialog management or next user action in user simulation (Williams et al., 2014; Budzianowski et al., 2018; Schuster et al., 2019; Hemphill et al., 1990; Feng et al., 2020; Byrne et al., 2019). Many frameworks have been proposed to perform such annotations. Some examples are DAMSL (Dialog Act Markup in Several Layers) and ISO (International Organization for Standardization) standard (Core and Allen, 1997; Young, 2007; Bunt et al., 2009; Mezza et al., 2018). Such standardization of dialog acts across applications has been shown to be beneficial for improving the performance of dialog act prediction models (Mezza et al., 2018; Paul et al., 2019).\n\nMost task-oriented dialog (TOD) applications and dialog act coding standards assume that the tasks to be performed can be fully specified in terms of slots whose values are entities (Young, 2007). However, we find that if we need to adopt a slot-value scheme for multimodal task-oriented dialog datasets such as TEACH, much of the information that needs to be conveyed is not purely in the form of entities. For example, If an utterance providing a location of an object: \"the cup is in the drawer to the left of the sink\" is to be coded at the dialog act level simply as an INFORM act, it could for example have a slot value called OBJECT_LOCATION but the value of this would need to refer to most of the utterance, i.e. \"the drawer to the left of the sink\". Hence, we define more fine-grained categories, such as InfoObjectLocAndOD (information on object location and other details) in TEACH-DA. These categories are designed in a way so that they could be re-purposed into broader dialog act category and\n\nintent/slot in the future by merging categories, if needed. As in a TOD, inform would be the DA tag, intent could be inform_object_location or object_location could be slot category. Thus, we combine the use of many standardized dialog acts such as Greetings, Acknowledge, Affirm / Deny with domain-specific finer grained dialog acts replacing the typical Inform and Request dialog acts.\n\nAdditionally, since the TEACH dataset is not constrained by turn taking or a pre-defined dialog flow, sometimes a single utterance may perform multiple communicative functions. To address this, similar to Core and Allen 1997, we allow multiple dialog acts per utterance and require annotators to mark utterance spans corresponding to each dialog act.\n\nThere exist other multimodal task-oriented dialog datasets that include annotations of dialog acts such as Situated and Interactive Multimodal Conversations (SIMMC 2.0) (Kottur et al., 2021) and Multimodal Dialogues (MMD) (Saha et al., 2018). These are multimodal datasets in the shopping domain that allows users to view products visually, and engage in dialog with an agent where the agent can take actions to refine the products available for the user to view. However, in contrast to the TEACH dataset considered in our work, the dialogs are created by first simulating probable dialog flows and then having annotators paraphrase utterances. As such, in these datasets, utterances clearly map to predefined dialog acts and follow patterns expected by the designers. These may not fully cover the range of possible conversational flows that can happen between humans in an unconstrained multimodal context, as can be observed in TEACH. The Human Robot ..."
+    },
+    {
+      "name": "TEACH-DA dataset",
+      "excerpt": "The TEACH dataset (Padmakumar et al., 2021) consists of situated dialogs between human annotators role playing a user (Commander) and robot (Follower) collaborating to complete household tasks. In each dialog session, there is a high level task that the Follower is expected to accomplish, for example MAKE COFFEE or PREPARE BREAKFAST. Details of the task are known to the Commander but not the Follower. The Follower needs to engage in a dialog with the user to identify the task to be completed, customize the task (for example identify what dishes need to be prepared for breakfast) or obtain additional information such as locations of relevant objects, or more detailed steps needed to accomplish a task, and translate these to actions\n\nthat can be executed in a simulated environment to complete the task.\n\nIn this work, we annotate the TEACH dataset with dialog acts (we refer to this new, annotated dataset as TEACH-DA) to better understand how language is used in task-oriented situated dialogs. We also explore the usefulness of these dialog acts to develop better agents that can converse in natural language and act in a situated environment for task completion. The TEACH-DA dataset consists of 39.5k utterances from 3,000 dialogs,  $60\\%$  of which are from the Commander and the rest from the Follower.\n\nWe find that other dialog act frameworks for multimodal datasets (Gervits et al., 2021; Kottur et al., 2021; Saha et al., 2018) tend to be domain specific and do not cover all utterance types that would be beneficial for embodied task completion. Hence, we propose a new set of dialog acts for embodied task completion based on the communicative functions we observe in the TEACH dataset. Whenever possible, for utterances that are not very specific to the TEACH task, we have borrowed dialog acts from prior work. These include dialog acts related to generic chit chat such as Greetings, Affirm, Deny and Acknowledge (Paul et al., 2019).\n\nIn total, we defined 18 dialog acts that covered all utterances in TEACH. Our careful analysis of utterances in TEACH data lead to 5 broader categories of dialog acts as shown in Table 1.\n\n- Generic: Acts that fall under conventional dialog such as opening and closing of dialog,  \n- Instruction Related: Which represent the utterances related to actions that should be per\n\n   Dialog Act  Category  Example  Count  Commander(%)  Follower(%)    Instruction  Instruction  fill the mug with coffee  11019  99.4  0.6    ReqForInstruction  Instruction  what should I do today?  4043  0.7  99.3    RequestOtherInfo  Instruction  How many slices of tomato?  675  0.75  99.25    RequestMore  Instruction  Is there anything else to do  503  0.2  99.80    InfoObjectLocAndOD  Object/Location  knife is behind the sink  6946  99.4  0.6    ReqForObjLocAndOD  Object/Location  where is the mug?  2010  0.3  99.70    InformationOther  Object/Location  Mug is already clean  1148  88.76  11.24    AlternateQuestions  Object/Location  yellow or blue mug?  123  27.65  72.35    Acknowledge  Generic  perfect  7421  21.38  78.62    Greetings  Generic  hello  2565  44.01  55.9    Confirm  Generic  Should I clean the cup?  726  25.75  74.25    MiscOther  Generic  ta-da  607  52.22  47.78    Affirm  Generic  Yes  460  78.26  21.74    Deny  Generic  No  161  72.92  26.08    FeedbackPositive  Feedback  great job  2745  97.12  2.88    FeedbackNegative  Feedback  that is not correct  46  95.65  4.35    OtherInterfaceComment  Interface  Which button opens ..."
+    }
+  ],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

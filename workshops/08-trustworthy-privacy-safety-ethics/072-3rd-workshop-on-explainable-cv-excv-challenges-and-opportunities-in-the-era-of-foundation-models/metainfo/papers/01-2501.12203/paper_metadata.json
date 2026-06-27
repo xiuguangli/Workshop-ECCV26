@@ -1,0 +1,87 @@
+{
+  "paper_id": "2501.12203",
+  "title": "Explainability for Vision Foundation Models: A Survey",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2501.12203",
+  "pdf_url": "https://arxiv.org/pdf/2501.12203.pdf",
+  "pdf_path": "papers/01-2501.12203/2501.12203.pdf",
+  "metadata_path": "papers/01-2501.12203/paper_metadata.json",
+  "interpretation_path": "papers/01-2501.12203/paper_interpretation.md",
+  "publish_date": "2025-01-21",
+  "citation_count": 8,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“3rd Workshop on Explainable CV (eXCV): Challenges and Opportunities in the Era of Foundation Models”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "3rd Workshop on Explainable CV (eXCV): Challenges and Opportunities in the Era of Foundation Models",
+  "authors": [
+    {
+      "name": "Rémi Kazmierczak",
+      "affiliations": []
+    },
+    {
+      "name": "Eloïse Berthier",
+      "affiliations": []
+    },
+    {
+      "name": "Goran Frehse",
+      "affiliations": []
+    },
+    {
+      "name": "Gianni Franchi",
+      "affiliations": []
+    }
+  ],
+  "abstract": "As artificial intelligence systems become increasingly integrated into daily life, the field of explainability has gained significant attention. This trend is particularly driven by the complexity of modern AI models and their decision-making processes. The advent of foundation models, characterized by their extensive generalization capabilities and emergent uses, has further complicated this landscape. Foundation models occupy an ambiguous position in the explainability domain: their complexity makes them inherently challenging to interpret, yet they are increasingly leveraged as tools to construct explainable models. In this survey, we explore the intersection of foundation models and eXplainable AI (XAI) in the vision domain. We begin by compiling a comprehensive corpus of papers that bridge these fields. Next, we categorize these works based on their architectural characteristics. We then discuss the challenges faced by current research in integrating XAI within foundation models. Furthermore, we review common evaluation methodologies for these combined approaches. Finally, we present key observations and insights from our survey, offering directions for future research in this rapidly evolving field.",
+  "tldr": "This survey systematically analyzes the integration of explainability (XAI) techniques with vision foundation models (PFMs), identifying architectural categories of XAI methods that leverage pretrained models for interpretability. It maps evaluation methodologies, highlights challenges in cross-user consistency and model complexity, and reveals a growing trend of using large-scale vision models as interpretable backbones despite their inherent opacity. The work establishes a taxonomy of XAI approaches in vision PFMs and outlines open problems in evaluation, generalization, and user alignment.",
+  "categories": [
+    "cs.CV"
+  ],
+  "keywords": [
+    "foundation models",
+    "explainability",
+    "pretrained vision models",
+    "XAI evaluation",
+    "interpretability taxonomy"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 37498,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper makes a novel contribution by presenting the first comprehensive survey and taxonomy of explainability techniques specifically tailored for pretrained foundation models in computer vision, addressing the critical challenge of interpreting complex, large-scale models in high-stakes applications.",
+      "token_count": 929
+    },
+    {
+      "name": "Background",
+      "tldr": "This paper addresses the growing need for explainability in vision foundation models by providing a comprehensive survey that bridges the gap between foundational model architectures and explainable AI methodologies, positioning itself as a timely and necessary synthesis in the evolving academic landscape of vision AI.",
+      "token_count": 5646
+    },
+    {
+      "name": "XAI Methods for Pretrained Foundation Models",
+      "tldr": "The paper proposes Concept Bottleneck Models (CBMs), an inherently explainable approach that makes deep neural network predictions interpretable by decomposing them into high-level, human-understandable semantic concepts through a two-component architecture that maps inputs to concepts and then classifies based on those concepts.",
+      "token_count": 6375
+    },
+    {
+      "name": "Evaluating explanations in the era of PFMs",
+      "tldr": "This section identifies and synthesizes key axioms for evaluating explainable AI (XAI) explanations into five core dimensions—trustworthiness, complexity, robustness, generalizability, and objectivity—to provide a unified framework for assessing explanation quality despite inherent subjectivity and variability across existing literature.",
+      "token_count": 2920
+    },
+    {
+      "name": "Observations",
+      "tldr": "This section highlights how image-language models dominate XAI due to their maturity and explanatory power, while PFMs enable reduced training requirements and task automation by allowing partial training and automated image generation without end-to-end retraining.",
+      "token_count": 343
+    },
+    {
+      "name": "Challenges",
+      "tldr": "This section identifies and analyzes key challenges in post-hoc explanation methods for pre-trained foundation models, including limitations in attribution techniques, spurious correlations, bias, and the need for multimodal and architecture-specific adaptations.",
+      "token_count": 1757
+    },
+    {
+      "name": "Conclusions",
+      "tldr": "Despite the opacity of PFMs in XAI, explaining their latent space distributions offers a more feasible path to explainable models, while caution is warranted against human-like reasoning analogies and overreliance on PFMs for high-level tasks.",
+      "token_count": 382
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

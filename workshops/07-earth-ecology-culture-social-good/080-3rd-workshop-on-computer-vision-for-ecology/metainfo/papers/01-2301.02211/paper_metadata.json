@@ -1,0 +1,127 @@
+{
+  "paper_id": "2301.02211",
+  "title": "Teaching Computer Vision for Ecology",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2301.02211",
+  "pdf_url": "https://arxiv.org/pdf/2301.02211.pdf",
+  "pdf_path": "papers/01-2301.02211/2301.02211.pdf",
+  "metadata_path": "papers/01-2301.02211/paper_metadata.json",
+  "interpretation_path": "papers/01-2301.02211/paper_interpretation.md",
+  "publish_date": "2023-01-05",
+  "citation_count": 4,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“3rd Workshop on Computer Vision for Ecology”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "3rd Workshop on Computer Vision for Ecology",
+  "authors": [
+    {
+      "name": "Elijah Cole",
+      "affiliations": [
+        "Caltech"
+      ]
+    },
+    {
+      "name": "Suzanne Stathatos",
+      "affiliations": [
+        "Caltech"
+      ]
+    },
+    {
+      "name": "Björn Lütjens",
+      "affiliations": [
+        "MIT"
+      ]
+    },
+    {
+      "name": "Tarun Sharma",
+      "affiliations": [
+        "Caltech"
+      ]
+    },
+    {
+      "name": "Justin Kay",
+      "affiliations": [
+        "Caltech",
+        "Ai.Fish"
+      ]
+    },
+    {
+      "name": "Jason Parham",
+      "affiliations": [
+        "Wild Me"
+      ]
+    },
+    {
+      "name": "Benjamin Kellenberger",
+      "affiliations": [
+        "Yale University"
+      ]
+    },
+    {
+      "name": "Sara Beery",
+      "affiliations": [
+        "Caltech",
+        "MIT"
+      ]
+    }
+  ],
+  "abstract": "Computer vision can accelerate ecology research by automating the analysis of raw imagery from sensors like camera traps, drones, and satellites. However, computer vision is an emerging discipline that is rarely taught to ecologists. This work discusses our experience teaching a diverse group of ecologists to prototype and evaluate computer vision systems in the context of an intensive hands-on summer workshop. We explain the workshop structure, discuss common challenges, and propose best practices. This document is intended for computer scientists who teach computer vision across disciplines, but it may also be useful to ecologists or other domain experts who are learning to use computer vision themselves.",
+  "tldr": "[educational case study / workshop design] A 3-week immersive workshop teaches ecologists computer vision skills through hands-on project development using real ecological data, addressing the gap between ecological research needs and lack of machine learning training. The design integrates software engineering, machine learning fundamentals, and domain-specific problem framing in a collaborative, project-driven environment with pre-workshop preparation, reading groups, and guided prototyping, resulting in functional models and a sustained research community.",
+  "categories": [
+    "cs.CY",
+    "cs.CV"
+  ],
+  "keywords": [
+    "cross-disciplinary education",
+    "ecological computer vision",
+    "hands-on workshop design",
+    "machine learning for domain scientists",
+    "researcher prototyping"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 9134,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces a novel educational framework and workshop curriculum to equip ecologists with the interdisciplinary software engineering and machine learning skills needed to develop and apply computer vision methods, addressing the critical gap in expertise that hinders scalable analysis of ecological data.",
+      "token_count": 715
+    },
+    {
+      "name": "Related Work",
+      "tldr": "This paper addresses the challenge of teaching computer vision to non-computer science researchers—specifically ecologists—with limited machine learning experience, positioning itself as a complementary and context-specific extension of existing efforts to teach machine learning to cross-disciplinary audiences.",
+      "token_count": 326
+    },
+    {
+      "name": "The CV4E Workshop",
+      "tldr": "The CV4E Workshop successfully trained ecologists in computer vision through a structured program featuring rigorous application and selection, pre-workshop preparation, in-person instruction and project work, resulting in functional models and a lasting research community.",
+      "token_count": 817
+    },
+    {
+      "name": "Lessons Learned",
+      "tldr": "Key lessons include enforcing structured Python preparation, starting simple, working in long blocks, forming mixed-experience groups, providing unambiguous infrastructure guidance, and avoiding deep learning wrappers and Jupyter Notebooks to improve learning outcomes and project success.",
+      "token_count": 835
+    },
+    {
+      "name": "Educational Techniques",
+      "tldr": "The CV4E Workshop employed guided troubleshooting, pair pseudocoding, goal statements, and contextualized lectures to effectively support participants in developing practical machine learning skills within a time-constrained environment.",
+      "token_count": 501
+    },
+    {
+      "name": "Appendix A 2022 Cohort",
+      "tldr": "The 2022 CV4E Workshop cohort comprised 18 diverse participants from various academic backgrounds and geographic regions, engaging in seven key computer vision projects spanning re-identification, classification, detection, segmentation, clustering, and super-resolution.",
+      "token_count": 615
+    },
+    {
+      "name": "Appendix B Key Topics",
+      "tldr": "This section identifies and explains the essential tools and concepts that workshop participants needed to learn, emphasizing practical skills in data annotation, command-line operations, version control, and cloud computing for effective computer vision work in ecological research.",
+      "token_count": 2541
+    },
+    {
+      "name": "Appendix C List of Lectures",
+      "tldr": "This appendix outlines a structured sequence of lectures covering the end-to-end machine learning workflow, from data preparation and model training to evaluation, deployment, and continuous improvement.",
+      "token_count": 311
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

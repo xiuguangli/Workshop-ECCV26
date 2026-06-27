@@ -1,0 +1,124 @@
+{
+  "paper_id": "2506.05538",
+  "title": "SocialDF: Benchmark Dataset and Detection Model for Mitigating Harmful Deepfake Content on Social Media Platforms",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2506.05538",
+  "pdf_url": "https://arxiv.org/pdf/2506.05538.pdf",
+  "pdf_path": "papers/01-2506.05538/2506.05538.pdf",
+  "metadata_path": "papers/01-2506.05538/paper_metadata.json",
+  "interpretation_path": "papers/01-2506.05538/paper_interpretation.md",
+  "publish_date": "2025-06-05",
+  "citation_count": 2,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Workshop on Artificial Intelligence for Multimedia Forensics and Disinformation Detection (AI4MFDD)”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Workshop on Artificial Intelligence for Multimedia Forensics and Disinformation Detection (AI4MFDD)",
+  "authors": [
+    {
+      "name": "Arnesh Batra",
+      "affiliations": [
+        "Indraprastha Institute of Information Technology Delhi",
+        "New Delhi, Delhi, India"
+      ]
+    },
+    {
+      "name": "Anushk Kumar",
+      "affiliations": [
+        "Indraprastha Institute of Information Technology Delhi",
+        "New Delhi, Delhi, India"
+      ]
+    },
+    {
+      "name": "Jashn Khemani",
+      "affiliations": [
+        "Indraprastha Institute of Information Technology Delhi",
+        "New Delhi, Delhi, India"
+      ]
+    },
+    {
+      "name": "Arush Gumber",
+      "affiliations": [
+        "Indraprastha Institute of Information Technology Delhi",
+        "New Delhi, Delhi, India"
+      ]
+    },
+    {
+      "name": "Arhan Jain",
+      "affiliations": [
+        "Indraprastha Institute of Information Technology Delhi",
+        "New Delhi, Delhi, India"
+      ]
+    },
+    {
+      "name": "Somil Gupta",
+      "affiliations": [
+        "Indraprastha Institute of Information Technology Delhi",
+        "New Delhi, Delhi, India"
+      ]
+    }
+  ],
+  "abstract": "The rapid advancement of deep generative models has significantly improved the realism of synthetic media, presenting both opportunities and security challenges. While deepfake technology has valuable applications in entertainment and accessibility, it has emerged as a potent vector for misinformation campaigns, particularly on social media. Existing detection frameworks struggle to distinguish between benign and adversarially generated deepfakes engineered to manipulate public perception. To address this challenge, we introduce SocialDF, a curated dataset reflecting real-world deepfake challenges on social media platforms. This dataset encompasses high-fidelity deepfakes sourced from various online ecosystems, ensuring broad coverage of manipulative techniques. We propose a novel LLM-based multi-factor detection approach that combines facial recognition, automated speech transcription, and a multi-agent LLM pipeline to cross-verify audio-visual cues. Our methodology emphasizes robust, multi-modal verification techniques that incorporate linguistic, behavioral, and contextual analysis to effectively discern synthetic media from authentic content.",
+  "tldr": "[research paper] SocialDF introduces a real-world, socially relevant deepfake dataset (2,126 videos) with complex scenarios like scene changes, multiple speakers, and domain-specific manipulations—addressing the oversimplification in existing benchmarks. The paper proposes a multi-agent LLM-based detection framework that cross-verifies audio-visual cues through facial recognition, speech transcription, and contextual linguistic analysis, enabling robust, context-aware discrimination between synthetic and authentic content in noisy, dynamic social media environments.",
+  "categories": [
+    "cs.LG",
+    "cs.MM"
+  ],
+  "keywords": [
+    "multimodal deepfake detection",
+    "context-aware fact checking",
+    "LLM-based verification",
+    "social media misinformation",
+    "audio-visual synchronization"
+  ],
+  "venue": "MAD@ICMR",
+  "journal_name": "Proceedings of the 4th ACM International Workshop on Multimedia AI against Disinformation",
+  "token_count": 10502,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces a novel, context-aware deepfake detection framework enhanced by a multimodal social media benchmark dataset (SocialDF) to improve accuracy and resilience against real-world, dynamically evolving deepfake misinformation.",
+      "token_count": 529
+    },
+    {
+      "name": "Related Work",
+      "tldr": "This paper addresses the critical gap in deepfake detection by introducing SocialDF, a realistic, multimodal dataset that captures complex real-world scenarios—including multiple speakers, scene changes, and occlusions—thereby advancing the field beyond controlled, oversimplified benchmarks to better reflect authentic social media content.",
+      "token_count": 1040
+    },
+    {
+      "name": "Dataset",
+      "tldr": "SocialDF is a realistic, large-scale dataset of deepfake and genuine short-form videos sourced from social media, featuring diverse content and popular figures, designed to reflect real-world deceptive content that is difficult for viewers to detect.",
+      "token_count": 1031
+    },
+    {
+      "name": "Fact Checking Framework",
+      "tldr": "The proposed fact-checking framework detects deepfake videos by first identifying individuals and transcribing speech using face recognition and automatic speech recognition, then leveraging a Large Language Model to assess authenticity by analyzing inconsistencies and contextual anomalies in the multimodal data.",
+      "token_count": 1353
+    },
+    {
+      "name": "Experiments",
+      "tldr": "LipFD achieves only 51.24% accuracy with a 99% false negative rate and 0% false positive rate on the real-world dataset, revealing its failure to generalize due to reliance on clean, close-up lip-sync data, and thus justifying the need for multimodal, context-aware fact-checking models.",
+      "token_count": 1832
+    },
+    {
+      "name": "Future Work",
+      "tldr": "Future work will expand the dataset to reflect evolving DeepFake realism, enhance detection model robustness through adversarial testing, conduct comprehensive benchmarking, and enable real-world deployment for content verification and real-time fact-checking.",
+      "token_count": 232
+    },
+    {
+      "name": "Conclusion",
+      "tldr": "This study introduces a novel dataset and detection framework to combat the spread of deepfakes and synthetic content on social media, addressing misinformation and promoting informed, ethical AI use.",
+      "token_count": 184
+    },
+    {
+      "name": "Ethical Statement",
+      "tldr": "This ethical statement outlines the responsible collection, labeling, and use of publicly available short-form videos involving generative or manipulated media, emphasizing transparency, bias awareness, and strict academic research limitations to ensure fairness, safety, and compliance with copyright and ethical standards.",
+      "token_count": 412
+    },
+    {
+      "name": "Limitations",
+      "tldr": "The reliance on social media for short-form video data introduces biases and limits generalization, highlighting the necessity of multimodal analysis—particularly audio—to improve deepfake detection accuracy.",
+      "token_count": 134
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

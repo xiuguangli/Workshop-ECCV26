@@ -1,0 +1,95 @@
+{
+  "id": 36,
+  "slug": "3rd-workshop-on-quantum-computer-vision-and-machine-learning-qcvml",
+  "title": "3rd Workshop on Quantum Computer Vision and Machine Learning (QCVML)",
+  "short_name": "QCVML",
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://qcvml.github.io/",
+  "main_organizer": "Frances Yang",
+  "main_contact_email": "frances.yfy@gmail.com",
+  "organizers": [
+    {
+      "name": "Frances Yang",
+      "role": "main organizer",
+      "email": "frances.yfy@gmail.com",
+      "affiliation": "Australian Institute for Machine Learning, University of Adelaide"
+    }
+  ],
+  "topics_zh": [
+    "量子机器学习"
+  ],
+  "topics_en": [
+    "quantum machine learning"
+  ],
+  "summary_zh": "3rd QCVML 研讨会探讨量子计算、量子机器学习在解决计算机视觉难题（如点云配准、跟踪、优化）方面的理论与实践应用。截至 2026-06-26 官方提交通道尚未开启。",
+  "summary_en": "This workshop centers on quantum machine learning in the context of \"3rd Workshop on Quantum Computer Vision and Machine Learning (QCVML)\". The ECCV 2026 official workshops page currently confirms it as a half-day event. This workspace also adds openly downloadable representative papers because many official accepted-paper lists are not yet public.",
+  "cfp_url": null,
+  "submission_url": null,
+  "important_dates": {
+    "submission_deadline": null,
+    "notification_date": null,
+    "camera_ready": null,
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": false,
+    "has_keynote": false,
+    "has_panel": false,
+    "has_schedule": false
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://qcvml.github.io/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "1904.13307",
+      "title": "Survey of Computer Vision and Machine Learning in Gastrointestinal Endoscopy",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/1904.13307",
+      "pdf_url": "https://arxiv.org/pdf/1904.13307.pdf",
+      "pdf_path": "papers/01-1904.13307/1904.13307.pdf",
+      "metadata_path": "papers/01-1904.13307/paper_metadata.json",
+      "interpretation_path": "papers/01-1904.13307/paper_interpretation.md",
+      "publish_date": "2019-04-26",
+      "citation_count": 4,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“3rd Workshop on Quantum Computer Vision and Machine Learning (QCVML)”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "3rd Workshop on Quantum Computer Vision and Machine Learning (QCVML)"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [
+    "cfp_url",
+    "submission_url",
+    "important_dates.submission_deadline",
+    "important_dates.notification_date",
+    "important_dates.camera_ready"
+  ],
+  "status": "partially_enriched"
+}

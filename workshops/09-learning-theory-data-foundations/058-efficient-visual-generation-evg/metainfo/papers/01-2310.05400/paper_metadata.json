@@ -1,0 +1,111 @@
+{
+  "paper_id": "2310.05400",
+  "title": "Efficient-VQGAN: Towards High-Resolution Image Generation with Efficient Vision Transformers",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2310.05400",
+  "pdf_url": "https://arxiv.org/pdf/2310.05400.pdf",
+  "pdf_path": "papers/01-2310.05400/2310.05400.pdf",
+  "metadata_path": "papers/01-2310.05400/paper_metadata.json",
+  "interpretation_path": "papers/01-2310.05400/paper_interpretation.md",
+  "publish_date": "2023-10-09",
+  "citation_count": 36,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Efficient Visual Generation (EVG)”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Efficient Visual Generation (EVG)",
+  "authors": [
+    {
+      "name": "Shiyue Cao",
+      "affiliations": [
+        "School of Artificial Intelligence, University of Chinese Academy of Sciences",
+        "Institute of Automation, Chinese Academy of Sciences, China",
+        "CAS Center for Excellence in Brain Science and Intelligence Technology, China"
+      ]
+    },
+    {
+      "name": "Yueqin Yin",
+      "affiliations": [
+        "School of Artificial Intelligence, University of Chinese Academy of Sciences",
+        "Institute of Automation, Chinese Academy of Sciences, China",
+        "CAS Center for Excellence in Brain Science and Intelligence Technology, China"
+      ]
+    },
+    {
+      "name": "Lianghua Huang",
+      "affiliations": [
+        "Machine Intelligence Technology Lab, Alibaba Group, China"
+      ]
+    },
+    {
+      "name": "Yu Liu",
+      "affiliations": [
+        "Machine Intelligence Technology Lab, Alibaba Group, China"
+      ]
+    },
+    {
+      "name": "Xin Zhao",
+      "affiliations": [
+        "School of Artificial Intelligence, University of Chinese Academy of Sciences",
+        "Institute of Automation, Chinese Academy of Sciences, China",
+        "CAS Center for Excellence in Brain Science and Intelligence Technology, China"
+      ]
+    },
+    {
+      "name": "Deli Zhao",
+      "affiliations": [
+        "Machine Intelligence Technology Lab, Alibaba Group, China"
+      ]
+    },
+    {
+      "name": "Kaiqi Huang",
+      "affiliations": [
+        "School of Artificial Intelligence, University of Chinese Academy of Sciences",
+        "Institute of Automation, Chinese Academy of Sciences, China",
+        "CAS Center for Excellence in Brain Science and Intelligence Technology, China"
+      ]
+    }
+  ],
+  "abstract": "Vector-quantized image modeling has shown great potential in synthesizing high-quality images. However, generating high-resolution images remains a challenging task due to the quadratic computational overhead of the self-attention process. In this study, we seek to explore a more efficient two-stage framework for high-resolution image generation with improvements in the following three aspects. (1) Based on the observation that the first quantization stage has solid local property, we employ a local attention-based quantization model instead of the global attention mechanism used in previous methods, leading to better efficiency and reconstruction quality. (2) We emphasize the importance of multi-grained feature interaction during image generation and introduce an efficient attention mechanism that combines global attention (long-range semantic consistency within the whole image) and local attention (fined-grained details). This approach results in faster generation speed, higher generation fidelity, and improved resolution. (3) We propose a new generation pipeline incorporating autoencoding training and autoregressive generation strategy, demonstrating a better paradigm for image synthesis. Extensive experiments demonstrate the superiority of our approach in high-quality and high-resolution image reconstruction and generation.",
+  "tldr": "[research paper] Efficient-VQGAN introduces a two-stage vector-quantized framework for high-resolution image generation that replaces global attention in the quantization stage with local attention to reduce computational overhead, while introducing a multi-grained attention mechanism in the generation stage that dynamically combines global (long-range context) and local (fine details) attention based on token distance. The pipeline integrates autoencoding pretraining for contextual token recovery and autoregressive generation for consistent output, enabling faster, higher-fidelity image synthesis with improved efficiency and quality on FFHQ and ImageNet.",
+  "categories": [
+    "cs.CV"
+  ],
+  "keywords": [
+    "local attention",
+    "multi-grained attention",
+    "vector-quantized image modeling",
+    "autoencoding training",
+    "autoregressive generation"
+  ],
+  "venue": "IEEE International Conference on Computer Vision",
+  "journal_name": "2023 IEEE/CVF International Conference on Computer Vision (ICCV)",
+  "token_count": 13274,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper proposes Efficient-VQGAN, a novel two-stage vector-quantized framework that replaces global attention with local and multi-grained attention mechanisms to enable efficient, high-resolution image generation with improved reconstruction quality and reduced computational complexity.",
+      "token_count": 1103
+    },
+    {
+      "name": "Related Work",
+      "tldr": "This paper addresses the limitation of existing two-stage vector-quantized generative models in high-resolution image synthesis by proposing an efficient, non-autoregressive Transformer-based framework that improves both reconstruction quality and generation speed in the latent space.",
+      "token_count": 936
+    },
+    {
+      "name": "Methodology",
+      "tldr": "Efficient-VQGAN proposes a two-stage image generation method that uses a local attention-based vector quantized autoencoder for efficient encoding and a multi-grained attention Transformer for decoding, reducing computational cost while maintaining high resolution through masked token modeling and autoregressive inference.",
+      "token_count": 3351
+    },
+    {
+      "name": "Experiments",
+      "tldr": "Efficient-VQGAN achieves superior image reconstruction quality and faster inference speed compared to VQGAN and ViT-VQGAN, as evidenced by lower FID scores (e.g., 0.95 on ImageNet at 32x32 latent size) and higher throughput (e.g., 142 images/sec on A100), while preserving fine details during reconstruction.",
+      "token_count": 4758
+    },
+    {
+      "name": "Conclusion and Discussion",
+      "tldr": "Efficient-VQGAN achieves high-resolution image generation with improved computational efficiency and generation quality through a two-stage vector quantization framework combining masked autoencoding training and autoregressive inference, achieving competitive performance while slightly sacrificing quality due to parallel token sampling.",
+      "token_count": 212
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

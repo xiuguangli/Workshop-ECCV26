@@ -1,0 +1,17 @@
+[
+  {
+    "paper_id": "2409.12278",
+    "title": "Making Large Language Models into World Models with Precondition and Effect Knowledge",
+    "source_type": "related_representative",
+    "paper_url": "https://arxiv.org/abs/2409.12278",
+    "pdf_url": "https://arxiv.org/pdf/2409.12278.pdf",
+    "pdf_path": "papers/01-2409.12278/2409.12278.pdf",
+    "metadata_path": "papers/01-2409.12278/paper_metadata.json",
+    "interpretation_path": "papers/01-2409.12278/paper_interpretation.md",
+    "publish_date": "2024-09-18",
+    "citation_count": 20,
+    "evidence_status": "full_text_available",
+    "selection_reason_zh": "这篇论文与 workshop“Human Motion-Informed World Models and Socially Intelligent Action”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+    "query_used": "Human Motion-Informed World Models and Socially Intelligent Action"
+  }
+]

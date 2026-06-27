@@ -1,0 +1,88 @@
+{
+  "paper_id": "2604.09025",
+  "title": "Skill-Conditioned Visual Geolocation for Vision-Language",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2604.09025",
+  "pdf_url": "https://arxiv.org/pdf/2604.09025.pdf",
+  "pdf_path": "papers/01-2604.09025/2604.09025.pdf",
+  "metadata_path": "papers/01-2604.09025/paper_metadata.json",
+  "interpretation_path": "papers/01-2604.09025/paper_interpretation.md",
+  "publish_date": "2026-04-10",
+  "citation_count": 0,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Workshop on Geometric Intelligence: From Vision to Scientific Discovery”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Workshop on Geometric Intelligence: From Vision to Scientific Discovery",
+  "authors": [
+    {
+      "name": "Chengjie Yang",
+      "affiliations": [
+        "Southwest Jiaotong University",
+        "Chengdu, China"
+      ]
+    },
+    {
+      "name": "Yutian Jiang",
+      "affiliations": [
+        "The Hong Kong University of Science and Technology (Guangzhou)",
+        "Guangzhou, China"
+      ]
+    },
+    {
+      "name": "Chenyu Wu",
+      "affiliations": [
+        "Southwest Jiaotong University",
+        "Chengdu, China"
+      ]
+    }
+  ],
+  "abstract": "Vision-language models (VLMs) have shown a promising ability in image geolocation, but they still lack structured geographic reasoning and the capacity for autonomous self-evolution. Existing methods predominantly rely on implicit parametric memory, which often exploits outdated knowledge and generates hallucinated reasoning. Furthermore, current inference is a \"one-off\" process, lacking the feedback loops necessary for self-evolution based on reasoning outcomes. To address these issues, we propose GeoSkill, a training-free framework based on an evolving Skill-Graph. We first initialize the graph by refining human expert trajectories into atomic, natural-language skills. For execution, GeoSkill employs an inference model to perform direct reasoning guided by the current Skill-Graph. For continuous growth, an Autonomous Evolution mechanism leverages a larger model to conduct multiple reasoning rollouts on image-coordinate pairs sourced from web-scale data and verified real-world reasoning. By analyzing both successful and failed trajectories from these rollouts, the mechanism iteratively synthesizes and prunes skills, effectively expanding the Skill-Graph and correcting geographic biases without any parameter updates. Experiments demonstrate that GeoSkill achieves promising performance in both geolocation accuracy and reasoning faithfulness on GeoRC, while maintaining superior generalization across diverse external datasets. Furthermore, our autonomous evolution fosters the emergence of novel, verifiable skills, significantly enhancing the system's cognition of real-world geographic knowledge beyond isolated case studies.",
+  "tldr": "[research paper] GeoSkill introduces a training-free, evolving Skill-Graph framework for vision-language models in visual geolocation, replacing implicit parametric memory with explicit, atomic natural-language skills. The system initializes via expert trajectory distillation, enables skill-based reasoning during inference, and autonomously evolves through feedback-driven rollouts on web-scale image-coordinate pairs—synthesizing and pruning skills to correct geographic biases and generate verifiable, novel reasoning paths without parameter updates.",
+  "categories": [
+    "cs.CV",
+    "cs.AI"
+  ],
+  "keywords": [
+    "skill-graph",
+    "autonomous evolution",
+    "geographic reasoning",
+    "reasoning faithfulness",
+    "evolving knowledge representation"
+  ],
+  "venue": "",
+  "journal_name": null,
+  "token_count": 17149,
+  "sections": [
+    {
+      "name": "1. Introduction",
+      "tldr": "This paper introduces a skill-conditioned visual geolocation framework that leverages vision-language models to enable interpretable, reasoning-driven geo-localization by explicitly mapping visual cues to geospatial heuristics, addressing the critical problem of inaccurate and unexplainable predictions in global image geolocation.",
+      "token_count": 1781
+    },
+    {
+      "name": "2. Related Work",
+      "tldr": "This paper advances visual geo-localization by moving beyond black-box feature matching and deep learning-based alignment to introduce a transparent, reasoning-driven framework grounded in human-like cognitive processes, positioning itself at the intersection of large vision-language models and structured geographic inference within the evolving landscape of cognitive visual localization.",
+      "token_count": 1599
+    },
+    {
+      "name": "3. Preliminary",
+      "tldr": "This section formally defines the core components of skill-based geo-localization, including atomic skills, task-specific skill graphs, reasoning trajectories, and the self-evolving optimization objective to achieve accurate and adaptive geographic reasoning.",
+      "token_count": 568
+    },
+    {
+      "name": "4. Method",
+      "tldr": "GeoSkill proposes a self-evolving, hallucination-resistant framework that distills human expert reasoning into a reusable skill library, dynamically constructs task-specific skill graphs during online inference, and continuously refines the skill library through offline validation and feedback to improve geographic reasoning over time.",
+      "token_count": 2272
+    },
+    {
+      "name": "5. Experiments",
+      "tldr": "Our proposed GeoSkill achieves state-of-the-art geolocation accuracy across all datasets and error thresholds, outperforming baselines in both localization precision (e.g., 63.18% recall on GeoRC) and reasoning faithfulness, with superior performance at longer distances (e.g., 82.1% accuracy on GeoRC at 2000km) and higher F1 scores (60.31) compared to existing methods.",
+      "token_count": 4531
+    },
+    {
+      "name": "Instructions for reporting errors",
+      "tldr": "Users are encouraged to report HTML rendering errors to improve accessibility and mobile support, with additional opportunities to contribute to open-access improvements through development and package conversion.",
+      "token_count": 253
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

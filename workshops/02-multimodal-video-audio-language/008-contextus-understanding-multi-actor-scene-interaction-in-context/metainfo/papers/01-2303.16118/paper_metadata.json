@@ -1,0 +1,106 @@
+{
+  "paper_id": "2303.16118",
+  "title": "CycleACR: Cycle Modeling of Actor-Context Relations for Video Action Detection",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2303.16118",
+  "pdf_url": "https://arxiv.org/pdf/2303.16118.pdf",
+  "pdf_path": "papers/01-2303.16118/2303.16118.pdf",
+  "metadata_path": "papers/01-2303.16118/paper_metadata.json",
+  "interpretation_path": "papers/01-2303.16118/paper_interpretation.md",
+  "publish_date": "2023-03-28",
+  "citation_count": 4,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“CONTEXTUS: Understanding Multi-Actor Scene Interaction in Context”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "CONTEXTUS: Understanding Multi-Actor Scene Interaction in Context",
+  "authors": [
+    {
+      "name": "Lei Chen",
+      "affiliations": [
+        "State Key Laboratory for Novel Software Technology",
+        "Nanjing University"
+      ]
+    },
+    {
+      "name": "Zhan Tong",
+      "affiliations": [
+        "Tencent AI Lab",
+        "AI3 Institute, Fudan University"
+      ]
+    },
+    {
+      "name": "Yibing Song",
+      "affiliations": [
+        "AI3 Institute, Fudan University"
+      ]
+    },
+    {
+      "name": "Gangshan Wu",
+      "affiliations": [
+        "State Key Laboratory for Novel Software Technology",
+        "Nanjing University"
+      ]
+    },
+    {
+      "name": "Limin Wang",
+      "affiliations": [
+        "State Key Laboratory for Novel Software Technology",
+        "Nanjing University",
+        "Shanghai AI Lab"
+      ]
+    }
+  ],
+  "abstract": "The relation modeling between actors and scene context advances video action detection where the correlation of multiple actors makes their action recognition challenging. Existing studies model each actor and scene relation to improve action recognition. However, the scene variations and background interference limit the effectiveness of this relation modeling. In this paper, we propose to select actor-related scene context, rather than directly leverage raw video scenario, to improve relation modeling. We develop a Cycle Actor-Context Relation network (CycleACR) where there is a symmetric graph that models the actor and context relations in a bidirectional form. Our CycleACR consists of the Actor-to-Context Reorganization (A2C-R) that collects actor features for context feature reorganizations, and the Context-to-Actor Enhancement (C2A-E) that dynamically utilizes reorganized context features for actor feature enhancement. Compared to existing designs that focus on C2A-E, our CycleACR introduces A2C-R for a more effective relation modeling. This modeling advances our CycleACR to achieve state-of-the-art performance on two popular action detection datasets (i.e., AVA and UCF101-24). We also provide ablation studies and visualizations as well to show how our cycle actor-context relation modeling improves video action detection. Code is available at https://github.com/MCG-NJU/CycleACR.",
+  "tldr": "[research paper] CycleACR introduces a bidirectional cycle mechanism to model actor-scene context relations by first reorganizing context features using actor-specific cues (A2C-R), then enhancing actor features with refined, actor-relevant context (C2A-E). This selective context mining mitigates background interference and improves spatiotemporal action detection on AVA and UCF101-24, achieving state-of-the-art mAP (34.1% on AVA, 84.7% on UCF101-24) through effective relation modeling that leverages local and long-term temporal context via memory bank integration.",
+  "categories": [
+    "cs.CV"
+  ],
+  "keywords": [
+    "actor-context relation modeling",
+    "context reorganization",
+    "spatiotemporal action detection",
+    "long-term temporal context",
+    "cross-attention enhancement"
+  ],
+  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "journal_name": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "token_count": 19824,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "The paper proposes CycleACR, a novel cycle-based actor-context relation network that progressively refines actor-relevant scene context by selectively leveraging context features tied to each actor, thereby addressing the challenge of accurate spatiotemporal action detection in highly correlated multi-person scenarios.",
+      "token_count": 1441
+    },
+    {
+      "name": "Related Works",
+      "tldr": "This paper addresses the challenge of spatio-temporal action detection in complex multi-person scenes by advancing relation modeling between actors and contextual information, building upon existing 3D CNN and transformer-based backbones to improve action localization and recognition accuracy.",
+      "token_count": 1312
+    },
+    {
+      "name": "Proposed Method",
+      "tldr": "The paper proposes CycleACR, a cycle modeling method that iteratively enhances actor features by adaptively reorganizing global context features based on each actor's local features and then refining actor representations through context-enhanced feature aggregation to capture complex actor-context relationships in video action detection.",
+      "token_count": 3880
+    },
+    {
+      "name": "Experiments",
+      "tldr": "The proposed CycleACR network achieves state-of-the-art performance on AVA and UCF101-24, with mAP of 58.2% on AVA and frame-mAP of 62.1% on UCF101-24, demonstrating superior action recognition through actor-context mutual correlation learning.",
+      "token_count": 5563
+    },
+    {
+      "name": "Conclusion",
+      "tldr": "This section concludes by introducing cycle modeling as a novel paradigm for actor-context relation modeling in action detection, proposes the CycleACR network, and outlines future work to unify relational modeling and instance interaction through extended actor-long-term context modeling.",
+      "token_count": 209
+    },
+    {
+      "name": "Appendix A Pseudocode of CycleACR",
+      "tldr": "CycleACR models actor-context relations through parallel local and global branches using cyclic attention mechanisms (A2C-R and C2A-E) to enhance temporal and spatial feature interactions for video action detection.",
+      "token_count": 1533
+    },
+    {
+      "name": "Appendix B Result Analysis and Visualization",
+      "tldr": "CycleACR achieves a 34.12 mAP on AVA (an improvement from the SlowFast baseline's 29.78 mAP), outperforming the baseline in 55 out of 60 categories, with significant gains in context-sensitive actions like \"cut\" (+8.5×), \"play musical instrument\" (+16.4%), and \"read\" (+11.1%), and demonstrates effective actor-context modeling through refined frame-level context aggregation and multi-layered temporal context attention.",
+      "token_count": 1483
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

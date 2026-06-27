@@ -1,0 +1,119 @@
+{
+  "paper_id": "2502.17419",
+  "title": "From System 1 to System 2: A Survey of Reasoning Large Language Models",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2502.17419",
+  "pdf_url": "https://arxiv.org/pdf/2502.17419.pdf",
+  "pdf_path": "papers/01-2502.17419/2502.17419.pdf",
+  "metadata_path": "papers/01-2502.17419/paper_metadata.json",
+  "interpretation_path": "papers/01-2502.17419/paper_interpretation.md",
+  "publish_date": "2025-02-24",
+  "citation_count": 268,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Multimodal Reasoning and Slow Thinking in the Large Model Era: Towards System 2 and Beyond”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Multimodal Reasoning and Slow Thinking in the Large Model Era: Towards System 2 and Beyond",
+  "authors": [
+    {
+      "name": "Zhong-Zhi Li",
+      "affiliations": []
+    },
+    {
+      "name": "Duzhen Zhang",
+      "affiliations": []
+    },
+    {
+      "name": "Ming-Liang Zhang",
+      "affiliations": []
+    },
+    {
+      "name": "Jiaxin Zhang",
+      "affiliations": []
+    },
+    {
+      "name": "Zengyan Liu",
+      "affiliations": []
+    },
+    {
+      "name": "Yuxuan Yao",
+      "affiliations": []
+    },
+    {
+      "name": "Haotian Xu",
+      "affiliations": []
+    },
+    {
+      "name": "Junhao Zheng",
+      "affiliations": []
+    },
+    {
+      "name": "Pei-Jie Wang",
+      "affiliations": []
+    },
+    {
+      "name": "Xiuyi Chen",
+      "affiliations": []
+    },
+    {
+      "name": "Yingying Zhang",
+      "affiliations": []
+    },
+    {
+      "name": "Fei Yin",
+      "affiliations": []
+    },
+    {
+      "name": "Jiahua Dong",
+      "affiliations": []
+    },
+    {
+      "name": "Zhiwei Li",
+      "affiliations": []
+    },
+    {
+      "name": "Bao-Long Bi",
+      "affiliations": []
+    },
+    {
+      "name": "Ling-Rui Mei",
+      "affiliations": []
+    },
+    {
+      "name": "Junfeng Fang",
+      "affiliations": []
+    },
+    {
+      "name": "Xiao Liang",
+      "affiliations": []
+    },
+    {
+      "name": "Zhijiang Guo",
+      "affiliations": []
+    },
+    {
+      "name": "Le Song",
+      "affiliations": []
+    },
+    {
+      "name": "Cheng-Lin Liu",
+      "affiliations": []
+    }
+  ],
+  "abstract": "Achieving human-level intelligence requires refining the transition from the fast, intuitive System 1 to the slower, more deliberate System 2 reasoning. While System 1 excels in quick, heuristic decisions, System 2 relies on logical reasoning for more accurate judgments and reduced biases. Foundational Large Language Models (LLMs) excel at fast decision-making but lack the depth for complex reasoning, as they have not yet fully embraced the step-by-step analysis characteristic of true System 2 thinking. Recently, reasoning LLMs like OpenAI's o1/o3 and DeepSeek's R1 have demonstrated expert-level performance in fields such as mathematics and coding, closely mimicking the deliberate reasoning of System 2 and showcasing human-like cognitive abilities. This survey begins with a brief overview of the progress in foundational LLMs and the early development of System 2 technologies, exploring how their combination has paved the way for reasoning LLMs. Next, we discuss how to construct reasoning LLMs, analyzing their features, the core methods enabling advanced reasoning, and the evolution of various reasoning LLMs. Additionally, we provide an overview of reasoning benchmarks, offering an in-depth comparison of the performance of representative reasoning LLMs. Finally, we explore promising directions for advancing reasoning LLMs and maintain a real-time \\\\href{https://github.com/zzli2022/Awesome-Slow-Reason-System}{GitHub Repository} to track the latest developments. We hope this survey will serve as a valuable resource to inspire innovation and drive progress in this rapidly evolving field.",
+  "tldr": "This survey maps the evolution of reasoning Large Language Models (LLMs) by bridging dual-system cognition theory—System 1 (fast, heuristic) vs. System 2 (slow, logical)—to AI development, showing how reasoning LLMs emulate human-like System 2 thinking through structured, step-by-step analysis. It details core enabling methods such as structure search, reward modeling, self-improvement, macro actions, and reinforcement fine-tuning, and evaluates performance across benchmarks in math, coding, and multimodal reasoning, positioning reasoning LLMs as a critical step toward achieving deep, bias-resistant cognitive capabilities in AI.",
+  "categories": [
+    "cs.AI"
+  ],
+  "keywords": [
+    "agentic memory",
+    "structure search",
+    "reinforcement fine-tuning",
+    "macro action",
+    "symbolic reasoning"
+  ],
+  "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "journal_name": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "token_count": 78778,
+  "sections": [],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

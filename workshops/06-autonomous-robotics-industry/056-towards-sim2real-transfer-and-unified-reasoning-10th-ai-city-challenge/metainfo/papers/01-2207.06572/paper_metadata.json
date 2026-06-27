@@ -1,0 +1,185 @@
+{
+  "paper_id": "2207.06572",
+  "title": "i-Sim2Real: Reinforcement Learning of Robotic Policies in Tight Human-Robot Interaction Loops",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2207.06572",
+  "pdf_url": "https://arxiv.org/pdf/2207.06572.pdf",
+  "pdf_path": "papers/01-2207.06572/2207.06572.pdf",
+  "metadata_path": "papers/01-2207.06572/paper_metadata.json",
+  "interpretation_path": "papers/01-2207.06572/paper_interpretation.md",
+  "publish_date": "2022-07-14",
+  "citation_count": 73,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Towards Sim2Real Transfer and Unified Reasoning: 10th AI City Challenge”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Towards Sim2Real Transfer and Unified Reasoning: 10th AI City Challenge",
+  "authors": [
+    {
+      "name": "Saminda Abeyruwan",
+      "affiliations": [
+        "Robotics at Google"
+      ]
+    },
+    {
+      "name": "Laura Graesser",
+      "affiliations": [
+        "Robotics at Google"
+      ]
+    },
+    {
+      "name": "David B. D'Ambrosio",
+      "affiliations": [
+        "Robotics at Google"
+      ]
+    },
+    {
+      "name": "Avi Singh",
+      "affiliations": [
+        "Robotics at Google"
+      ]
+    },
+    {
+      "name": "Anish Shankar",
+      "affiliations": [
+        "Robotics at Google"
+      ]
+    },
+    {
+      "name": "Alex Bewley",
+      "affiliations": [
+        "Robotics at Google"
+      ]
+    },
+    {
+      "name": "Deepali Jain",
+      "affiliations": [
+        "Robotics at Google"
+      ]
+    },
+    {
+      "name": "Krzysztof Choromanski",
+      "affiliations": [
+        "Robotics at Google"
+      ]
+    },
+    {
+      "name": "Pannag R. Sanketi",
+      "affiliations": [
+        "Robotics at Google"
+      ]
+    }
+  ],
+  "abstract": "Sim-to-real transfer is a powerful paradigm for robotic reinforcement learning. The ability to train policies in simulation enables safe exploration and large-scale data collection quickly at low cost. However, prior works in sim-to-real transfer of robotic policies typically do not involve any human-robot interaction because accurately simulating human behavior is an open problem. In this work, our goal is to leverage the power of simulation to train robotic policies that are proficient at interacting with humans upon deployment. But there is a chicken and egg problem -- how to gather examples of a human interacting with a physical robot so as to model human behavior in simulation without already having a robot that is able to interact with a human? Our proposed method, Iterative-Sim-to-Real (i-S2R), attempts to address this. i-S2R bootstraps from a simple model of human behavior and alternates between training in simulation and deploying in the real world. In each iteration, both the human behavior model and the policy are refined. For all training we apply a new evolutionary search algorithm called Blackbox Gradient Sensing (BGS). We evaluate our method on a real world robotic table tennis setting, where the objective for the robot is to play cooperatively with a human player for as long as possible. Table tennis is a high-speed, dynamic task that requires the two players to react quickly to each other's moves, making for a challenging test bed for research on human-robot interaction. We present results on an industrial robotic arm that is able to cooperatively play table tennis with human players, achieving rallies of 22 successive hits on average and 150 at best. Further, for 80% of players, rally lengths are 70% to 175% longer compared to the sim-to-real plus fine-tuning (S2R+FT) baseline. For videos of our system in action, please see https://sites.google.com/view/is2r.",
+  "tldr": "[research paper] i-Sim2Real introduces an iterative sim-to-real framework that breaks the chicken-and-egg problem in human-robot interaction by bootstrapping from a simple human behavior model. The method alternates between training a robotic policy in simulation and collecting real-world interaction data to refine both the human behavior model and the robot policy, using Blackbox Gradient Sensing (BGS) for policy optimization. Evaluated on a high-speed table tennis task with non-professional humans, the approach achieves 22 average rally hits (up to 150) and extends rally duration by 70–175% over baseline S2R+FT methods, demonstrating robust cooperative interaction in dynamic, real-time settings.",
+  "categories": [
+    "cs.RO"
+  ],
+  "keywords": [
+    "iterative sim-to-real",
+    "human behavior modeling",
+    "closed-loop human-robot interaction",
+    "evolutionary reinforcement learning",
+    "dynamic task execution"
+  ],
+  "venue": "Conference on Robot Learning",
+  "journal_name": null,
+  "token_count": 29906,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces an iterative sim-to-real framework that bootstraps robotic policies in simulation using an initially learned coarse model of human behavior, resolving the chicken-and-egg problem by leveraging real-world human-robot interaction data to refine both the human behavior model and the robot policy, enabling effective training in tight human-robot interaction loops.",
+      "token_count": 1151
+    },
+    {
+      "name": "Related Work",
+      "tldr": "This paper addresses the sim-to-real transfer problem in robotic table tennis by proposing a cooperative policy that learns to interact with humans in real-world fine-tuning, distinguishing itself from prior work that focuses on improving simulator physical parameters rather than human-robot interaction.",
+      "token_count": 1791
+    },
+    {
+      "name": "Preliminaries",
+      "tldr": "The section establishes a Markov Decision Process framework for cooperative human-robot table tennis, simplifies the problem to focus on ball returns, and identifies Blackbox Gradient Sensing (BGS) as an effective evolutionary search method for optimizing robot policies due to its robustness in simulation-to-physical transfer.",
+      "token_count": 949
+    },
+    {
+      "name": "Method",
+      "tldr": "The paper proposes an iterative sim-to-real reinforcement learning method that alternates between training a robot policy in simulation using an updated human ball distribution model and fine-tuning the policy in the real world with human interaction, progressively refining both the robot policy and the human behavior model until convergence.",
+      "token_count": 1208
+    },
+    {
+      "name": "System, Simulation, and MDP Details",
+      "tldr": "This section describes the real-world robotic system, its sensor setup, observation space, policy architecture, and a simulation environment with realistic noise and latency that enables effective sim-to-real transfer for table tennis robot control.",
+      "token_count": 579
+    },
+    {
+      "name": "Experimental Results",
+      "tldr": "i-S2R achieves significantly longer rally lengths than S2R+FT—by about 9% in aggregate and more consistently across the distribution—demonstrating superior performance in real-world table tennis, with improvements particularly pronounced among lower-skilled players and validated through blind evaluations.",
+      "token_count": 3482
+    },
+    {
+      "name": "Limitations",
+      "tldr": "The use of human-in-the-loop in robotic reinforcement learning introduces significant challenges, including slowed learning, subject variability, limited scalability, and oversimplified human behavior modeling that fails to capture realistic dynamics and individual differences.",
+      "token_count": 374
+    },
+    {
+      "name": "Conclusion",
+      "tldr": "i-S2R outperforms S2R by iteratively refining human behavior models through simulation and real-world fine-tuning, leading to better performance and generalization, especially for novice and intermediate players.",
+      "token_count": 375
+    },
+    {
+      "name": "Appendix A Author Contributions",
+      "tldr": "This appendix outlines the specific contributions of each author to the project, highlighting their roles in developing the i-S2R system, conducting experiments, analyzing data, writing the paper, and participating as test subjects.",
+      "token_count": 462
+    },
+    {
+      "name": "Appendix B Details on the BGS Algorithm",
+      "tldr": "The paper proposes a Bayesian Gaussian Smoothing (BGS) method that uses orthogonal perturbations and a novel elite-selection algorithm based on reward differences (rather than absolute rewards) to efficiently estimate policy gradients via Monte Carlo sampling, leveraging reward curvature to identify high-impact parameter directions.",
+      "token_count": 1226
+    },
+    {
+      "name": "Appendix C Iterative-Sim-to-Real Procedure",
+      "tldr": "The iterative sim-to-real procedure involves three simulation rounds with progressively reduced training effort, seed-based model selection, real-world fine-tuning, and transfer of updated policies back to simulation to adapt to human behavior and real-world dynamics, with a total of 200 parameter updates across cycles.",
+      "token_count": 2623
+    },
+    {
+      "name": "Appendix D Hardware Details",
+      "tldr": "The robot hardware consists of an 8-DOF ABB IRB 120T arm with a linear actuator and a table tennis paddle end-effector, controlled at 248Hz with safety layers, while a stereo vision system at 125Hz provides 3D ball tracking with ~15ms latency and is interpolated to 75Hz for policy inference.",
+      "token_count": 503
+    },
+    {
+      "name": "Appendix E Model Architecture",
+      "tldr": "The paper proposes a three-layer 1D gated dilated convolutional neural network to learn robotic policies by processing sequential observations of ball and joint positions and outputting joint velocities, leveraging dilated convolutions to capture long-range temporal dependencies in a compact, parameter-efficient architecture.",
+      "token_count": 229
+    },
+    {
+      "name": "Appendix F Training Hyperparameters",
+      "tldr": "Table 3 details the evolutionary strategy hyperparameters used for both simulated and real-world training, with consistent settings for step size, perturbation, and normalization, and reduced perturbation and rollout counts during real-world fine-tuning.",
+      "token_count": 199
+    },
+    {
+      "name": "Appendix G Simulation Details",
+      "tldr": "This section details the simulation setup for robotic ball interaction, including physics modeling, sensor latency modeled from real-world measurements, and reward structures that align simulation training with real-world performance and safety.",
+      "token_count": 1149
+    },
+    {
+      "name": "Appendix H Evaluation Methodology",
+      "tldr": "The paper proposes a blind, bijective anonymization-based evaluation methodology where human players assess robotic table tennis policies in fair, randomized, and concealed settings to measure rally length and fault attribution, enabling transparent and unbiased comparison of models across training stages.",
+      "token_count": 1388
+    },
+    {
+      "name": "Appendix I Player Skill Level",
+      "tldr": "Players were grouped into beginner, intermediate, and advanced skill levels based on empirical rally length performance rather than self-reported skill to ensure accurate skill assessment.",
+      "token_count": 501
+    },
+    {
+      "name": "Appendix J Rally Length Normalization Details",
+      "tldr": "Rally lengths are normalized using z-scores based on player-specific or model-specific statistics to account for skill differences and enable fair comparisons across players and models.",
+      "token_count": 555
+    },
+    {
+      "name": "Appendix K Additional Results",
+      "tldr": "The experimental results show that the robot policy achieves consistent and longer rally lengths across all player skill levels, with mean normalized rally lengths increasing from beginners to advanced players, and the robot return rate remains high across different ball entry positions, demonstrating robust performance in tight human-robot interaction loops.",
+      "token_count": 4701
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

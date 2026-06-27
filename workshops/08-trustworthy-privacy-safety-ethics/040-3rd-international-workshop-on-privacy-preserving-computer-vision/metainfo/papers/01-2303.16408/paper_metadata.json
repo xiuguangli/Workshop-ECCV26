@@ -1,0 +1,97 @@
+{
+  "paper_id": "2303.16408",
+  "title": "The Need for Inherently Privacy-Preserving Vision in Trustworthy Autonomous Systems",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2303.16408",
+  "pdf_url": "https://arxiv.org/pdf/2303.16408.pdf",
+  "pdf_path": "papers/01-2303.16408/2303.16408.pdf",
+  "metadata_path": "papers/01-2303.16408/paper_metadata.json",
+  "interpretation_path": "papers/01-2303.16408/paper_interpretation.md",
+  "publish_date": "2023-03-29",
+  "citation_count": 1,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“3rd International Workshop on Privacy-Preserving Computer Vision”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "3rd International Workshop on Privacy-Preserving Computer Vision",
+  "authors": [
+    {
+      "name": "Adam K. Taras",
+      "affiliations": [
+        "Australian Centre For Robotics",
+        "School of Aerospace, Mechanical and Mechatronic Engineering",
+        "The University of Sydney"
+      ]
+    },
+    {
+      "name": "Niko Suenderhauf",
+      "affiliations": [
+        "Queensland University of Technology (QUT) Centre for Robotics",
+        "Brisbane, Australia"
+      ]
+    },
+    {
+      "name": "Peter Corke",
+      "affiliations": [
+        "Queensland University of Technology (QUT) Centre for Robotics",
+        "Brisbane, Australia"
+      ]
+    },
+    {
+      "name": "Donald G. Dansereau",
+      "affiliations": [
+        "Australian Centre For Robotics",
+        "School of Aerospace, Mechanical and Mechatronic Engineering",
+        "The University of Sydney"
+      ]
+    }
+  ],
+  "abstract": "Vision is a popular and effective sensor for robotics from which we can derive rich information about the environment: the geometry and semantics of the scene, as well as the age, gender, identity, activity and even emotional state of humans within that scene. This raises important questions about the reach, lifespan, and potential misuse of this information. This paper is a call to action to consider privacy in the context of robotic vision. We propose a specific form privacy preservation in which no images are captured or could be reconstructed by an attacker even with full remote access. We present a set of principles by which such systems can be designed, and through a case study in localisation demonstrate in simulation a specific implementation that delivers an important robotic capability in an inherently privacy-preserving manner. This is a first step, and we hope to inspire future works that expand the range of applications open to sighted robotic systems.",
+  "tldr": "[research paper / position paper] The paper calls for a paradigm shift in robotic vision by advocating for inherently privacy-preserving systems that never form or reconstruct human-interpretable images. It proposes a novel optical-analogue architecture—using micromirrors and physical filters to perform learned hashing at the sensor level—where scene data is summarised into intractable, single-pixel hashes before digitisation, preventing reconstruction even with full remote access. A simulation-based case study demonstrates privacy-preserving localisation using this approach, establishing a viable path for trustworthy, socially acceptable robotic vision in sensitive domains like healthcare and defence.",
+  "categories": [
+    "cs.CV",
+    "cs.RO"
+  ],
+  "keywords": [
+    "inherently privacy-preserving vision",
+    "optical-analogue processing",
+    "single-pixel sensing",
+    "information recovery",
+    "physical hashing"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 8377,
+  "sections": [
+    {
+      "name": "I Introduction",
+      "tldr": "This paper introduces a novel paradigm of inherently privacy-preserving robotic vision by proposing computational imaging technologies that eliminate the formation of human-interpretable images at the sensor level, thereby addressing critical privacy concerns and enabling broader societal adoption of robotic systems.",
+      "token_count": 617
+    },
+    {
+      "name": "II What is Privacy?",
+      "tldr": "This section highlights the growing gap between the robotics community's neglect of privacy concerns—despite widespread legal and societal recognition of privacy—and the need to focus specifically on informational privacy in robotic vision systems.",
+      "token_count": 426
+    },
+    {
+      "name": "III Current Approaches to Privacy in Vision",
+      "tldr": "The paper proposes an inherently privacy-preserving vision approach that uses optical-analogue processing with micromirrors to perform learned filtering and hashing at the sensor level, summarizing scene light into a single-pixel signal before digitization, ensuring privacy because the original image cannot be reconstructed from the secure hash.",
+      "token_count": 1785
+    },
+    {
+      "name": "IV Inherently Privacy-Preserving Vision",
+      "tldr": "This section proposes an inherently privacy-preserving vision system by designing specialized, optical-analogue cameras that avoid digitizing images through principles like task-specific design, analog processing, information destruction, and hashing, ensuring no images are stored or reconstructible.",
+      "token_count": 541
+    },
+    {
+      "name": "V Case Study: Privacy-Preserving Localisation",
+      "tldr": "This case study demonstrates that privacy-preserving localisation can be achieved in simulation by using optical-analogue image hashing, which extracts global extrema from randomly sampled lines to generate a fingerprint-like representation that enables accurate localisation without capturing or reconstructing digital images.",
+      "token_count": 2629
+    },
+    {
+      "name": "VI Discussion and Call to Action",
+      "tldr": "The experiment demonstrates that a privacy-preserving vision system, which avoids capturing or reconstructing images, successfully enables accurate localisation in robotics—proving its practicality and supporting the feasibility of deploying such systems in sensitive domains like healthcare, manufacturing, and defence.",
+      "token_count": 171
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

@@ -1,0 +1,200 @@
+{
+  "workshop_id": 74,
+  "title": "Workshop on Geometric Intelligence: From Vision to Scientific Discovery",
+  "short_name": null,
+  "edition_number": 1,
+  "official_workshop_url": "https://geo-int.github.io/",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "full-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Lennart Bastian",
+      "role": "main organizer",
+      "email": "lbastian@ic.uc.uk",
+      "affiliation": "Imperial College London"
+    },
+    {
+      "name": "Maolin Gao",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "TU Munich"
+    },
+    {
+      "name": "Yizheng Xie",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Simon Fraser University"
+    },
+    {
+      "name": "Congyue Deng",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "MIT"
+    },
+    {
+      "name": "Lily Goli",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Toronto"
+    },
+    {
+      "name": "Riccardo Marin",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "TU Munich"
+    },
+    {
+      "name": "Tolga Birdal",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Imperial College London"
+    },
+    {
+      "name": "Andrea Tagliasacchi",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Simon Fraser University"
+    },
+    {
+      "name": "Bill Freeman",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "MIT & Google DeepMind"
+    },
+    {
+      "name": "Leonidas Guibas",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Stanford & Google DeepMind"
+    },
+    {
+      "name": "Daniel Cremers",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "TU Munich"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": "2026-07-13",
+    "notification_date": "2026-07-24",
+    "camera_ready": "2026-08-15",
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": "可参赛",
+  "days_until_deadline": 16,
+  "tracks": [
+    "8-page Non-archival Papers",
+    "4-page Extended Abstracts"
+  ],
+  "challenges": [],
+  "challenge_details": [],
+  "prizes": "TBD",
+  "related_resources": [
+    "https://geo-int.github.io/"
+  ],
+  "papers": [
+    {
+      "paper_id": "2604.09025",
+      "title": "Skill-Conditioned Visual Geolocation for Vision-Language",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2604.09025",
+      "pdf_url": "https://arxiv.org/pdf/2604.09025.pdf",
+      "pdf_path": "papers/01-2604.09025/2604.09025.pdf",
+      "metadata_path": "papers/01-2604.09025/paper_metadata.json",
+      "interpretation_path": "papers/01-2604.09025/paper_interpretation.md",
+      "publish_date": "2026-04-10",
+      "citation_count": 0,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Workshop on Geometric Intelligence: From Vision to Scientific Discovery”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Workshop on Geometric Intelligence: From Vision to Scientific Discovery"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "ECCV format (8 pages full paper, 4 pages extended abstract)",
+    "review_type": "peer review",
+    "publication_venue": "Non-archival workshop publication (presented at ECCV but not appearing in official proceedings)",
+    "double_blind": true,
+    "supplementary_allowed": true,
+    "arxiv_policy": true
+  },
+  "keynotes": [
+    {
+      "speaker_name": "Qixing Huang",
+      "affiliation": "UT Austin",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Zorah Lähner",
+      "affiliation": "University of Bonn",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Emanuele Rodolà",
+      "affiliation": "Sapienza University of Rome",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Kostas Daniilidis",
+      "affiliation": "University of Pennsylvania",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Vladislav Golyanik",
+      "affiliation": "MPI for Informatics",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Jeong Joon Park",
+      "affiliation": "University of Michigan",
+      "talk_title": null,
+      "speaker_homepage": null
+    }
+  ],
+  "previous_editions": [],
+  "participation_feasibility": {
+    "participation_difficulty": "高",
+    "required_compute": "单卡到多卡",
+    "required_expertise": [
+      "geometric deep learning",
+      "3D representation learning",
+      "physics-informed neural networks",
+      "topology and symmetry in deep learning"
+    ],
+    "data_availability": "公开",
+    "baseline_availability": null,
+    "team_size_recommendation": "1-3 人",
+    "estimated_time_investment": "3-4 周",
+    "registration_required": true,
+    "registration_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/GeoInt",
+    "deadline_urgency": "可参赛",
+    "days_until_deadline": 16,
+    "is_deadline_passed": false
+  },
+  "student_action_items": [
+    "在 7月13日前通过 OpenReview 提交几何深度学习与物理/自然科学结合的学术论文 (8页或4页摘要)"
+  ],
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://geo-int.github.io/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "gaps": [],
+  "last_updated": "2026-06-26"
+}

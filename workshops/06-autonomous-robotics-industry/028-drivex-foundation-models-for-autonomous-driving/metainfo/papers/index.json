@@ -1,0 +1,17 @@
+[
+  {
+    "paper_id": "2401.08045",
+    "title": "Forging Vision Foundation Models for Autonomous Driving: Challenges, Methodologies, and Opportunities",
+    "source_type": "related_representative",
+    "paper_url": "https://arxiv.org/abs/2401.08045",
+    "pdf_url": "https://arxiv.org/pdf/2401.08045.pdf",
+    "pdf_path": "papers/01-2401.08045/2401.08045.pdf",
+    "metadata_path": "papers/01-2401.08045/paper_metadata.json",
+    "interpretation_path": "papers/01-2401.08045/paper_interpretation.md",
+    "publish_date": "2024-01-16",
+    "citation_count": 30,
+    "evidence_status": "full_text_available",
+    "selection_reason_zh": "这篇论文与 workshop“DriveX – Foundation Models for Autonomous Driving”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+    "query_used": "DriveX – Foundation Models for Autonomous Driving"
+  }
+]

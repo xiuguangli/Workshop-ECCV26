@@ -1,0 +1,93 @@
+{
+  "id": 4,
+  "slug": "embodied-agent-and-dialog",
+  "title": "Embodied Agent and Dialog",
+  "short_name": null,
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://ead-workshop.github.io/",
+  "main_organizer": "Leekyeung Han",
+  "main_contact_email": "happilee12@korea.ac.kr",
+  "organizers": [
+    {
+      "name": "Leekyeung Han",
+      "role": "main organizer",
+      "email": "happilee12@korea.ac.kr",
+      "affiliation": "Korea University"
+    }
+  ],
+  "topics_zh": [
+    "具身智能",
+    "智能体",
+    "对话系统"
+  ],
+  "topics_en": [
+    "embodied ai",
+    "intelligent agents",
+    "dialog systems"
+  ],
+  "summary_zh": "Embodied Agent and Dialog 关注具身智能体与对话系统的结合，探讨机器人如何通过人机主动对话完成复杂协作。包含 DialNav 和 CoIN 两大挑战赛。本目录补充了完整的日程、投稿以及挑战赛规则。",
+  "summary_en": "This workshop centers on embodied ai, intelligent agents, dialog systems in the context of \"Embodied Agent and Dialog\". The ECCV 2026 official workshops page currently confirms it as a half-day event. This workspace also adds openly downloadable representative papers because many official accepted-paper lists are not yet public.",
+  "cfp_url": "https://ead-workshop.github.io/#cfp",
+  "submission_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/EAD",
+  "important_dates": {
+    "submission_deadline": "2026-07-17",
+    "notification_date": "2026-08-08",
+    "camera_ready": "2026-08-14",
+    "workshop_date": "2026-09-09",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": true,
+    "has_keynote": true,
+    "has_panel": true,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://ead-workshop.github.io/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2209.12953",
+      "title": "Dialog Acts for Task-Driven Embodied Agents",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2209.12953",
+      "pdf_url": "https://arxiv.org/pdf/2209.12953.pdf",
+      "pdf_path": "papers/01-2209.12953/2209.12953.pdf",
+      "metadata_path": "papers/01-2209.12953/paper_metadata.json",
+      "interpretation_path": "papers/01-2209.12953/paper_interpretation.md",
+      "publish_date": "2022-09-26",
+      "citation_count": 22,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Embodied Agent and Dialog”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Embodied Agent and Dialog"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [],
+  "status": "enriched"
+}

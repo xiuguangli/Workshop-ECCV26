@@ -1,0 +1,133 @@
+{
+  "id": 75,
+  "slug": "wearables-ai-workshop-towards-building-real-time-multimodal-contextual-assistants",
+  "title": "Wearables AI Workshop: Towards Building Real-time Multimodal Contextual Assistants",
+  "short_name": "Wearables AI Workshop",
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://wearable-ai-workshop.github.io/",
+  "main_organizer": "Seungwhan Moon",
+  "main_contact_email": "shanemoon@meta.com",
+  "organizers": [
+    {
+      "name": "Seungwhan Moon",
+      "role": "main organizer",
+      "email": "shanemoon@meta.com",
+      "affiliation": "Meta"
+    },
+    {
+      "name": "Raffay Hamid",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Meta"
+    },
+    {
+      "name": "Alessandro Suglia",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Meta"
+    },
+    {
+      "name": "Zsolt Kira",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Georgia Tech"
+    },
+    {
+      "name": "Pascale Fung",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "HKUST"
+    },
+    {
+      "name": "Mubarak Shah",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "UCF"
+    },
+    {
+      "name": "Tuyen Tran",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Meta"
+    },
+    {
+      "name": "Maxim Arap",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Meta"
+    }
+  ],
+  "topics_zh": [
+    "多模态学习",
+    "可穿戴计算"
+  ],
+  "topics_en": [
+    "multimodal learning",
+    "wearable computing"
+  ],
+  "summary_zh": "该研讨会聚焦第一视角视频理解、实时多模态大模型与可穿戴计算，并举办 Wearable AI 挑战赛（包含主动式交互与流式对话任务）。学术论文投稿截止日期为 2026-07-26。",
+  "summary_en": "This workshop centers on multimodal learning, wearable computing in the context of \"Wearables AI Workshop: Towards Building Real-time Multimodal Contextual Assistants\". The ECCV 2026 official workshops page currently confirms it as a half-day event. This workspace also adds openly downloadable representative papers because many official accepted-paper lists are not yet public.",
+  "cfp_url": "https://wearable-ai-workshop.github.io/",
+  "submission_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/WearableAI",
+  "important_dates": {
+    "submission_deadline": "2026-07-26",
+    "notification_date": "2026-08-08",
+    "camera_ready": "2026-08-15",
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": true,
+    "has_keynote": true,
+    "has_panel": true,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://wearable-ai-workshop.github.io/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2412.12681",
+      "title": "Everyday AR through AI-in-the-Loop",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2412.12681",
+      "pdf_url": "https://arxiv.org/pdf/2412.12681.pdf",
+      "pdf_path": "papers/01-2412.12681/2412.12681.pdf",
+      "metadata_path": "papers/01-2412.12681/paper_metadata.json",
+      "interpretation_path": "papers/01-2412.12681/paper_interpretation.md",
+      "publish_date": "2024-12-17",
+      "citation_count": 10,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Wearables AI Workshop: Towards Building Real-time Multimodal Contextual Assistants”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Wearables AI Workshop: Towards Building Real-time Multimodal Contextual Assistants"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [],
+  "status": "enriched"
+}

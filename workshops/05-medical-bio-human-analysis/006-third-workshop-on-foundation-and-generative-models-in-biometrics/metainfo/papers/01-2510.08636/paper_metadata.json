@@ -1,0 +1,197 @@
+{
+  "paper_id": "2510.08636",
+  "title": "Foundation Models for Astrobiology: Paper I -- Workshop and Overview",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2510.08636",
+  "pdf_url": "https://arxiv.org/pdf/2510.08636.pdf",
+  "pdf_path": "papers/01-2510.08636/2510.08636.pdf",
+  "metadata_path": "papers/01-2510.08636/paper_metadata.json",
+  "interpretation_path": "papers/01-2510.08636/paper_interpretation.md",
+  "publish_date": "2025-10-08",
+  "citation_count": 1,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Third Workshop on Foundation and Generative Models in Biometrics”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Third Workshop on Foundation and Generative Models in Biometrics",
+  "authors": [
+    {
+      "name": "Ryan Felton",
+      "affiliations": [
+        "NASA ARC"
+      ]
+    },
+    {
+      "name": "Caleb Scharf",
+      "affiliations": [
+        "NASA ARC"
+      ]
+    },
+    {
+      "name": "Stuart Bartlett",
+      "affiliations": [
+        "California Institute of Technology",
+        "SETI Institute"
+      ]
+    },
+    {
+      "name": "Nathalie A. Cabrol",
+      "affiliations": [
+        "SETI Institute"
+      ]
+    },
+    {
+      "name": "Victoria Da Poian",
+      "affiliations": [
+        "Tyto Athene LLC",
+        "NASA GSFC"
+      ]
+    },
+    {
+      "name": "Diana Gentry",
+      "affiliations": [
+        "NASA ARC"
+      ]
+    },
+    {
+      "name": "Jian Gong",
+      "affiliations": [
+        "University of Wyoming"
+      ]
+    },
+    {
+      "name": "Adrienne Hoarfrost",
+      "affiliations": [
+        "University of Georgia"
+      ]
+    },
+    {
+      "name": "Manil Maskey",
+      "affiliations": [
+        "NASA MSFC"
+      ]
+    },
+    {
+      "name": "Floyd Nichols",
+      "affiliations": [
+        "Virginia Tech"
+      ]
+    },
+    {
+      "name": "Conor A. Nixon",
+      "affiliations": [
+        "NASA GSFC"
+      ]
+    },
+    {
+      "name": "Tejas Panambur",
+      "affiliations": [
+        "University of Massachusetts, Amherst"
+      ]
+    },
+    {
+      "name": "Joseph Pasterski",
+      "affiliations": [
+        "NASA GSFC"
+      ]
+    },
+    {
+      "name": "Anton S. Petrov",
+      "affiliations": [
+        "Georgia Institute of Technology"
+      ]
+    },
+    {
+      "name": "Anirudh Prabhu",
+      "affiliations": [
+        "Carnegie Science"
+      ]
+    },
+    {
+      "name": "Brenda Thomson",
+      "affiliations": [
+        "Rensselaer Polytechnic Institute"
+      ]
+    },
+    {
+      "name": "Hamed Valizadegan",
+      "affiliations": [
+        "NASA ARC",
+        "KBR"
+      ]
+    },
+    {
+      "name": "Kimberly Warren-Rhodes",
+      "affiliations": [
+        "SETI Institute",
+        "NASA ARC"
+      ]
+    },
+    {
+      "name": "David Wettergreen",
+      "affiliations": [
+        "Carnegie Mellon University"
+      ]
+    },
+    {
+      "name": "Michael L. Wong",
+      "affiliations": [
+        "Carnegie Science"
+      ]
+    },
+    {
+      "name": "Anastasia Yanchilina",
+      "affiliations": [
+        "SETI Institute"
+      ]
+    }
+  ],
+  "abstract": "Advances in machine learning over the past decade have resulted in a proliferation of algorithmic applications for encoding, characterizing, and acting on complex data that may contain many high dimensional features. Recently, the emergence of deep-learning models trained across very large datasets has created a new paradigm for machine learning in the form of Foundation Models. Foundation Models are programs trained on very large and broad datasets with an extensive number of parameters. Once built, these powerful, and flexible, models can be utilized in less resource-intensive ways to build many different, downstream applications that can integrate previously disparate, multimodal data. The development of these applications can be done rapidly and with a much lower demand for machine learning expertise. And the necessary infrastructure and models themselves are already being established within agencies such as NASA and ESA. At NASA this work is across several divisions of the Science Mission Directorate including the NASA Goddard and INDUS Large Language Models and the Prithvi Geospatial Foundation Model. And ESA initiatives to bring Foundation Models to Earth observations has led to the development of TerraMind. A workshop was held by the NASA Ames Research Center and the SETI Institute, in February 2025, to investigate the potential of Foundation Models for astrobiological research and to determine what steps would be needed to build and utilize such a model or models. This paper shares the findings and recommendations of that workshop, and describes clear near-term, and future opportunities in the development of a Foundation Model (or Models) for astrobiology applications. These applications would include a biosignature, or life characterization, task, a mission development and operations task, and a natural language task for integrating and supporting astrobiology research needs.",
+  "tldr": "[research paper (workshop-based overview / policy recommendation)] A workshop convened by NASA and SETI Institute identifies the need for a multimodal Astrobiology Foundation Model (FM) capable of detecting biosignatures, enabling mission development and operations decision-making, and supporting natural language integration of astrobiological research. The model would unify heterogeneous, multiscale data across atomic to planetary scales—leveraging latent space representation to extract life-related patterns from high-dimensional, multimodal datasets—while being grounded in real-world data availability, interdisciplinary expertise, and existing AI infrastructure. Key technical enablers include agentic reasoning for mission planning, cross-scale biosignature recognition, and a text-based LLM interface for research synthesis.",
+  "categories": [
+    "astro-ph.IM",
+    "astro-ph.EP"
+  ],
+  "keywords": [
+    "multimodal biosignature detection",
+    "cross-scale life characterization",
+    "agentic mission planning",
+    "latent space representation",
+    "astrobiological data integration"
+  ],
+  "venue": "Astrobiology",
+  "journal_name": "Astrobiology",
+  "token_count": 18220,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces a novel multidimensional framework for detecting life by leveraging machine learning to identify low-dimensional latent representations of biosignatures across atomic to planetary scales, addressing the challenge of interpreting complex, multiscale, and multimodal astrobiological data to recognize life in non-terrestrial contexts.",
+      "token_count": 2125
+    },
+    {
+      "name": "Astrobiological data challenges and machine learning challenges",
+      "tldr": "Astrobiological data are sparse, multimodal, and poorly integrated, posing significant challenges for machine learning due to limited data availability, heterogeneous formats, and the need for models to generalize to novel, extraterrestrial environments.",
+      "token_count": 996
+    },
+    {
+      "name": "Foundation Models",
+      "tldr": "The paper proposes a foundational model (FM) approach that leverages large-scale pre-trained deep learning models to encode broad, transferable patterns from vast datasets, enabling rapid, fine-tuned adaptation for specialized tasks—such as life detection in astrobiology—by compressing and structuring meaningful data relationships in a latent space.",
+      "token_count": 1514
+    },
+    {
+      "name": "The Workshop",
+      "tldr": "The Foundation Models for Astrobiology Workshop identified a need for a multimodal foundation model to support astrobiology through AI/ML applications in biosignature detection, mission design, and hypothesis generation, while highlighting the importance of building a robust, interdisciplinary data ecosystem.",
+      "token_count": 820
+    },
+    {
+      "name": "The Findings",
+      "tldr": "The detection of extraterrestrial life requires overcoming Earth-centric biases and incomplete biosignature data by developing multimodal, AI/ML-driven frameworks that integrate diverse data types to identify reliable, context-sensitive signatures of life across potential alternative biochemistries.",
+      "token_count": 5411
+    },
+    {
+      "name": "Discussion",
+      "tldr": "The workshop concluded that developing astrobiology foundation models requires prioritizing data standardization and ecosystem integration, with key near-term steps including data unification, technical evaluation of existing architectures, and AB-Chat development, ultimately aiming to create an \"AI Astrobiologist\" capable of end-to-end mission support through multimodal life detection and downstream applications.",
+      "token_count": 978
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

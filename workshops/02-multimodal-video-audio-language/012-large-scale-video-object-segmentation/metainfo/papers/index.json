@@ -1,0 +1,17 @@
+[
+  {
+    "paper_id": "1809.03327",
+    "title": "YouTube-VOS: A Large-Scale Video Object Segmentation Benchmark",
+    "source_type": "related_representative",
+    "paper_url": "https://arxiv.org/abs/1809.03327",
+    "pdf_url": "https://arxiv.org/pdf/1809.03327.pdf",
+    "pdf_path": "papers/01-1809.03327/1809.03327.pdf",
+    "metadata_path": "papers/01-1809.03327/paper_metadata.json",
+    "interpretation_path": "papers/01-1809.03327/paper_interpretation.md",
+    "publish_date": "2018-09-06",
+    "citation_count": 666,
+    "evidence_status": "full_text_available",
+    "selection_reason_zh": "这篇论文与 workshop“Large-scale Video Object Segmentation”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+    "query_used": "Large-scale Video Object Segmentation"
+  }
+]

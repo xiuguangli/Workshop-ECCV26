@@ -1,0 +1,128 @@
+{
+  "paper_id": "2501.12327",
+  "title": "VARGPT: Unified Understanding and Generation in a Visual Autoregressive Multimodal Large Language Model",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2501.12327",
+  "pdf_url": "https://arxiv.org/pdf/2501.12327.pdf",
+  "pdf_path": "papers/01-2501.12327/2501.12327.pdf",
+  "metadata_path": "papers/01-2501.12327/paper_metadata.json",
+  "interpretation_path": "papers/01-2501.12327/paper_interpretation.md",
+  "publish_date": "2025-01-21",
+  "citation_count": 43,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“2nd Workshop on MUCG: Multimodal Large Language Models for Unified Comprehension and Generation”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "2nd Workshop on MUCG: Multimodal Large Language Models for Unified Comprehension and Generation",
+  "authors": [
+    {
+      "name": "Xianwei Zhuang",
+      "affiliations": [
+        "SECE of Peking University"
+      ]
+    },
+    {
+      "name": "Yuxin Xie",
+      "affiliations": [
+        "SECE of Peking University"
+      ]
+    },
+    {
+      "name": "Yufan Deng",
+      "affiliations": [
+        "SECE of Peking University"
+      ]
+    },
+    {
+      "name": "Liming Liang",
+      "affiliations": [
+        "SECE of Peking University"
+      ]
+    },
+    {
+      "name": "Jinghan Ru",
+      "affiliations": [
+        "SECE of Peking University"
+      ]
+    },
+    {
+      "name": "Yuguo Yin",
+      "affiliations": [
+        "SECE of Peking University"
+      ]
+    },
+    {
+      "name": "Yuexian Zou",
+      "affiliations": [
+        "SECE of Peking University"
+      ]
+    }
+  ],
+  "abstract": "We present VARGPT, a novel multimodal large language model (MLLM) that unifies visual understanding and generation within a single autoregressive framework. VARGPT employs a next-token prediction paradigm for visual understanding and a next-scale prediction paradigm for visual autoregressive generation. VARGPT innovatively extends the LLaVA architecture, achieving efficient scale-wise autoregressive visual generation within MLLMs while seamlessly accommodating mixed-modal input and output within a single model framework. Our VARGPT undergoes a three-stage unified training process on specially curated datasets, comprising a pre-training phase and two mixed visual instruction-tuning phases. The unified training strategy are designed to achieve alignment between visual and textual features, enhance instruction following for both understanding and generation, and improve visual generation quality, respectively. Despite its LLAVA-based architecture for multimodel understanding, VARGPT significantly outperforms LLaVA-1.5 across various vision-centric benchmarks, such as visual question-answering and reasoning tasks. Notably, VARGPT naturally supports capabilities in autoregressive visual generation and instruction-to-image synthesis, showcasing its versatility in both visual understanding and generation tasks. Project page is at: \\\\url{https://vargpt-1.github.io/}",
+  "tldr": "[research paper] VARGPT introduces a unified visual autoregressive multimodal large language model (MLLM) that decouples visual understanding and generation into distinct autoregressive paradigms: next-token prediction for comprehension and next-scale prediction for image generation. Building on LLaVA-1.5, it extends the architecture with a visual decoder and dual feature projectors to enable mutual alignment between text and visual features, and employs a three-stage training pipeline—pre-training and two instruction-tuning phases—to jointly optimize understanding and generation. The model achieves superior performance on vision-centric benchmarks and demonstrates strong instruction-to-image synthesis capabilities, marking the first unified MLLM to natively support both next-token and next-scale prediction within a single autoregressive framework.",
+  "categories": [
+    "cs.CV"
+  ],
+  "keywords": [
+    "autoregressive visual generation",
+    "next-scale prediction",
+    "mixed-modal instruction tuning",
+    "visual feature projection",
+    "unified multimodal understanding"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 21645,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "The novel contribution of VARGPT is a purely autoregressive multimodal large language model that unifies visual comprehension and generation through next-token and next-scale prediction, addressing the lack of cohesive, end-to-end models that simultaneously excel in both understanding and generating mixed-modal data.",
+      "token_count": 1643
+    },
+    {
+      "name": "Related Work",
+      "tldr": "This work positions itself at the intersection of autoregressive visual generation and multimodal large language models by proposing a unified framework that decouples visual understanding and generation into distinct paradigms—predicting the next token and the next scale—offering a novel approach to unified visual understanding and generation beyond existing diffusion- or token-based methods.",
+      "token_count": 859
+    },
+    {
+      "name": "Methodology",
+      "tldr": "VARGPT proposes a unified framework that leverages next-token prediction for visual understanding and next-scale prediction for image generation, using a multimodal architecture with specialized token markers and separate visual and text decoders to jointly handle mixed-modal generation.",
+      "token_count": 1537
+    },
+    {
+      "name": "Unified Instruction-following Data",
+      "tldr": "This section describes the construction and composition of unified instruction-following datasets for visual understanding and generation, leveraging LLMs to generate diverse, constraint-compliant image captioning and generation samples from enriched image data.",
+      "token_count": 2345
+    },
+    {
+      "name": "Experiments",
+      "tldr": "VARGPT outperforms other multimodal models across visual question answering tasks (e.g., achieving 62.3 on GQA, 78.4 on TextVQA, 80.1 on SciQA-img, and 56.83 on VizWizQA) and demonstrates strong visual generation capabilities with low FID (12.6) and high CLIP score (27.4), while also excelling in visual understanding (MMMU: 36.44, MME: 1488.8) through effective training strategies and data augmentation.",
+      "token_count": 3677
+    },
+    {
+      "name": "Conclusion, Limitation and Future Work",
+      "tldr": "VARGPT is a novel multimodal large language model that enables unified visual and textual understanding and generation through innovative autoregressive frameworks, outperforming existing models while facing limitations in image quality and resolution that will be addressed in future work.",
+      "token_count": 437
+    },
+    {
+      "name": "Details of Model Architecture",
+      "tldr": "VARGPT proposes a dedicated 2-billion-parameter visual decoder with multi-scale tokenization and specialized projectors to enable distinct, non-conflicting visual and textual generation, allowing the model to produce high-fidelity visual outputs while maintaining strong language understanding through a unified, modular architecture.",
+      "token_count": 1130
+    },
+    {
+      "name": "Details of Dataset Construction",
+      "tldr": "The dataset is constructed by generating image-caption pairs from ImageNet, using seeded prompts and answers from DeepSeek V3 to create diverse visual generation instructions, which are then concatenated with a special token to form fine-tuning samples.",
+      "token_count": 180
+    },
+    {
+      "name": "Qualitative Study for Understanding",
+      "tldr": "VARGPT outperforms LLaVA-1.5-7B in visual comprehension, as demonstrated through qualitative evaluation on the LLaVA-Bench benchmark.",
+      "token_count": 149
+    },
+    {
+      "name": "Qualitative Study for Generation",
+      "tldr": "VARGPT demonstrates superior multimodal understanding and generation by coherently integrating visual and textual elements, producing high-quality, contextually accurate responses that outperform baseline models in both visual comprehension and creative interpretation.",
+      "token_count": 2334
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

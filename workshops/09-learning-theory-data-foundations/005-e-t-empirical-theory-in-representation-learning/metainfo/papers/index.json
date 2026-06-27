@@ -1,0 +1,17 @@
+[
+  {
+    "paper_id": "2204.08226",
+    "title": "Empirical Evaluation and Theoretical Analysis for Representation Learning: A Survey",
+    "source_type": "related_representative",
+    "paper_url": "https://arxiv.org/abs/2204.08226",
+    "pdf_url": "https://arxiv.org/pdf/2204.08226.pdf",
+    "pdf_path": "papers/01-2204.08226/2204.08226.pdf",
+    "metadata_path": "papers/01-2204.08226/paper_metadata.json",
+    "interpretation_path": "papers/01-2204.08226/paper_interpretation.md",
+    "publish_date": "2022-04-18",
+    "citation_count": 5,
+    "evidence_status": "full_text_available",
+    "selection_reason_zh": "这篇论文与 workshop“E.T.: Empirical Theory in Representation Learning”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+    "query_used": "E.T.: Empirical Theory in Representation Learning"
+  }
+]

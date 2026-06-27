@@ -1,0 +1,126 @@
+{
+  "paper_id": "2506.20134",
+  "title": "From 2D to 3D Cognition: A Brief Survey of General World Models",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2506.20134",
+  "pdf_url": "https://arxiv.org/pdf/2506.20134.pdf",
+  "pdf_path": "papers/01-2506.20134/2506.20134.pdf",
+  "metadata_path": "papers/01-2506.20134/paper_metadata.json",
+  "interpretation_path": "papers/01-2506.20134/paper_interpretation.md",
+  "publish_date": "2025-06-25",
+  "citation_count": 1,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“UniWorld: Universal Representations for Perception, Reasoning, and World Modeling”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "UniWorld: Universal Representations for Perception, Reasoning, and World Modeling",
+  "authors": [
+    {
+      "name": "Ningwei Xie",
+      "affiliations": [
+        "China Mobile Research Institute",
+        "Beijing",
+        "China"
+      ]
+    },
+    {
+      "name": "Zizi Tian",
+      "affiliations": [
+        "China Mobile Research Institute",
+        "Beijing",
+        "China"
+      ]
+    },
+    {
+      "name": "Lei Yang",
+      "affiliations": [
+        "China Mobile Research Institute",
+        "Beijing",
+        "China"
+      ]
+    },
+    {
+      "name": "Xiao-Ping Zhang",
+      "affiliations": [
+        "Shenzhen Ubiquitous Data Enabling Key Lab",
+        "Shenzhen International Graduate School",
+        "Tsinghua University",
+        "Shenzhen",
+        "China"
+      ]
+    },
+    {
+      "name": "Meng Guo",
+      "affiliations": [
+        "China Mobile Research Institute",
+        "Beijing",
+        "China"
+      ]
+    },
+    {
+      "name": "Jie Li",
+      "affiliations": [
+        "China Mobile Research Institute",
+        "Beijing",
+        "China"
+      ]
+    }
+  ],
+  "abstract": "World models have garnered increasing attention in the development of artificial general intelligence (AGI), serving as computational frameworks for learning representations of the external world and forecasting future states. While early efforts focused on 2D visual perception and simulation, recent 3D-aware generative world models have demonstrated the ability to synthesize geometrically consistent, interactive 3D environments, marking a shift toward 3D spatial cognition. Despite rapid progress, the field lacks systematic analysis to categorize emerging techniques and clarify their roles in advancing 3D cognitive world models. This survey addresses this need by introducing a conceptual framework, providing a structured and forward-looking review of world models transitioning from 2D perception to 3D cognition. Within this framework, we highlight two key technological drivers, particularly advances in 3D representations and the incorporation of world knowledge, as fundamental pillars. Building on these, we dissect three core cognitive capabilities that underpin 3D world modeling: 3D physical scene generation, 3D spatial reasoning, and 3D spatial interaction. We further examine the deployment of these capabilities in real-world applications, including embodied AI, autonomous driving, digital twin, and gaming/VR. Finally, we identify challenges across data, modeling, and deployment, and outline future directions for advancing more robust and generalizable 3D world models.",
+  "tldr": "This survey systematically analyzes the transition of world models from 2D visual perception to 3D cognitive systems, identifying two foundational pillars—3D representations (e.g., Neural Radiance Fields, 3D Gaussian Splatting) and world knowledge integration—and three core cognitive capabilities: 3D physical scene generation, 3D spatial reasoning, and 3D spatial interaction. It evaluates how these capabilities enable embodied AI, autonomous driving, digital twins, and VR/gaming, while highlighting persistent challenges in data scarcity, physical consistency, and real-world deployment, ultimately calling for more physics-aware, generalizable 3D world models.",
+  "categories": [
+    "cs.CV"
+  ],
+  "keywords": [
+    "3D physical scene generation",
+    "3D spatial reasoning",
+    "neural radiance fields",
+    "3D gaussian splatting",
+    "physics-aware 3D modeling"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 35189,
+  "sections": [
+    {
+      "name": "1. Introduction",
+      "tldr": "This paper makes a novel contribution by systematically categorizing and analyzing the technical pathways, core capabilities, and challenges in the transition from 2D perceptual world models to 3D cognitive world models, addressing the lack of a comprehensive framework to understand this critical evolution in AI.",
+      "token_count": 2945
+    },
+    {
+      "name": "2. Fundamental Pillars",
+      "tldr": "This section outlines key 3D representations—such as point clouds, meshes, occupancy grids, SDF, and NeRF—as foundational building blocks for 3D cognition, while emphasizing their roles in capturing geometric, spatial, and semantic structure in 3D environments.",
+      "token_count": 3394
+    },
+    {
+      "name": "3. 3D Physical Scene Generation",
+      "tldr": "This section outlines the evolution of 3D physical scene generation, classifying methods into static and dynamic categories, with a focus on integrating spatial and physical priors—such as layout constraints from LLMs and physical laws like gravity and collision avoidance—to produce geometrically consistent, materially plausible, and physically coherent 3D environments.",
+      "token_count": 3231
+    },
+    {
+      "name": "4. 3D Spatial Reasoning",
+      "tldr": "This section highlights the integration of large language models with 3D representations such as point clouds, NeRF, and 3DGS to enable static spatial understanding and dynamic spatial analysis through point-language alignment and semantic reasoning.",
+      "token_count": 2982
+    },
+    {
+      "name": "5. 3D Spatial Interaction",
+      "tldr": "This section outlines two paradigms of 3D spatial interaction—egocentric embodied interaction and exocentric scene manipulation—focusing on physically and semantically grounded human-agent behaviors within 3D environments, with emphasis on modeling bidirectional, contact-aware, and goal-directed interactions.",
+      "token_count": 2550
+    },
+    {
+      "name": "6. Application",
+      "tldr": "World models are advancing embodied AI through end-to-end generative frameworks that unify perception, reasoning, and action in 3D environments, enabling intelligent agents to interpret, plan, and interact with complex real-world scenes.",
+      "token_count": 2800
+    },
+    {
+      "name": "7. Challenges and Breakthrough Paths",
+      "tldr": "World models face significant challenges in data fusion, 3D representation scalability, and physical dynamics modeling, requiring advances in multimodal alignment, efficient scene representations, and real-time interactive reasoning to achieve robust, embodied cognition.",
+      "token_count": 1060
+    },
+    {
+      "name": "8. Conclusion",
+      "tldr": "This section concludes that next-generation world models, by integrating 3D physical generation, spatial reasoning, and interaction, will evolve into intelligent systems capable of perceiving, reasoning, and acting in complex 3D environments, advancing toward general-purpose AI.",
+      "token_count": 212
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

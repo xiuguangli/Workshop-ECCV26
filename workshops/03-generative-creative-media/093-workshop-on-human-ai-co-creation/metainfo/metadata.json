@@ -1,0 +1,145 @@
+{
+  "id": 93,
+  "slug": "workshop-on-human-ai-co-creation",
+  "title": "Workshop on Human-AI Co-Creation",
+  "short_name": "AI-CoCreate",
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://human-ai-co-creation.github.io/workshop/",
+  "main_organizer": "Yiming Wang",
+  "main_contact_email": "ywang@fbk.eu",
+  "organizers": [
+    {
+      "name": "Yiming Wang",
+      "role": "organizer",
+      "email": "ywang@fbk.eu",
+      "affiliation": "FBK"
+    },
+    {
+      "name": "Loris Bazzani",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Verona"
+    },
+    {
+      "name": "Zanxi Ruan",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Verona"
+    },
+    {
+      "name": "Umberto Michieli",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Canva Research"
+    },
+    {
+      "name": "Fabian Caba Heilbron",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Adobe Research"
+    },
+    {
+      "name": "Nuria Oliver",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "ELLIS Alicante"
+    },
+    {
+      "name": "Nicu Sebe",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Trento"
+    },
+    {
+      "name": "Marco Cristani",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Verona / Reykjavik University"
+    }
+  ],
+  "topics_zh": [
+    "人机共创",
+    "生成式 AI",
+    "多模态交互",
+    "创造力评测",
+    "人机协作"
+  ],
+  "topics_en": [
+    "human-ai co-creation",
+    "generative AI",
+    "multimodal interaction",
+    "creativity evaluation",
+    "human-ai collaboration"
+  ],
+  "summary_zh": "Human-AI Co-Creation workshop 聚焦生成式 AI 如何作为协作伙伴支持、启发和放大人类创造力，同时保持人的 agency、意图和作者身份；官网确认接收 14 页 archival full papers 与 4 页 non-archival extended abstracts，投稿截止为 2026-07-03 AoE，workshop 于 2026-09-08 举办。",
+  "summary_en": "The Human-AI Co-Creation workshop focuses on generative AI as a collaborative partner that supports and amplifies human creativity while preserving human agency, intent, and authorship. It accepts 14-page archival full papers and 4-page non-archival extended abstracts, with submissions due on 2026-07-03 AoE.",
+  "cfp_url": "https://human-ai-co-creation.github.io/workshop/#submission",
+  "submission_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/AI_CoCreate",
+  "important_dates": {
+    "submission_deadline": "2026-07-03",
+    "notification_date": "2026-07-24",
+    "camera_ready": "2026-08-14",
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": false,
+    "has_keynote": true,
+    "has_panel": false,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方列表确认标题、半天时长与主联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://human-ai-co-creation.github.io/workshop/",
+      "accessed_at": "2026-06-26",
+      "note": "官网确认主题、投稿类型、日期、keynotes、schedule、organizers 和 sponsor/support。"
+    },
+    {
+      "type": "openreview",
+      "url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/AI_CoCreate",
+      "accessed_at": "2026-06-26",
+      "note": "OpenReview group 确认投稿入口、deadline、地点和联系邮箱。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2512.21551",
+      "title": "Human-AI Interaction Alignment: Designing, Evaluating, and Evolving Value-Centered AI For Reciprocal Human-AI Futures",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2512.21551",
+      "pdf_url": "https://arxiv.org/pdf/2512.21551.pdf",
+      "pdf_path": "papers/01-2512.21551/2512.21551.pdf",
+      "metadata_path": "papers/01-2512.21551/paper_metadata.json",
+      "interpretation_path": "papers/01-2512.21551/paper_interpretation.md",
+      "publish_date": "2025-12-25",
+      "citation_count": 0,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Workshop on Human-AI Co-Creation”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Workshop on Human-AI Co-Creation"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [],
+  "status": "enriched"
+}

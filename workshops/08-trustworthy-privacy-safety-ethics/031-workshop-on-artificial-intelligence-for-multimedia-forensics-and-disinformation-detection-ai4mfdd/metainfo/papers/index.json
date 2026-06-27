@@ -1,0 +1,17 @@
+[
+  {
+    "paper_id": "2506.05538",
+    "title": "SocialDF: Benchmark Dataset and Detection Model for Mitigating Harmful Deepfake Content on Social Media Platforms",
+    "source_type": "related_representative",
+    "paper_url": "https://arxiv.org/abs/2506.05538",
+    "pdf_url": "https://arxiv.org/pdf/2506.05538.pdf",
+    "pdf_path": "papers/01-2506.05538/2506.05538.pdf",
+    "metadata_path": "papers/01-2506.05538/paper_metadata.json",
+    "interpretation_path": "papers/01-2506.05538/paper_interpretation.md",
+    "publish_date": "2025-06-05",
+    "citation_count": 2,
+    "evidence_status": "full_text_available",
+    "selection_reason_zh": "这篇论文与 workshop“Workshop on Artificial Intelligence for Multimedia Forensics and Disinformation Detection (AI4MFDD)”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+    "query_used": "Workshop on Artificial Intelligence for Multimedia Forensics and Disinformation Detection (AI4MFDD)"
+  }
+]

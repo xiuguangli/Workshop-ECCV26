@@ -1,0 +1,90 @@
+{
+  "paper_id": "1905.05754",
+  "title": "Learnable Triangulation of Human Pose",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/1905.05754",
+  "pdf_url": "https://arxiv.org/pdf/1905.05754.pdf",
+  "pdf_path": "papers/01-1905.05754/1905.05754.pdf",
+  "metadata_path": "papers/01-1905.05754/paper_metadata.json",
+  "interpretation_path": "papers/01-1905.05754/paper_interpretation.md",
+  "publish_date": "2019-05-14",
+  "citation_count": 431,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“3D Human Understanding (Third Edition)”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "3D Human Understanding (Third Edition)",
+  "authors": [
+    {
+      "name": "Karim Iskakov",
+      "affiliations": [
+        "Samsung AI Center, Moscow",
+        "Skolkovo Institute of Science and Technology, Moscow"
+      ]
+    },
+    {
+      "name": "Egor Burkov",
+      "affiliations": [
+        "Samsung AI Center, Moscow",
+        "Skolkovo Institute of Science and Technology, Moscow"
+      ]
+    },
+    {
+      "name": "Victor Lempitsky",
+      "affiliations": [
+        "Samsung AI Center, Moscow",
+        "Skolkovo Institute of Science and Technology, Moscow"
+      ]
+    },
+    {
+      "name": "Yury Malkov",
+      "affiliations": [
+        "Samsung AI Center, Moscow",
+        "Skolkovo Institute of Science and Technology, Moscow"
+      ]
+    }
+  ],
+  "abstract": "We present two novel solutions for multi-view 3D human pose estimation based on new learnable triangulation methods that combine 3D information from multiple 2D views. The first (baseline) solution is a basic differentiable algebraic triangulation with an addition of confidence weights estimated from the input images. The second solution is based on a novel method of volumetric aggregation from intermediate 2D backbone feature maps. The aggregated volume is then refined via 3D convolutions that produce final 3D joint heatmaps and allow modelling a human pose prior. Crucially, both approaches are end-to-end differentiable, which allows us to directly optimize the target metric. We demonstrate transferability of the solutions across datasets and considerably improve the multi-view state of the art on the Human3.6M dataset. Video demonstration, annotations and additional materials will be posted on our project page (https://saic-violet.github.io/learnable-triangulation).",
+  "tldr": "[research paper] The paper introduces two end-to-end differentiable methods for multi-view 3D human pose estimation: (1) a learnable algebraic triangulation that assigns confidence weights to camera-joint observations during triangulation, and (2) a volumetric aggregation approach that fuses 2D backbone feature maps into a 3D volume, followed by 3D convolutions to refine joint heatmaps and model pose priors. Both methods enable direct optimization of 3D pose accuracy via gradient flow from 3D predictions back to 2D inputs, improving accuracy on Human3.6M and CMU Panoptic with strong cross-dataset generalization, while reducing reliance on excessive views for ground truth.",
+  "categories": [
+    "cs.CV",
+    "cs.AI"
+  ],
+  "keywords": [
+    "learnable triangulation",
+    "volumetric aggregation",
+    "multi-view 3D pose estimation",
+    "differentiable 3D pose refinement",
+    "2D-to-3D feature fusion"
+  ],
+  "venue": "IEEE International Conference on Computer Vision",
+  "journal_name": "2019 IEEE/CVF International Conference on Computer Vision (ICCV)",
+  "token_count": 12748,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "The novel contribution of this work is the introduction of learnable triangulation methods—both algebraic and volumetric—that enable accurate multi-view 3D human pose estimation from a small number of views by reducing the view count needed for reliable pose reconstruction, addressing the lack of attention and practical limitations in existing multi-view approaches.",
+      "token_count": 781
+    },
+    {
+      "name": "Related work",
+      "tldr": "This paper advances multi-view 3D human pose estimation by proposing an end-to-end volumetric approach that learns to fuse 2D pose hypotheses in a learnable, self-consistent manner, addressing the limitations of prior methods in transferability, interpretability, and direct gradient flow between 2D and 3D predictions.",
+      "token_count": 837
+    },
+    {
+      "name": "Method",
+      "tldr": "The paper proposes an end-to-end deep learning method that uses algebraic triangulation with learned confidences to estimate 3D human poses by first extracting 2D joint heatmaps via a CNN backbone, applying soft-argmax to obtain differentiable 2D joint positions, and then triangulating these positions across multiple camera views to compute 3D joint coordinates.",
+      "token_count": 4215
+    },
+    {
+      "name": "Experiments",
+      "tldr": "Our volumetric single-view method achieves state-of-the-art performance on Human3.6M, reducing average MPJPE to 49.9 mm (relative to pelvis) outperforming monocular and multi-view baselines, with significant improvements in key actions like walking and sitting.",
+      "token_count": 4868
+    },
+    {
+      "name": "Conclusion",
+      "tldr": "The proposed learnable volumetric triangulation method achieves state-of-the-art performance in multi-view 3D human pose estimation by leveraging pose priors, robustness to occlusions, and explicit camera input, while offering strong generalization and transferability—despite limitations in handling multiple people and reliance on pelvis-visible views.",
+      "token_count": 352
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

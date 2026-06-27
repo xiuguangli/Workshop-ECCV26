@@ -1,0 +1,80 @@
+{
+  "paper_id": "1408.6126",
+  "title": "A Multi-agent Based Digital Preservation Model",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/1408.6126",
+  "pdf_url": "https://arxiv.org/pdf/1408.6126.pdf",
+  "pdf_path": "papers/01-1408.6126/1408.6126.pdf",
+  "metadata_path": "papers/01-1408.6126/paper_metadata.json",
+  "interpretation_path": "papers/01-1408.6126/paper_interpretation.md",
+  "publish_date": "2014-08-26",
+  "citation_count": 2,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Multimodal Digital Agents Workshop”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Multimodal Digital Agents Workshop",
+  "authors": [
+    {
+      "name": "Jacopo Pellegrino",
+      "affiliations": [
+        "Università degli Studi di Torino",
+        "Dipartimento di Fisica",
+        "Laurea Magistrale in Fisica delle Tecnologie Avanzate"
+      ]
+    }
+  ],
+  "abstract": "Master's Degree Thesis: Department of Physics, University of Turin\\\n  Supervisor: Prof. Marco Maggiora, Department of Physics, University of Turin; email: marco.maggiora@unito.it\\\n  Co-Supervisor: Prof. Walter Allasia, Innovation Department, EURIX; email: allasia@eurix.it\\\n  The thesis describes an agent-based model aimed to simulate those processes in which a digital object faces the risk of obsolescence, a migration process has to be performed and the most appropriate file format has to be adopted. Agents have been designed in order to monitor and control the local system where they reside and its environment. They are able to become aware of obsolescent formats based on global parameters such as their diffusion. They communicate as well with each other to find out the most suitable preservation action to be performed. Agents request suggestions that are evaluated and propagated according to a weighting based on the level of trust assigned to both the agents who identified the problem and proposed the solution. In the current research, the definition of the trust level has been chosen based on the cultural and geographical distances, the expertise of the involved agents and the file format numerosity. The level of trust between two agents is automatically updated after every interaction by the mean of a feedback mechanism profiting of an inter agent communication based on stigmergy. Summing up, the thesis demonstrates how a multi-agent system can either perform an autonomous preservation action or suggest a list of best candidate solutions to the user. It benefits the management of several kinds of digital archive, especially those with limited resources specifically dedicated to digital preservation, such as small personal collections and many public institutions.",
+  "tldr": "[research paper] The paper proposes a multi-agent system to autonomously assess digital object obsolescence and recommend migration formats by leveraging distributed intelligence. Agents monitor local environments and global format diffusion, evaluate risks using trust-based consensus (influenced by cultural distance, expertise, and format popularity), and update trust via stigmergic feedback loops. The model enables autonomous preservation decisions or user-suggested solutions, particularly beneficial for resource-constrained archives like personal collections or public institutions.",
+  "categories": [
+    "cs.MA",
+    "cs.DL"
+  ],
+  "keywords": [
+    "agent-based preservation",
+    "stigmergic trust",
+    "format obsolescence detection",
+    "distributed digital archiving",
+    "migration risk assessment"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 48554,
+  "sections": [
+    {
+      "name": "Chapter 1 Introduction",
+      "tldr": "This paper introduces a distributed, agent-based intelligence system that dynamically evaluates obsolescence risks and autonomously recommends migration strategies for digital objects, addressing the problem of local, inaccurate obsolescence judgments by enabling collective, data-driven, and context-aware preservation decisions.",
+      "token_count": 1647
+    },
+    {
+      "name": "Chapter 2 Preservation of Digital Objects",
+      "tldr": "This section explains that digital obsolescence—caused by technological changes and media deterioration—poses a critical challenge to preserving digital objects over time, leading to the development of digital preservation strategies, notably through the OAIS reference model.",
+      "token_count": 6204
+    },
+    {
+      "name": "Chapter 3 Agent Based Models",
+      "tldr": "The paper proposes a foundational understanding of agent-based modeling by defining agents as autonomous systems that interact with their environment to achieve objectives, emphasizing autonomy, environment interaction, and information quality as core principles.",
+      "token_count": 3721
+    },
+    {
+      "name": "Chapter 4 Implementation and Modelization Framework Design",
+      "tldr": "The paper proposes an agent-based method that simulates a distributed digital preservation network where entities share solutions to common problems, with trust levels dynamically updated based on solution effectiveness, emphasizing geographically and culturally proximate entities and network-specific relationships.",
+      "token_count": 11374
+    },
+    {
+      "name": "Chapter 5 Testing the Framework",
+      "tldr": "This section evaluates the stability and responsiveness of the model's communication and migration processes through controlled experiments, demonstrating that migration frequency stabilizes over time rather than approaching zero, indicating a dynamic equilibrium in the system.",
+      "token_count": 4432
+    },
+    {
+      "name": "Chapter 6 Statistical Analysis",
+      "tldr": "This section presents a statistical analysis of the stability of the communication process in the agent-based model, showing that the frequency of migrations decreases over time and approaches an asymptotic value, with the fit quality improving as the number of institutions increases but reduced chi-square values rising with institution count.",
+      "token_count": 15520
+    },
+    {
+      "name": "Chapter 7 Conclusions",
+      "tldr": "This section concludes that the proposed agent-based framework is stable and exhibits a linear response to initial conditions, enabling reliable simulation of digital preservation scenarios with autonomous decision-making and trust-based agent communication.",
+      "token_count": 2136
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

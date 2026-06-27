@@ -1,0 +1,17 @@
+[
+  {
+    "paper_id": "2503.21761",
+    "title": "Uni4D: Unifying Visual Foundation Models for 4D Modeling from a Single Video",
+    "source_type": "related_representative",
+    "paper_url": "https://arxiv.org/abs/2503.21761",
+    "pdf_url": "https://arxiv.org/pdf/2503.21761.pdf",
+    "pdf_path": "papers/01-2503.21761/2503.21761.pdf",
+    "metadata_path": "papers/01-2503.21761/paper_metadata.json",
+    "interpretation_path": "papers/01-2503.21761/paper_interpretation.md",
+    "publish_date": "2025-03-27",
+    "citation_count": 26,
+    "evidence_status": "full_text_available",
+    "selection_reason_zh": "这篇论文与 workshop“ViLMa – 2nd Workshop on Visual Localization and Mapping: From Optimization to 3D Foundation Models”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+    "query_used": "ViLMa – 2nd Workshop on Visual Localization and Mapping: From Optimization to 3D Foundation Models"
+  }
+]

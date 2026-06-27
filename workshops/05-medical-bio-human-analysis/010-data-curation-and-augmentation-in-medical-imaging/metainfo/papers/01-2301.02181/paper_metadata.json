@@ -1,0 +1,107 @@
+{
+  "paper_id": "2301.02181",
+  "title": "A Critical Appraisal of Data Augmentation Methods for Imaging-Based Medical Diagnosis Applications",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2301.02181",
+  "pdf_url": "https://arxiv.org/pdf/2301.02181.pdf",
+  "pdf_path": "papers/01-2301.02181/2301.02181.pdf",
+  "metadata_path": "papers/01-2301.02181/paper_metadata.json",
+  "interpretation_path": "papers/01-2301.02181/paper_interpretation.md",
+  "publish_date": "2022-12-14",
+  "citation_count": 9,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Data Curation and Augmentation in Medical Imaging”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Data Curation and Augmentation in Medical Imaging",
+  "authors": [
+    {
+      "name": "Tara M. Pattilachan",
+      "affiliations": [
+        "University of Central Florida, FL, USA"
+      ]
+    },
+    {
+      "name": "Ugur Demir",
+      "affiliations": [
+        "Machine and Hybrid Intelligence Lab, Northwestern University, IL, USA"
+      ]
+    },
+    {
+      "name": "Elif Keles",
+      "affiliations": [
+        "Machine and Hybrid Intelligence Lab, Northwestern University, IL, USA"
+      ]
+    },
+    {
+      "name": "Debesh Jha",
+      "affiliations": [
+        "Machine and Hybrid Intelligence Lab, Northwestern University, IL, USA"
+      ]
+    },
+    {
+      "name": "Derk Klatte",
+      "affiliations": [
+        "Mayo Clinic, Jacksonville, FL, USA"
+      ]
+    },
+    {
+      "name": "Megan Engels",
+      "affiliations": [
+        "Mayo Clinic, Jacksonville, FL, USA"
+      ]
+    },
+    {
+      "name": "Sanne Hoogenboom",
+      "affiliations": [
+        "Mayo Clinic, Jacksonville, FL, USA"
+      ]
+    },
+    {
+      "name": "Candice Bolan",
+      "affiliations": [
+        "Mayo Clinic, Jacksonville, FL, USA"
+      ]
+    },
+    {
+      "name": "Michael Wallace",
+      "affiliations": [
+        "Mayo Clinic, Sheikh Shakhbout Medical City, UAE"
+      ]
+    },
+    {
+      "name": "Ulas Bagci",
+      "affiliations": [
+        "University of Central Florida, FL, USA"
+      ]
+    }
+  ],
+  "abstract": "Current data augmentation techniques and transformations are well suited for improving the size and quality of natural image datasets but are not yet optimized for medical imaging. We hypothesize that sub-optimal data augmentations can easily distort or occlude medical images, leading to false positives or negatives during patient diagnosis, prediction, or therapy/surgery evaluation. In our experimental results, we found that utilizing commonly used intensity-based data augmentation distorts the MRI scans and leads to texture information loss, thus negatively affecting the overall performance of classification. Additionally, we observed that commonly used data augmentation methods cannot be used with a plug-and-play approach in medical imaging, and requires manual tuning and adjustment.",
+  "tldr": "[critical appraisal / empirical study] Commonly used data augmentation methods designed for natural images—such as RandAugment, AutoAugment, and AugMix—introduce significant performance degradation in MRI-based medical diagnosis (IPMN classification) due to intensity distortion and texture loss. Removing intensity-based augmentations restores performance to baseline levels, indicating that these methods are not transferable without adaptation. The study demonstrates that plug-and-play augmentation fails in medical imaging, requiring manual tuning and domain-specific modifications to preserve diagnostic fidelity.",
+  "categories": [
+    "eess.IV",
+    "cs.CV"
+  ],
+  "keywords": [
+    "intensity-based augmentation",
+    "medical image distortion",
+    "texture preservation",
+    "domain-specific data augmentation",
+    "MRI classification"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 1481,
+  "sections": [
+    {
+      "name": "I Introduction",
+      "tldr": "This paper introduces a systematic evaluation of how popular data augmentation methods—RandAugment, AutoAugment, Fast AutoAugment, Trivial Augment, and AugMix—affect medical imaging diagnosis, addressing the problem of inconsistent performance and suboptimal generalization in clinical applications by identifying the most effective augmentation strategies for improving model robustness and accuracy.",
+      "token_count": 154
+    },
+    {
+      "name": "II Method",
+      "tldr": "The paper proposes a critical appraisal of commonly used data augmentation methods—RandAugment, AutoAugment, Fast AutoAugment, Trivial Augment, and AugMix—applied to a ResNeST deep learning model for MRI-based IPMN classification, finding that most augmentation techniques degrade performance compared to the baseline, with intensity-based augmentations particularly detrimental.",
+      "token_count": 518
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

@@ -1,0 +1,104 @@
+{
+  "paper_id": "1605.03705",
+  "title": "Movie Description",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/1605.03705",
+  "pdf_url": "https://arxiv.org/pdf/1605.03705.pdf",
+  "pdf_path": "papers/01-1605.03705/1605.03705.pdf",
+  "metadata_path": "papers/01-1605.03705/paper_metadata.json",
+  "interpretation_path": "papers/01-1605.03705/paper_interpretation.md",
+  "publish_date": "2016-05-12",
+  "citation_count": 415,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“SLoMO: Story-Level Movie Understanding and Audio Description”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "SLoMO: Story-Level Movie Understanding and Audio Description",
+  "authors": [
+    {
+      "name": "Anna Rohrbach",
+      "affiliations": []
+    },
+    {
+      "name": "Atousa Torabi",
+      "affiliations": []
+    },
+    {
+      "name": "Marcus Rohrbach",
+      "affiliations": []
+    },
+    {
+      "name": "Niket Tandon",
+      "affiliations": []
+    },
+    {
+      "name": "Christopher Pal",
+      "affiliations": []
+    },
+    {
+      "name": "Hugo Larochelle",
+      "affiliations": []
+    },
+    {
+      "name": "Aaron Courville",
+      "affiliations": []
+    },
+    {
+      "name": "Bernt Schiele",
+      "affiliations": []
+    }
+  ],
+  "abstract": "Audio Description (AD) provides linguistic descriptions of movies and allows visually impaired people to follow a movie along with their peers. Such descriptions are by design mainly visual and thus naturally form an interesting data source for computer vision and computational linguistics. In this work we propose a novel dataset which contains transcribed ADs, which are temporally aligned to full length movies. In addition we also collected and aligned movie scripts used in prior work and compare the two sources of descriptions. In total the Large Scale Movie Description Challenge (LSMDC) contains a parallel corpus of 118,114 sentences and video clips from 202 movies. First we characterize the dataset by benchmarking different approaches for generating video descriptions. Comparing ADs to scripts, we find that ADs are indeed more visual and describe precisely what is shown rather than what should happen according to the scripts created prior to movie production. Furthermore, we present and compare the results of several teams who participated in a challenge organized in the context of the workshop \"Describing and Understanding Video & The Large Scale Movie Description Challenge (LSMDC)\", at ICCV 2015.",
+  "tldr": "[research paper] The paper introduces LSMDC, a large-scale, temporally aligned dataset of 118,114 sentences from audio descriptions (ADs) and movie scripts paired with full-length videos from 202 films. It demonstrates that ADs are more visually grounded and describe actual visual content (what is shown) rather than narrative expectations (what should happen), revealing a gap between pre-production scripts and real-time visual events. The dataset enables benchmarking of video description models and supports research in visual narrative understanding, salience detection, and long-form video description generation.",
+  "categories": [
+    "cs.CV",
+    "cs.CL"
+  ],
+  "keywords": [
+    "audio description alignment",
+    "visual narrative grounding",
+    "long-form video description",
+    "script-AD comparison",
+    "temporal video-linguistic alignment"
+  ],
+  "venue": "International Journal of Computer Vision",
+  "journal_name": "International Journal of Computer Vision",
+  "token_count": 33324,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces a novel automated system for generating audio descriptions of movies by accurately identifying and narrating key visual elements from film scripts, addressing the critical problem of the severe shortage of available audio descriptions due to the high human labor cost and limited coverage of current AD services.",
+      "token_count": 3011
+    },
+    {
+      "name": "Related work",
+      "tldr": "This paper addresses the challenge of generating natural language descriptions for movies by introducing a large-scale, annotated dataset that advances the field of video description beyond prior work focused on small-scale, controlled, or domain-specific settings, positioning it as a key contribution to the broader image and video captioning research landscape.",
+      "token_count": 2281
+    },
+    {
+      "name": "Datasets for movie description",
+      "tldr": "This section describes the collection, processing, and alignment of audio descriptions and scripts from Blu-ray and DVD movies, detailing the creation of the MPII-MD and M-VAD datasets and their integration into the LSMDC challenge.",
+      "token_count": 6060
+    },
+    {
+      "name": "Approaches for movie description",
+      "tldr": "The paper proposes two approaches for generating video descriptions: an SMT-based method that uses semantic parsing to extract intermediate tuples (Subject, Verb, Object, Location) for translation into sentences, and an LSTM-based method, called Visual-Labels, that leverages visually grounded semantic groups with relevant features to generate descriptions directly from visual classifiers.",
+      "token_count": 3270
+    },
+    {
+      "name": "Evaluation",
+      "tldr": "Human evaluations show that automatically generated movie descriptions (ADs) are significantly more correct and relevant than movie scripts, with ADs scoring 66.1% and 66.6% in correctness and relevance respectively, while semantic parsing components like NLP and WSD perform poorly, achieving accuracies of 0.62 and 0.7, respectively.",
+      "token_count": 8534
+    },
+    {
+      "name": "The Large Scale Movie Description Challenge 2015",
+      "tldr": "The Large Scale Movie Description Challenge 2015 evaluated various video description approaches using both automatic and human assessments on a blind test set, with the winner determined by human evaluation of generated descriptions.",
+      "token_count": 2642
+    },
+    {
+      "name": "Conclusion",
+      "tldr": "The paper presents the LSMDC dataset and evaluates various movie description methods, finding that while Visual-Labels produces helpful, visually grounded descriptions, Frame-Video-Concept Fusion outperforms others in human-rated correctness, grammar, and relevance, highlighting ongoing challenges in handling long-tail distributions and the need for multimodal approaches.",
+      "token_count": 558
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

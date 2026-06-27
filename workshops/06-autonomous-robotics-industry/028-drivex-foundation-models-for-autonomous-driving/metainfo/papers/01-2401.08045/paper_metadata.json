@@ -1,0 +1,164 @@
+{
+  "paper_id": "2401.08045",
+  "title": "Forging Vision Foundation Models for Autonomous Driving: Challenges, Methodologies, and Opportunities",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2401.08045",
+  "pdf_url": "https://arxiv.org/pdf/2401.08045.pdf",
+  "pdf_path": "papers/01-2401.08045/2401.08045.pdf",
+  "metadata_path": "papers/01-2401.08045/paper_metadata.json",
+  "interpretation_path": "papers/01-2401.08045/paper_interpretation.md",
+  "publish_date": "2024-01-16",
+  "citation_count": 30,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“DriveX – Foundation Models for Autonomous Driving”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "DriveX – Foundation Models for Autonomous Driving",
+  "authors": [
+    {
+      "name": "Xu Yan",
+      "affiliations": [
+        "Huawei Noah's Ark Lab."
+      ]
+    },
+    {
+      "name": "Haiming Zhang",
+      "affiliations": [
+        "Huawei Noah's Ark Lab.",
+        "SSE, The Chinese University of Hong Kong (Shenzhen)."
+      ]
+    },
+    {
+      "name": "Yingjie Cai",
+      "affiliations": [
+        "Huawei Noah's Ark Lab."
+      ]
+    },
+    {
+      "name": "Jingming Guo",
+      "affiliations": [
+        "Huawei Noah's Ark Lab."
+      ]
+    },
+    {
+      "name": "Weichao Qiu",
+      "affiliations": [
+        "Huawei Noah's Ark Lab."
+      ]
+    },
+    {
+      "name": "Bin Gao",
+      "affiliations": [
+        "Huawei Noah's Ark Lab."
+      ]
+    },
+    {
+      "name": "Kaiqiang Zhou",
+      "affiliations": [
+        "Huawei Noah's Ark Lab."
+      ]
+    },
+    {
+      "name": "Yue Zhao",
+      "affiliations": [
+        "Huawei Noah's Ark Lab."
+      ]
+    },
+    {
+      "name": "Huan Jin",
+      "affiliations": [
+        "Huawei Noah's Ark Lab."
+      ]
+    },
+    {
+      "name": "Jiantao Gao",
+      "affiliations": [
+        "Huawei Noah's Ark Lab."
+      ]
+    },
+    {
+      "name": "Zhen Li",
+      "affiliations": [
+        "SSE, The Chinese University of Hong Kong (Shenzhen)."
+      ]
+    },
+    {
+      "name": "Lihui Jiang",
+      "affiliations": [
+        "Huawei Noah's Ark Lab."
+      ]
+    },
+    {
+      "name": "Wei Zhang",
+      "affiliations": [
+        "Huawei Noah's Ark Lab."
+      ]
+    },
+    {
+      "name": "Hongbo Zhang",
+      "affiliations": [
+        "Huawei Noah's Ark Lab."
+      ]
+    },
+    {
+      "name": "Dengxin Dai",
+      "affiliations": [
+        "Huawei Zurich Research Center."
+      ]
+    },
+    {
+      "name": "Bingbing Liu",
+      "affiliations": [
+        "SSE, The Chinese University of Hong Kong (Shenzhen).",
+        "Huawei Noah's Ark Lab."
+      ]
+    }
+  ],
+  "abstract": "The rise of large foundation models, trained on extensive datasets, is revolutionizing the field of AI. Models such as SAM, DALL-E2, and GPT-4 showcase their adaptability by extracting intricate patterns and performing effectively across diverse tasks, thereby serving as potent building blocks for a wide range of AI applications. Autonomous driving, a vibrant front in AI applications, remains challenged by the lack of dedicated vision foundation models (VFMs). The scarcity of comprehensive training data, the need for multi-sensor integration, and the diverse task-specific architectures pose significant obstacles to the development of VFMs in this field. This paper delves into the critical challenge of forging VFMs tailored specifically for autonomous driving, while also outlining future directions. Through a systematic analysis of over 250 papers, we dissect essential techniques for VFM development, including data preparation, pre-training strategies, and downstream task adaptation. Moreover, we explore key advancements such as NeRF, diffusion models, 3D Gaussian Splatting, and world models, presenting a comprehensive roadmap for future research. To empower researchers, we have built and maintained https://github.com/zhanghm1995/Forge_VFM4AD, an open-access repository constantly updated with the latest advancements in forging VFMs for autonomous driving.",
+  "tldr": "[Literature Survey] This survey identifies core challenges in developing vision foundation models (VFMs) for autonomous driving—data scarcity due to privacy, sensor heterogeneity, and task diversity—and systematically analyzes key methodologies: data generation via NeRF, diffusion models, and 3D Gaussian Splatting; self-supervised pre-training strategies (reconstruction, contrastive, rendering, world models); and cross-domain adaptation of non-AD foundation models. It proposes a unified pipeline for VFM development, offering a taxonomy of techniques and highlighting the need for 3D-aware, multi-sensor, and task-agnostic representations to enable generalization across perception tasks like depth estimation and object detection.",
+  "categories": [
+    "cs.CV"
+  ],
+  "keywords": [
+    "agentic perception",
+    "3D Gaussian Splatting",
+    "self-supervised pre-training",
+    "multi-sensor fusion",
+    "world models"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 38753,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper proposes a novel vision foundation model (VFM) specifically designed for autonomous driving by integrating 3D sensor data and multi-modal fusion, addressing the critical gap in existing models' inability to handle rich 3D contextual understanding and out-of-distribution scenarios through self-supervised pre-training and effective adaptation to AD-specific tasks.",
+      "token_count": 1639
+    },
+    {
+      "name": "Background",
+      "tldr": "This paper addresses the challenge of enhancing autonomous driving perception through multimodal foundation models, positioning itself at the intersection of vision-language understanding and real-world driving scenarios by extending the capabilities of existing vision and language models for robust, zero-shot perception.",
+      "token_count": 3471
+    },
+    {
+      "name": "Data Preparation",
+      "tldr": "The Data Preparation section highlights the critical need for realistic, diverse, and controllable driving datasets to enable autonomous vehicles to generalize effectively across complex and varied real-world scenarios, with existing datasets varying in scope, sensor coverage, and environmental diversity.",
+      "token_count": 7433
+    },
+    {
+      "name": "Self-supervised Training",
+      "tldr": "Self-supervised learning paradigms, particularly contrastive, reconstruction, distillation, rendering, and world model-based methods, have emerged as key approaches for pretraining visual foundational models in autonomous driving by leveraging large-scale unlabeled data to enable tasks like detection and segmentation.",
+      "token_count": 6512
+    },
+    {
+      "name": "Adaptation",
+      "tldr": "While existing vision and multimodal foundation models show promise in addressing various autonomous driving tasks, their limitations in handling 3D data and integrating diverse modalities highlight the need for a dedicated visual foundation model tailored to autonomous driving.",
+      "token_count": 3703
+    },
+    {
+      "name": "Present and Future",
+      "tldr": "This section outlines the current evolution and future research directions in forging vision foundation models for autonomous driving, emphasizing advancements in data collection and generation, self-supervised training, and model adaptation through multi-modal, scenario-rich, and AI-driven methods.",
+      "token_count": 1100
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

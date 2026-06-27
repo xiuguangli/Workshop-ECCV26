@@ -1,0 +1,110 @@
+{
+  "paper_id": "2512.06581",
+  "title": "MedGRPO: Multi-Task Reinforcement Learning for Heterogeneous Medical Video Understanding",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2512.06581",
+  "pdf_url": "https://arxiv.org/pdf/2512.06581.pdf",
+  "pdf_path": "papers/01-2512.06581/2512.06581.pdf",
+  "metadata_path": "papers/01-2512.06581/paper_metadata.json",
+  "interpretation_path": "papers/01-2512.06581/paper_interpretation.md",
+  "publish_date": "2025-12-06",
+  "citation_count": 7,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Workshop on Medical Video Understanding (MedVidU)”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Workshop on Medical Video Understanding (MedVidU)",
+  "authors": [
+    {
+      "name": "Yuhao Su",
+      "affiliations": []
+    },
+    {
+      "name": "Anwesa Choudhuri",
+      "affiliations": []
+    },
+    {
+      "name": "Zhongpai Gao",
+      "affiliations": []
+    },
+    {
+      "name": "Benjamin Planche",
+      "affiliations": []
+    },
+    {
+      "name": "Van Nguyen Nguyen",
+      "affiliations": []
+    },
+    {
+      "name": "Meng Zheng",
+      "affiliations": []
+    },
+    {
+      "name": "Yuhan Shen",
+      "affiliations": []
+    },
+    {
+      "name": "Arun Innanje",
+      "affiliations": []
+    },
+    {
+      "name": "Terrence Chen",
+      "affiliations": []
+    },
+    {
+      "name": "Ehsan Elhamifar",
+      "affiliations": []
+    },
+    {
+      "name": "Ziyan Wu",
+      "affiliations": []
+    }
+  ],
+  "abstract": "Large vision-language models struggle with medical video understanding, where spatial precision, temporal reasoning, and clinical semantics are critical. To address this, we first introduce \\textbf{MedVidBench}, a large-scale benchmark of 531,850 video-instruction pairs across 8 medical sources spanning video, segment, and frame-level tasks, curated through a rigorous quality assurance pipeline with expert-guided prompting and dual-model validation. While supervised fine-tuning on MedVidBench yields noticeable gains, standard Reinforcement Learning (RL) fails due to imbalanced reward scales across datasets, which destabilizes optimization and leads to training collapse. To overcome this, we introduce \\textbf{MedGRPO}, a novel RL framework for balanced multi-dataset training with two key innovations: (1) \\emph{cross-dataset reward normalization} that maps each dataset's median performance to a common reward value, ensuring fair optimization regardless of difficulty, and (2) a \\emph{medical LLM judge} that evaluates caption quality on five clinical dimensions through comparative similarity scoring. Supervised fine-tuning Qwen2.5-VL-7B on MedVidBench substantially outperforms GPT-4.1 and Gemini-2.5-Flash across all tasks, demonstrating MedVidBench's efficacy, while our MedGRPO framework further improves upon the SFT baseline across grounding and captioning tasks. Our work establishes a foundational benchmark and robust training methodology for advancing vision-language models in medical domains. Our project website is available at https://yuhaosu.github.io/MedGRPO/.",
+  "tldr": "[research paper] MedGRPO introduces a reinforcement learning framework to overcome training collapse in heterogeneous medical video understanding by implementing cross-dataset reward normalization—mapping each dataset’s median performance to a common reward via logistic functions centered on percentile statistics—ensuring balanced optimization across datasets with vastly different difficulty levels. It further enhances caption quality through a medical LLM judge that evaluates generated captions on five clinical dimensions (terminology precision, instrument/anatomy identification, specificity, procedural context, action accuracy) using comparative similarity scoring, avoiding surface-level metric inflation and enabling fine-grained clinical correctness assessment.",
+  "categories": [
+    "cs.CV"
+  ],
+  "keywords": [
+    "cross-dataset reward normalization",
+    "medical LLM judge",
+    "clinical terminology precision",
+    "spatiotemporal grounding",
+    "reinforcement learning in medical video understanding"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": null,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "MedVidBench introduces a novel, multi-perspective quality assurance pipeline that systematically converts existing expert medical video annotations into high-quality, instruction-following QA pairs, addressing the critical lack of scalable, clinically accurate training data for vision-language models in medical domains.",
+      "token_count": 1709
+    },
+    {
+      "name": "Related Work",
+      "tldr": "This work addresses the critical gap in medical video understanding by proposing a unified, cross-dataset, multi-task VideoLLM framework with cross-dataset reward normalization, positioning itself at the intersection of medical video understanding, multi-task learning, and reward-aligned training in a heterogeneous and clinically diverse setting.",
+      "token_count": 1070
+    },
+    {
+      "name": "Method",
+      "tldr": "The paper proposes MedGRPO, a reinforcement learning framework that uses a two-stage training paradigm with cross-dataset reward normalization and a medical LLM judge to enable fair, high-quality multi-dataset training on MedVidBench, preventing catastrophic forgetting and ensuring domain-specific correctness.",
+      "token_count": 3203
+    },
+    {
+      "name": "Experiments",
+      "tldr": "MedGRPO achieves significant performance improvements over SFT baselines on MedVidBench, with the best results in critical safety, action prediction, and captioning tasks (e.g., 0.914 CVS accuracy, 4.184 VS LLM score, 0.210 DVC F1), demonstrating strong domain-specific gains through reward normalization and medical LLM judge evaluation.",
+      "token_count": 4133
+    },
+    {
+      "name": "Background",
+      "tldr": "This work advances surgical video understanding by leveraging frame-level annotations, precise instrument-target interactions, and expert contextual knowledge to enable visually grounded, temporally coherent summaries of dynamic surgical procedures, addressing a critical gap in accurate and clinically relevant action modeling within medical video analysis.",
+      "token_count": 6596
+    },
+    {
+      "name": "Results",
+      "tldr": "MedGRPO outperforms existing models in dense video captioning and video summarization by accurately identifying key actions, using precise clinical terminology, capturing technical details, and maintaining temporal fidelity, achieving superior procedural accuracy and clinical relevance across diverse surgical domains.",
+      "token_count": 2737
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

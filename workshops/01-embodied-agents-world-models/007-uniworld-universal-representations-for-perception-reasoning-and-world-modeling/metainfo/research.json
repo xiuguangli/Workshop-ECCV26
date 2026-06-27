@@ -1,0 +1,146 @@
+{
+  "workshop_id": 7,
+  "title": "UniWorld: Universal Representations for Perception, Reasoning, and World Modeling",
+  "short_name": null,
+  "edition_number": 1,
+  "official_workshop_url": "https://uniworld-ai.github.io/",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "full-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Wei-Hong Li",
+      "role": "main organizer",
+      "email": "whli.bristol@gmail.com",
+      "affiliation": "University of Bristol"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": "2026-07-01",
+    "notification_date": "2026-07-20",
+    "camera_ready": "2026-08-15",
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": "可参赛",
+  "days_until_deadline": 5,
+  "tracks": [
+    "Archival Track",
+    "Non-archival Track"
+  ],
+  "challenges": [],
+  "challenge_details": [],
+  "prizes": null,
+  "related_resources": [],
+  "papers": [
+    {
+      "paper_id": "2506.20134",
+      "title": "From 2D to 3D Cognition: A Brief Survey of General World Models",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2506.20134",
+      "pdf_url": "https://arxiv.org/pdf/2506.20134.pdf",
+      "pdf_path": "papers/01-2506.20134/2506.20134.pdf",
+      "metadata_path": "papers/01-2506.20134/paper_metadata.json",
+      "interpretation_path": "papers/01-2506.20134/paper_interpretation.md",
+      "publish_date": "2025-06-25",
+      "citation_count": 1,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“UniWorld: Universal Representations for Perception, Reasoning, and World Modeling”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "UniWorld: Universal Representations for Perception, Reasoning, and World Modeling"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "ECCV format, up to 14 pages (excluding references) for archival papers, or short papers for non-archival",
+    "review_type": "OpenReview double-blind review",
+    "publication_venue": "ECCV 2026 workshop proceedings / Springer",
+    "double_blind": true,
+    "supplementary_allowed": true,
+    "arxiv_policy": true
+  },
+  "keynotes": [
+    {
+      "speaker_name": "Angela Dai",
+      "affiliation": "TUM",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Dima Damen",
+      "affiliation": "University of Bristol",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Kosta Derpanis",
+      "affiliation": "York University / Samsung AI",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Andreas Geiger",
+      "affiliation": "University of Tubingen",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Aniruddha Kembhavi",
+      "affiliation": "Wayve",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Pascal Mettes",
+      "affiliation": "University of Amsterdam",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Mike Shou",
+      "affiliation": "National University of Singapore",
+      "talk_title": null,
+      "speaker_homepage": null
+    }
+  ],
+  "previous_editions": [],
+  "participation_feasibility": {
+    "participation_difficulty": "中到高",
+    "required_compute": "单卡到多卡",
+    "required_expertise": [
+      "foundation models",
+      "world modeling",
+      "multimodal learning",
+      "scene representation"
+    ],
+    "data_availability": "公开",
+    "baseline_availability": null,
+    "team_size_recommendation": "2-4 人",
+    "estimated_time_investment": "3-6 周",
+    "registration_required": true,
+    "registration_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/UniWorld",
+    "deadline_urgency": "可参赛",
+    "days_until_deadline": 5,
+    "is_deadline_passed": false
+  },
+  "student_action_items": [
+    "准备在 7月1日 前提交 Archival 论文",
+    "或在 7月20日 前提交 Non-archival 论文",
+    "重点关注感知、推理与世界模型的统一特征表示"
+  ],
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://uniworld-ai.github.io/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "gaps": [],
+  "last_updated": "2026-06-26"
+}

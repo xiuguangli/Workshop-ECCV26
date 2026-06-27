@@ -1,0 +1,123 @@
+{
+  "paper_id": "2211.02567",
+  "title": "VAID: Indexing View Designs in Visual Analytics System",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2211.02567",
+  "pdf_url": "https://arxiv.org/pdf/2211.02567.pdf",
+  "pdf_path": "papers/01-2211.02567/2211.02567.pdf",
+  "metadata_path": "papers/01-2211.02567/paper_metadata.json",
+  "interpretation_path": "papers/01-2211.02567/paper_interpretation.md",
+  "publish_date": "2022-11-03",
+  "citation_count": 13,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“The 4th AI for Visual Arts Workshop and Challenges (AI4VA)”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "The 4th AI for Visual Arts Workshop and Challenges (AI4VA)",
+  "authors": [
+    {
+      "name": "Dazhen Deng",
+      "affiliations": [
+        "State Key Lab of CAD&CG, Zhejiang University, Hangzhou, China, 310000"
+      ]
+    },
+    {
+      "name": "Aoyu Wu",
+      "affiliations": [
+        "Department of Computer Science and Engineering, the Hong Kong University of Science and Technology, Hong Kong"
+      ]
+    },
+    {
+      "name": "Haotian Li",
+      "affiliations": [
+        "Department of Computer Science and Engineering, the Hong Kong University of Science and Technology, Hong Kong"
+      ]
+    },
+    {
+      "name": "Ji Lan",
+      "affiliations": [
+        "State Key Lab of CAD&CG, Zhejiang University, Hangzhou, China, 310000"
+      ]
+    },
+    {
+      "name": "Yong Wang",
+      "affiliations": [
+        "School of Computing and Information Systems, Singapore Management University, Singapore, 178902"
+      ]
+    },
+    {
+      "name": "Huamin Qu",
+      "affiliations": [
+        "Department of Computer Science and Engineering, the Hong Kong University of Science and Technology, Hong Kong"
+      ]
+    },
+    {
+      "name": "Yingcai Wu",
+      "affiliations": [
+        "State Key Lab of CAD&CG, Zhejiang University, Hangzhou, China, 310000"
+      ]
+    }
+  ],
+  "abstract": "Visual analytics (VA) systems have been widely used in various application domains. However, VA systems are complex in design, which imposes a serious problem: although the academic community constantly designs and implements new designs, the designs are difficult to query, understand, and refer to by subsequent designers. To mark a major step forward in tackling this problem, we index VA designs in an expressive and accessible way, transforming the designs into a structured format. We first conducted a workshop study with VA designers to learn user requirements for understanding and retrieving professional designs in VA systems. Thereafter, we came up with an index structure VAID to describe advanced and composited visualization designs with comprehensive labels about their analytical tasks and visual designs. The usefulness of VAID was validated through user studies. Our work opens new perspectives for enhancing the accessibility and reusability of professional visualization designs.",
+  "tldr": "[research paper] KB4VA introduces a structured, declarative knowledge base for visual analytics visualization designs, extending Vega-Lite to capture complex visual encodings, analytical tasks, data types, and compositional layouts. Built from 442 designs in IEEE VAST papers (2016–2020), the knowledge base is validated through a workshop with VA researchers and a user study showing improved retrieval and understanding of design patterns for complex analytical tasks.",
+  "categories": [
+    "cs.HC"
+  ],
+  "keywords": [
+    "visualization specification",
+    "composited visualizations",
+    "analytical task typology",
+    "declarative design language",
+    "visual encoding patterns"
+  ],
+  "venue": "International Conference on Human Factors in Computing Systems",
+  "journal_name": "Proceedings of the 2024 CHI Conference on Human Factors in Computing Systems",
+  "token_count": 20642,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces a comprehensive visualization knowledge base that enables efficient design retrieval for complex visual analytics by systematically mapping analytical tasks, data types, and visualization structures, addressing the lack of reusable, well-structured design knowledge in existing VA research.",
+      "token_count": 1171
+    },
+    {
+      "name": "Related Work",
+      "tldr": "This paper positions itself within the visual analytics research landscape by proposing a data-driven knowledge base that bridges analytical task typologies and visualization design, offering a structured, task-oriented foundation for visualization development beyond existing conceptual models and taxonomies.",
+      "token_count": 2031
+    },
+    {
+      "name": "Knowledge Base Construction",
+      "tldr": "We manually constructed a detailed knowledge base of visualization designs by annotating system interfaces from VA papers and structuring the visualizations using Vega-Lite-inspired specifications to capture semantic information beyond what existing automatic methods can achieve.",
+      "token_count": 730
+    },
+    {
+      "name": "Requirement Analysis for KB4VA",
+      "tldr": "The workshop study with VA researchers revealed that a structured knowledge base featuring task, data, and visualization types enables effective design inspiration and retrieval of visualization designs through clear, taxonomy-based annotations.",
+      "token_count": 1996
+    },
+    {
+      "name": "KB4VA Specification",
+      "tldr": "The KB4VA specification extends Vega-Lite to formally describe visual analytics tasks and designs through action-target pairs and composite visualization encodings, addressing limitations in representing complex visualizations and compositions.",
+      "token_count": 2030
+    },
+    {
+      "name": "Data Analysis",
+      "tldr": "The data analysis reveals that most visual analytics designs use composite visualizations with limited composition complexity, primarily relying on simple or two-level compositions, highlighting the expressiveness gap between Vega-Lite and real-world visualization needs.",
+      "token_count": 2911
+    },
+    {
+      "name": "Evaluation",
+      "tldr": "The user study demonstrates that KB4VA significantly improves the usefulness and understandability of visualization design retrieval, with participants rating the system highly in terms of usefulness (4.3/5), diversity (4.1/5), interpretability (4.2/5), and ease of use (4.0/5), while also successfully identifying design inspirations for six visual analytics problems.",
+      "token_count": 1910
+    },
+    {
+      "name": "Lessons Learned and Limitations",
+      "tldr": "The section highlights key lessons on improving visualization retrieval and understanding, emphasizing the need for exploratory, user-expertise-aware querying and enhanced visual explanations through interactive cues and semantic modeling.",
+      "token_count": 1752
+    },
+    {
+      "name": "conclusion and future work",
+      "tldr": "This section concludes that KB4VA, a knowledge base for visual analytics design specification developed through expert collaboration, offers a foundational step toward understanding and analyzing VA systems, with future research needed in reverse-engineering VA systems and machine learning-based visualization recommendations.",
+      "token_count": 275
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

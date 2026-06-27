@@ -1,0 +1,69 @@
+{
+  "paper_id": "1909.08612",
+  "title": "Large e-retailer image dataset for visual search and product classification",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/1909.08612",
+  "pdf_url": "https://arxiv.org/pdf/1909.08612.pdf",
+  "pdf_path": "papers/01-1909.08612/1909.08612.pdf",
+  "metadata_path": "papers/01-1909.08612/paper_metadata.json",
+  "interpretation_path": "papers/01-1909.08612/paper_interpretation.md",
+  "publish_date": "2019-09-18",
+  "citation_count": 2,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“RetailVision7 – Revolutionizing the World of Retail”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "RetailVision7 – Revolutionizing the World of Retail",
+  "authors": [
+    {
+      "name": "Arnaud Bell'etoile",
+      "affiliations": [
+        "Cdiscount DataScience Team"
+      ]
+    }
+  ],
+  "abstract": "Recent results of deep convolutional networks in visual recognition challenges open the path to a whole new set of disruptive user experiences such as visual search or recommendation. The list of companies offering this type of service is growing everyday but the adoption rate and the relevancy of results may vary a lot. We believe that the availability of large and diverse datasets is a necessary condition to improve the relevancy of such recommendation systems and facilitate their adoption. For that purpose, we wish to share with the community this dataset of more than 12M images of the 7M products of our online store classified into 5K categories. This original dataset is introduced in this article and several features are described. We also present some aspects of the winning solutions of our image classification challenge that was organized on the Kaggle platform around this set of images.",
+  "tldr": "[dataset release / empirical study] Introduces a large-scale, real-world e-retailer product image dataset comprising 12M images of 7M products across 5,270 categories, derived from a French online marketplace with 10,000 independent resellers. The dataset features a hierarchical 3-level product taxonomy (Cat I–III) reflecting retail structure and supports training of visual recommendation models; analysis of top Kaggle solutions reveals performance gains from category-specific image modeling and data augmentation strategies in retail-oriented image classification.",
+  "categories": [
+    "cs.CV",
+    "cs.LG",
+    "stat.ML"
+  ],
+  "keywords": [
+    "retail product categorization",
+    "hierarchical image taxonomy",
+    "e-commerce image dataset",
+    "visual recommendation systems",
+    "marketplace product indexing"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 6565,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces a large-scale, comprehensive image dataset of 12M images across 7M products in 5270 categories, addressing the lack of publicly available, generalist retail product datasets to advance visual recommendation systems.",
+      "token_count": 404
+    },
+    {
+      "name": "E-retailer product catalog",
+      "tldr": "The e-retailer product catalog dataset consists of 7 million products, primarily from nearly 10,000 independent resellers on the marketplace, organized into a 3-level hierarchical structure with French-labeled categories that reflect real-world product domains such as childcare, electronics, and home decor.",
+      "token_count": 2352
+    },
+    {
+      "name": "Detailed features of the dataset",
+      "tldr": "The dataset is highly unbalanced across categories, with a small number of categories containing the majority of products, and contains duplicated images that, while reducing dataset size, may aid in product categorization and cross-category linking.",
+      "token_count": 815
+    },
+    {
+      "name": "Image classification challenge",
+      "tldr": "The image classification challenge, held on Kaggle with over 600 global participants, saw three winning solutions achieve nearly 80% accuracy through ensemble methods that combined multiple sub-models.",
+      "token_count": 2408
+    },
+    {
+      "name": "Conclusion",
+      "tldr": "A large, publicly released e-retailer image dataset of 12M images across 7M products and 5270 categories was introduced to advance deep learning applications in recommendation systems, achieving nearly 80% classification accuracy in a Kaggle challenge.",
+      "token_count": 1810
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

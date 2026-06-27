@@ -1,0 +1,103 @@
+{
+  "paper_id": "2510.16732",
+  "title": "A Comprehensive Survey on World Models for Embodied AI",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2510.16732",
+  "pdf_url": "https://arxiv.org/pdf/2510.16732.pdf",
+  "pdf_path": "papers/01-2510.16732/2510.16732.pdf",
+  "metadata_path": "papers/01-2510.16732/paper_metadata.json",
+  "interpretation_path": "papers/01-2510.16732/paper_interpretation.md",
+  "publish_date": "2025-10-19",
+  "citation_count": 37,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“How to Build Effective World Models for Embodied AI”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "How to Build Effective World Models for Embodied AI",
+  "authors": [
+    {
+      "name": "Xinqing Li",
+      "affiliations": [
+        "College of Computer Science, Nankai University, Tianjin 300350, China"
+      ]
+    },
+    {
+      "name": "Xin He",
+      "affiliations": [
+        "School of Computer Science and Engineering, Tianjin University of Technology, Tianjin 300384, China"
+      ]
+    },
+    {
+      "name": "Le Zhang",
+      "affiliations": [
+        "School of Information and Communication Engineering, University of Electronic Science and Technology of China, Chengdu 611731, Sichuan, China"
+      ]
+    },
+    {
+      "name": "Min Wu",
+      "affiliations": []
+    },
+    {
+      "name": "Xiaoli Li",
+      "affiliations": []
+    },
+    {
+      "name": "Yun Liu",
+      "affiliations": [
+        "College of Computer Science, Nankai University, Tianjin 300350, China"
+      ]
+    }
+  ],
+  "abstract": "Embodied AI requires agents that perceive, act, and anticipate how actions reshape future world states. World models serve as internal simulators that capture environment dynamics, enabling forward and counterfactual rollouts to support perception, prediction, and decision making. This survey presents a unified framework for world models in embodied AI. Specifically, we formalize the problem setting and learning objectives, and propose a three-axis taxonomy encompassing: (1) Functionality, Decision-Coupled vs. General-Purpose; (2) Temporal Modeling, Sequential Simulation and Inference vs. Global Difference Prediction; (3) Spatial Representation, Global Latent Vector, Token Feature Sequence, Spatial Latent Grid, and Decomposed Rendering Representation. We systematize data resources and metrics across robotics, autonomous driving, and general video settings, covering pixel prediction quality, state-level understanding, and task performance. Furthermore, we offer a quantitative comparison of state-of-the-art models and distill key open challenges, including the scarcity of unified datasets and the need for evaluation metrics that assess physical consistency over pixel fidelity, the trade-off between model performance and the computational efficiency required for real-time control, and the core modeling difficulty of achieving long-horizon temporal consistency while mitigating error accumulation. Finally, we maintain a curated bibliography at https://github.com/Li-Zn-H/AwesomeWorldModels.",
+  "tldr": "This survey introduces a unified three-axis taxonomy for world models in embodied AI—functional (decision-coupled vs. general-purpose), temporal (sequential simulation/inference vs. global difference prediction), and spatial (latent vectors, token sequences, spatial grids, decomposed rendering)—to systematize existing methods, datasets, and evaluation metrics. It highlights key challenges including physical consistency, long-horizon error accumulation, computational efficiency, and the lack of unified benchmarks, while providing a structured framework for comparative analysis across robotics, autonomous driving, and general video settings.",
+  "categories": [
+    "cs.CV"
+  ],
+  "keywords": [
+    "temporal modeling",
+    "spatial representation",
+    "decision-coupled models",
+    "long-horizon consistency",
+    "world model taxonomy"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 45200,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces a unified taxonomy for embodied AI world models based on three core axes—functionality, temporal modeling, and spatial representation—offering a structured framework to organize diverse approaches and address the lack of consistency in existing surveys.",
+      "token_count": 911
+    },
+    {
+      "name": "Background",
+      "tldr": "This paper advances the academic understanding of world models by formalizing their core components—simulation, temporal evolution, and spatial representation—within a rigorous POMDP-based mathematical framework, positioning it at the intersection of reinforcement learning, probabilistic modeling, and autonomous agent design.",
+      "token_count": 1385
+    },
+    {
+      "name": "Taxonomy",
+      "tldr": "This section proposes a three-dimensional taxonomy—decision coupling, temporal reasoning, and spatial representation—to systematically classify and analyze world models across robotics and autonomous driving.",
+      "token_count": 12831
+    },
+    {
+      "name": "Data Resources \\& Metrics",
+      "tldr": "This section catalogs and categorizes key data resources—simulation platforms, interactive benchmarks, offline datasets, and real-world robot platforms—for training and evaluating embodied world models, emphasizing widely used platforms and their respective tasks, inputs, domains, and evaluation protocols.",
+      "token_count": 5116
+    },
+    {
+      "name": "Performance Comparison",
+      "tldr": "The section presents a performance comparison across world-modeling tasks, showing that DrivePhysica and MiLA lead in video generation with superior visual fidelity and temporal coherence, while occupancy forecasting methods using 3D occupancy inputs and auxiliary supervision, such as COME, achieve state-of-the-art spatiotemporal prediction accuracy.",
+      "token_count": 4990
+    },
+    {
+      "name": "Challenges and Trends",
+      "tldr": "This section identifies key challenges and emerging trends in world models for embodied AI, highlighting the need for unified, cross-domain datasets, improved computational efficiency, and balanced modeling strategies that address temporal dynamics, spatial representation, and real-time performance.",
+      "token_count": 757
+    },
+    {
+      "name": "Conclusion",
+      "tldr": "This section concludes that a unified, physically-grounded framework for world models in embodied AI—balancing efficiency, fidelity, and interactivity—is essential to advance perception, prediction, and decision-making in autonomous systems.",
+      "token_count": 148
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

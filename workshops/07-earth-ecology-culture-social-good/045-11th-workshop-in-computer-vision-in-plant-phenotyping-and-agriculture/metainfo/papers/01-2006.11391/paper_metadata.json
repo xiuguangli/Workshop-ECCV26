@@ -1,0 +1,90 @@
+{
+  "paper_id": "2006.11391",
+  "title": "Computer Vision with Deep Learning for Plant Phenotyping in Agriculture: A Survey",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2006.11391",
+  "pdf_url": "https://arxiv.org/pdf/2006.11391.pdf",
+  "pdf_path": "papers/01-2006.11391/2006.11391.pdf",
+  "metadata_path": "papers/01-2006.11391/paper_metadata.json",
+  "interpretation_path": "papers/01-2006.11391/paper_interpretation.md",
+  "publish_date": "2020-06-18",
+  "citation_count": 57,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“11th Workshop in Computer Vision in Plant Phenotyping and Agriculture”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "11th Workshop in Computer Vision in Plant Phenotyping and Agriculture",
+  "authors": [
+    {
+      "name": "Akshay L Chandra",
+      "affiliations": [
+        "1"
+      ]
+    },
+    {
+      "name": "Sai Vikas Desai",
+      "affiliations": [
+        "1"
+      ]
+    },
+    {
+      "name": "Wei Guo",
+      "affiliations": [
+        "2"
+      ]
+    },
+    {
+      "name": "Vineeth N Balasubramanian",
+      "affiliations": [
+        "1"
+      ]
+    }
+  ],
+  "abstract": "In light of growing challenges in agriculture with ever growing food demand across the world, efficient crop management techniques are necessary to increase crop yield. Precision agriculture techniques allow the stakeholders to make effective and customized crop management decisions based on data gathered from monitoring crop environments. Plant phenotyping techniques play a major role in accurate crop monitoring. Advancements in deep learning have made previously difficult phenotyping tasks possible. This survey aims to introduce the reader to the state of the art research in deep plant phenotyping.",
+  "tldr": "This survey systematically reviews deep learning applications in plant phenotyping, highlighting how deep learning enables automated, robust feature extraction for tasks like disease detection, fruit counting, and yield estimation—outperforming traditional machine learning by eliminating handcrafted features and adapting to uncontrolled agricultural environments. It identifies key challenges including data variability, domain generalization, and scalability across phenotyping modalities (ground, aerial, satellite), and outlines open problems such as real-time inference, cross-environment transferability, and integration with agronomic decision systems.",
+  "categories": [
+    "cs.CV"
+  ],
+  "keywords": [
+    "deep learning in agriculture",
+    "plant phenotyping",
+    "object detection in crops",
+    "aerial imaging for agriculture",
+    "domain adaptation in phenotyping"
+  ],
+  "venue": "Advanced Computing and Communications",
+  "journal_name": "ArXiv",
+  "token_count": 18720,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper makes a novel contribution by providing a comprehensive survey of deep learning-based plant phenotyping methods that automate feature extraction and improve robustness in real-world agricultural environments, addressing the critical problem of unreliable and domain-dependent performance in traditional machine learning approaches.",
+      "token_count": 796
+    },
+    {
+      "name": "Background",
+      "tldr": "This paper positions itself at the intersection of plant phenotyping and deep learning, addressing the key problem of high-throughput, accurate crop trait detection in precision agriculture through the application of advanced computer vision techniques to aerial and ground-based sensor data.",
+      "token_count": 2481
+    },
+    {
+      "name": "Application of Deep Learning in Plant Phenotyping",
+      "tldr": "Deep learning, particularly through computer vision, enables automated plant phenotyping by facilitating crop identification, classification, and segmentation in agricultural fields, thereby supporting precision farming practices such as targeted weed control and yield estimation.",
+      "token_count": 3852
+    },
+    {
+      "name": "Plant Phenotyping with Limited Labeled Data",
+      "tldr": "This section highlights that deep learning for plant phenotyping faces a critical bottleneck due to the scarcity of labeled data, and addresses this challenge through data augmentation techniques like GANs to generate diverse and realistic plant images, as well as weakly supervised learning methods to improve model performance with limited annotations.",
+      "token_count": 2345
+    },
+    {
+      "name": "Challenges and Open Problems",
+      "tldr": "Key challenges in plant phenotyping include the lack of labeled training data, the need for explainable deep learning models, and the requirement for robustness to environmental and visual variations in data collection.",
+      "token_count": 284
+    },
+    {
+      "name": "Conclusions",
+      "tldr": "While deep learning has advanced plant phenotyping, challenges like data scarcity, environmental variability, and high costs limit its widespread adoption, highlighting the need for further research to make these tools more accessible and effective.",
+      "token_count": 157
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

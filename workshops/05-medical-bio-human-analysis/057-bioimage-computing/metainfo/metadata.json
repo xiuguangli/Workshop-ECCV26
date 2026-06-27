@@ -1,0 +1,91 @@
+{
+  "id": 57,
+  "slug": "bioimage-computing",
+  "title": "BioImage Computing",
+  "short_name": null,
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "full-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "http://www.bioimagecomputing.com",
+  "main_organizer": "Alexander Krull",
+  "main_contact_email": "a.f.f.krull@bham.ac.uk",
+  "organizers": [
+    {
+      "name": "Alexander Krull",
+      "role": "main organizer",
+      "email": "a.f.f.krull@bham.ac.uk",
+      "affiliation": "University of Birmingham, UK"
+    }
+  ],
+  "topics_zh": [
+    "生物图像计算"
+  ],
+  "topics_en": [
+    "bioimage computing"
+  ],
+  "summary_zh": "该 workshop 关注生物医学图像计算与显微成像中的计算机视觉问题。涵盖图像超分、去噪、三维细胞分割与运动追踪。学术论文投稿截止日期为 2026-07-13。",
+  "summary_en": "This workshop centers on bioimage computing in the context of \"BioImage Computing\". The ECCV 2026 official workshops page currently confirms it as a full-day event. This workspace also adds openly downloadable representative papers because many official accepted-paper lists are not yet public.",
+  "cfp_url": "http://www.bioimagecomputing.com",
+  "submission_url": "https://openreview.net/group?id=ECCV/2026/Workshop/BIC",
+  "important_dates": {
+    "submission_deadline": "2026-07-13",
+    "notification_date": null,
+    "camera_ready": "2026-08-15",
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": false,
+    "has_keynote": true,
+    "has_panel": false,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "http://www.bioimagecomputing.com",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2310.18351",
+      "title": "BioImage.IO Chatbot: A Community-Driven AI Assistant for Integrative Computational Bioimaging",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2310.18351",
+      "pdf_url": "https://arxiv.org/pdf/2310.18351.pdf",
+      "pdf_path": "papers/01-2310.18351/2310.18351.pdf",
+      "metadata_path": "papers/01-2310.18351/paper_metadata.json",
+      "interpretation_path": "papers/01-2310.18351/paper_interpretation.md",
+      "publish_date": "2023-10-23",
+      "citation_count": 19,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“BioImage Computing”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "BioImage Computing"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [
+    "important_dates.notification_date"
+  ],
+  "status": "partially_enriched"
+}

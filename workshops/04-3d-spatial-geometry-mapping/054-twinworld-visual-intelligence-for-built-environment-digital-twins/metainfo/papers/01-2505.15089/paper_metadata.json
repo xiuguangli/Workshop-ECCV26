@@ -1,0 +1,104 @@
+{
+  "paper_id": "2505.15089",
+  "title": "Development of Digital Twin Environment through Integration of Commercial Metaverse Platform and IoT Sensors of Smart Building",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2505.15089",
+  "pdf_url": "https://arxiv.org/pdf/2505.15089.pdf",
+  "pdf_path": "papers/01-2505.15089/2505.15089.pdf",
+  "metadata_path": "papers/01-2505.15089/paper_metadata.json",
+  "interpretation_path": "papers/01-2505.15089/paper_interpretation.md",
+  "publish_date": "2025-05-21",
+  "citation_count": 7,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“TwinWorld: Visual Intelligence for Built Environment Digital Twins”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "TwinWorld: Visual Intelligence for Built Environment Digital Twins",
+  "authors": [
+    {
+      "name": "Yusuke Masubuchi",
+      "affiliations": [
+        "Kajima Corporation"
+      ]
+    },
+    {
+      "name": "Takefumi Hiraki",
+      "affiliations": [
+        "Cluster Metaverse Lab",
+        "University of Tsukuba"
+      ]
+    },
+    {
+      "name": "Kazuki Matsutani",
+      "affiliations": [
+        "Kajima Corporation"
+      ]
+    },
+    {
+      "name": "Megumi Zaizen",
+      "affiliations": [
+        "Kajima Corporation"
+      ]
+    },
+    {
+      "name": "Yuichi Hiroi",
+      "affiliations": [
+        "Cluster Metaverse Lab"
+      ]
+    },
+    {
+      "name": "Junya Morita",
+      "affiliations": [
+        "Kajima Corporation"
+      ]
+    },
+    {
+      "name": "Masanori Ibara",
+      "affiliations": [
+        "Cluster, Inc."
+      ]
+    }
+  ],
+  "abstract": "The digital transformation of smart cities and workplaces requires effective integration of physical and cyber spaces, yet existing digital twin solutions remain limited in supporting real-time, multi-user collaboration. While metaverse platforms enable shared virtual experiences, they have not supported comprehensive integration of IoT sensors on physical spaces, especially for large-scale smart architectural environments. This paper presents a digital twin environment that integrates Kajima Corp.'s smart building facility \"The GEAR\" in Singapore with a commercial metaverse platform Cluster. Our system consists of three key components: a standardized IoT sensor platform, a real-time data relay system, and an environmental data visualization framework. Quantitative end-to-end latency measurements confirm the feasibility of our approach for real-world applications in large architectural spaces. The proposed framework enables new forms of collaboration that transcend spatial constraints, advancing the development of next-generation interactive environments.",
+  "tldr": "[research paper] A real-time digital twin environment is realized by synchronizing IoT sensor data from a smart building (The GEAR in Singapore) with a commercial metaverse platform (Cluster), enabling multi-user visualization of environmental parameters like temperature, CO2, and fan speed in a shared virtual space. The system employs a modular relay server to bridge the IoT data platform (TGDPF) and Cluster’s API ecosystem, achieving end-to-end latencies under 1.5 seconds for key sensor data, with synchronized visual effects (e.g., color modulation for IAQ, sound modulation for wind speed) that enhance environmental immersion and support seamless cross-space collaboration.",
+  "categories": [
+    "cs.HC"
+  ],
+  "keywords": [
+    "metaverse integration",
+    "real-time sensor synchronization",
+    "smart building digital twin",
+    "multi-user environmental visualization",
+    "relay server architecture"
+  ],
+  "venue": "2025 IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW)",
+  "journal_name": "2025 IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW)",
+  "token_count": 4536,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces a novel integration of large-scale smart building digital twins with commercial metaverse platforms, enabling real-time, multi-user synchronization of physical environmental data and human activities to achieve seamless, shared virtual-reality experiences that overcome the limitations of standalone digital twin systems.",
+      "token_count": 567
+    },
+    {
+      "name": "System Architecture",
+      "tldr": "The paper proposes a modular digital twin system that integrates real-time IoT sensor data from a smart building into a metaverse environment via a custom relay server, enabling dynamic, interoperable reflection of physical conditions in a virtual space.",
+      "token_count": 1187
+    },
+    {
+      "name": "Experiments",
+      "tldr": "The system achieves practical response times of approximately 320 ms for IAQ and fan sensors and 1,200 ms for weather sensors, with an additional 100 ms latency from routing through the Cluster platform, all within acceptable bounds for real-time environmental visualization, despite geographical infrastructure delays.",
+      "token_count": 580
+    },
+    {
+      "name": "Visualization Of Environmental Information",
+      "tldr": "This section presents a visualization method for environmental data in a semi-outdoor workspace, using color, numerical displays, fan rotation, and adaptive audio feedback to enable users in the metaverse to intuitively experience and understand temperature, humidity, wind speed, and air quality in real time.",
+      "token_count": 565
+    },
+    {
+      "name": "Conclusion",
+      "tldr": "This paper presents a shared digital twin environment that enables real-time, geographically transcendent integration of environmental sensor data into the metaverse with intuitive visualizations and identifies key future research directions in user experience, bidirectional feedback, and security.",
+      "token_count": 371
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

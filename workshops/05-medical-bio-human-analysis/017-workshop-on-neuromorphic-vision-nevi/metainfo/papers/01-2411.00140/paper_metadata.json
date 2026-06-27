@@ -1,0 +1,71 @@
+{
+  "paper_id": "2411.00140",
+  "title": "ViT-LCA: A Neuromorphic Approach for Vision Transformers",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2411.00140",
+  "pdf_url": "https://arxiv.org/pdf/2411.00140.pdf",
+  "pdf_path": "papers/01-2411.00140/2411.00140.pdf",
+  "metadata_path": "papers/01-2411.00140/paper_metadata.json",
+  "interpretation_path": "papers/01-2411.00140/paper_interpretation.md",
+  "publish_date": "2024-10-31",
+  "citation_count": 2,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Workshop on Neuromorphic Vision (NeVi)”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Workshop on Neuromorphic Vision (NeVi)",
+  "authors": [
+    {
+      "name": "Sanaz M. Takaghaj",
+      "affiliations": []
+    }
+  ],
+  "abstract": "The recent success of Vision Transformers has generated significant interest in attention mechanisms and transformer architectures. Although existing methods have proposed spiking self-attention mechanisms compatible with spiking neural networks, they often face challenges in effective deployment on current neuromorphic platforms. This paper introduces a novel model that combines vision transformers with the Locally Competitive Algorithm (LCA) to facilitate efficient neuromorphic deployment. Our experiments show that ViT-LCA achieves higher accuracy on ImageNet-1K dataset while consuming significantly less energy than other spiking vision transformer counterparts. Furthermore, ViT-LCA's neuromorphic-friendly design allows for more direct mapping onto current neuromorphic architectures.",
+  "tldr": "[research paper] ViT-LCA introduces a neuromorphic vision transformer architecture that decouples self-attention feature extraction from spiking computation by pre-computing and storing ViT-derived contextual embeddings in synaptic weights. These embeddings are then used in a single-layer LCA-based SNN for classification, where sparse coding via LCA enables energy-efficient, biologically inspired inference with minimal data movement. The approach achieves competitive accuracy on CIFAR-10, CIFAR-100, and ImageNet-1K while significantly reducing energy consumption compared to spiking self-attention variants by avoiding real-time attention computation and leveraging in-memory sparse representation.",
+  "categories": [
+    "cs.NE",
+    "cs.ET"
+  ],
+  "keywords": [
+    "sparse coding",
+    "LCA",
+    "encoder-decoder architecture",
+    "in-memory computation",
+    "neuromorphic deployment"
+  ],
+  "venue": "International Conference on Artificial Intelligence Circuits and Systems",
+  "journal_name": "2025 IEEE 7th International Conference on Artificial Intelligence Circuits and Systems (AICAS)",
+  "token_count": 7581,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces ViT-LCA, a novel neuromorphic computing framework that integrates Vision Transformers' self-attention representations with a Locally Competitive Algorithm-based spiking neural network to enable efficient, energy-conscious deployment of transformer models on neuromorphic hardware by pre-computing and storing attention embeddings for in-memory, sparse coding-based classification.",
+      "token_count": 744
+    },
+    {
+      "name": "Related Work",
+      "tldr": "This paper positions itself in the growing intersection of Transformer optimization and spiking neural networks by proposing a novel, energy-efficient inference framework that decouples attention computation from spiking dynamics, advancing beyond prior spiking attention mechanisms toward more practical neuromorphic deployment.",
+      "token_count": 289
+    },
+    {
+      "name": "Iii. Vit-Lca",
+      "tldr": "The ViT-LCA framework extracts self-attention representations from images using a Vision Transformer, encodes them into a sparse representation via a single-layer spiking neural network with LCA encoding, and uses a decoder to classify both training and test inputs based on the sparse activation patterns.",
+      "token_count": 1226
+    },
+    {
+      "name": "Experiments",
+      "tldr": "ViT-LCA achieves state-of-the-art performance on CIFAR-10, CIFAR-100, and ImageNet-1K, with top-1 accuracies of 97.2%, 94.5%, and 82.1% respectively, demonstrating superior classification capability across diverse image datasets.",
+      "token_count": 307
+    },
+    {
+      "name": "V. Evaluation",
+      "tldr": "ViT-LCA achieves superior test accuracy (up to 99.8% across datasets) and outperforms the \"Maximum Activation\" decoder with the \"Maximum Sum of Activations\" decoder, while demonstrating high energy efficiency of ~9.09×10⁻¹⁴ J per floating-point operation and inference FLOPs of ~2M² + 2M̂M + M per time step.",
+      "token_count": 2327
+    },
+    {
+      "name": "Conclusion",
+      "tldr": "This study introduces and evaluates a Vision Transformer-based LCA framework for image classification, demonstrating its efficiency on standard datasets and potential for deployment on neuromorphic memristor systems.",
+      "token_count": 138
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

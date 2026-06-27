@@ -1,0 +1,50 @@
+{
+  "paper_id": "1312.5548",
+  "title": "My First Deep Learning System of 1991 + Deep Learning Timeline 1962-2013",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/1312.5548",
+  "pdf_url": "https://arxiv.org/pdf/1312.5548.pdf",
+  "pdf_path": "papers/01-1312.5548/1312.5548.pdf",
+  "metadata_path": "papers/01-1312.5548/paper_metadata.json",
+  "interpretation_path": "papers/01-1312.5548/paper_interpretation.md",
+  "publish_date": "2013-12-19",
+  "citation_count": 12,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Structure-from-Motion in the Age of Deep Learning (SfM-ADL)”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Structure-from-Motion in the Age of Deep Learning (SfM-ADL)",
+  "authors": [
+    {
+      "name": "Jürgen Schmidhuber",
+      "affiliations": [
+        "The Swiss AI Lab IDSIA",
+        "University of Lugano",
+        "SUPSI",
+        "Switzerland"
+      ]
+    }
+  ],
+  "abstract": "Deep Learning has attracted significant attention in recent years. Here I present a brief overview of my first Deep Learner of 1991, and its historic context, with a timeline of Deep Learning highlights.",
+  "tldr": "[Historical survey / personal perspective paper] Jürgen Schmidhuber traces the origins of deep learning back to his 1991 recurrent neural network (RNN) system, which used unsupervised pre-training of a deep stack of RNNs to solve the vanishing gradient problem via hierarchical temporal memory and information compression. This foundational work enabled credit assignment across long sequences, later evolved into supervised LSTM networks with Connectionist Temporal Classification (CTC), and culminated in the first deep learning systems to win international pattern recognition competitions in 2009–2013, marking a pivotal shift in the field’s trajectory.",
+  "categories": [
+    "cs.NE"
+  ],
+  "keywords": [
+    "hierarchical temporal memory",
+    "unsupervised pre-training",
+    "vanishing gradients",
+    "recurrent neural networks",
+    "connectionist temporal classification"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 14433,
+  "sections": [
+    {
+      "name": "Timeline of Deep Learning Highlights",
+      "tldr": "This section traces the foundational developments in deep learning, highlighting neurobiological inspirations from Hubel and Wiesel, the invention of backpropagation in 1970, and Fukushima's 1979 Neocognitron that introduced convolutional networks and weight sharing—key precursors to modern deep learning architectures.",
+      "token_count": 4009
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

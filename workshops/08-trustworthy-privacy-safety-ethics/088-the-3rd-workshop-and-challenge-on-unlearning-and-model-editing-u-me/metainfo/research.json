@@ -1,0 +1,291 @@
+{
+  "workshop_id": 88,
+  "title": "The 3rd Workshop and Challenge on Unlearning and Model Editing (U&ME)",
+  "short_name": "U&ME",
+  "edition_number": 3,
+  "official_workshop_url": "https://sites.google.com/view/u-and-me-workshop/",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "half-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Mujtaba Hussain Mirza",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Sapienza University of Rome"
+    },
+    {
+      "name": "Kartik Thakral",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Dolby Laboratories"
+    },
+    {
+      "name": "Maria Rosaria Briglia",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Sapienza University of Rome & UT Austin"
+    },
+    {
+      "name": "Tal Hassner",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "WEIR AI"
+    },
+    {
+      "name": "Mayank Vatsa",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "IIT Jodhpur"
+    },
+    {
+      "name": "Diego Garcia-Olano",
+      "role": "organizer",
+      "email": "diegoolano@meta.com",
+      "affiliation": "Meta AI"
+    },
+    {
+      "name": "Sijia Liu",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Michigan State University"
+    },
+    {
+      "name": "Iacopo Masi",
+      "role": "organizer",
+      "email": "masi@di.uniroma1.it",
+      "affiliation": "Sapienza University of Rome"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": "2026-07-09",
+    "notification_date": "2026-08-05",
+    "camera_ready": "2026-08-15",
+    "workshop_date": "2026-09-09",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": "<2周",
+  "days_until_deadline": 13,
+  "tracks": [
+    "Full papers",
+    "Non-archival papers",
+    "Genμ 2.0 Challenge: Face",
+    "Genμ 2.0 Challenge: Speech",
+    "Genμ 2.0 Challenge: Concept"
+  ],
+  "challenges": [
+    {
+      "challenge_name": "Genμ 2.0 Multimodal Identity Unlearning Challenge",
+      "challenge_url": "https://iab-iitj.github.io/genmu2026/index.html",
+      "platform": "Official website + Google Forms; artifacts submitted by shareable drive/cloud link",
+      "registration_url": "https://iab-iitj.github.io/genmu2026/index.html",
+      "registration_deadline": null,
+      "submission_deadline": "2026-07-10",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Forget a specified identity or concept in generative models while preserving nearby identities, attributes, styles, content and general generation quality.",
+      "input": "One of three tracks: face generator + target identity; TTS/voice-cloning model + target speaker; Stable Diffusion v1.4 + target visual concept.",
+      "output": "Unlearned weights/checkpoints/adapters, complete code, and testing instructions.",
+      "dataset": {
+        "name": "Genμ 2.0; CelebA/FFHQ for face, LibriTTS/LibriTTS-R for speech, legacy Stable Diffusion concept benchmark for visual concepts",
+        "download_url": "https://iab-iitj.github.io/genmu2026/index.html",
+        "size": null,
+        "format": "model checkpoints/code plus validation identity/speaker/concept resources",
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": [
+          "ERB for face and speech identity tracks",
+          "ERR score for concept track"
+        ],
+        "evaluation_server_url": "https://iab-iitj.github.io/genmu2026/index.html",
+        "test_set_availability": "organizer evaluation"
+      },
+      "baseline": {
+        "code_url": "https://iab-iitj.github.io/genmu2026/index.html#baselines",
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": "https://iab-iitj.github.io/genmu2026/index.html#leaderboard",
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": "Top two eligible teams invited to co-author Genμ 2.0 competition report if above baseline."
+      },
+      "rules_url": "https://iab-iitj.github.io/genmu2026/index.html"
+    }
+  ],
+  "challenge_details": [
+    {
+      "challenge_name": "Genμ 2.0 Multimodal Identity Unlearning Challenge",
+      "challenge_url": "https://iab-iitj.github.io/genmu2026/index.html",
+      "platform": "Official website + Google Forms; artifacts submitted by shareable drive/cloud link",
+      "registration_url": "https://iab-iitj.github.io/genmu2026/index.html",
+      "registration_deadline": null,
+      "submission_deadline": "2026-07-10",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Forget a specified identity or concept in generative models while preserving nearby identities, attributes, styles, content and general generation quality.",
+      "input": "One of three tracks: face generator + target identity; TTS/voice-cloning model + target speaker; Stable Diffusion v1.4 + target visual concept.",
+      "output": "Unlearned weights/checkpoints/adapters, complete code, and testing instructions.",
+      "dataset": {
+        "name": "Genμ 2.0; CelebA/FFHQ for face, LibriTTS/LibriTTS-R for speech, legacy Stable Diffusion concept benchmark for visual concepts",
+        "download_url": "https://iab-iitj.github.io/genmu2026/index.html",
+        "size": null,
+        "format": "model checkpoints/code plus validation identity/speaker/concept resources",
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": [
+          "ERB for face and speech identity tracks",
+          "ERR score for concept track"
+        ],
+        "evaluation_server_url": "https://iab-iitj.github.io/genmu2026/index.html",
+        "test_set_availability": "organizer evaluation"
+      },
+      "baseline": {
+        "code_url": "https://iab-iitj.github.io/genmu2026/index.html#baselines",
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": "https://iab-iitj.github.io/genmu2026/index.html#leaderboard",
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": "Top two eligible teams invited to co-author Genμ 2.0 competition report if above baseline."
+      },
+      "rules_url": "https://iab-iitj.github.io/genmu2026/index.html"
+    }
+  ],
+  "prizes": "No cash prize found; top two eligible teams may be invited to co-author the challenge report.",
+  "related_resources": [
+    "https://sites.google.com/view/u-and-me-workshop/",
+    "https://sites.google.com/view/u-and-me-workshop/call-for-papers",
+    "https://sites.google.com/view/u-and-me-workshop/challenge",
+    "https://iab-iitj.github.io/genmu2026/index.html",
+    "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/UandME"
+  ],
+  "papers": [
+    {
+      "paper_id": "2512.20794",
+      "title": "Investigating Model Editing for Unlearning in Large Language Models",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2512.20794",
+      "pdf_url": "https://arxiv.org/pdf/2512.20794.pdf",
+      "pdf_path": "papers/01-2512.20794/2512.20794.pdf",
+      "metadata_path": "papers/01-2512.20794/paper_metadata.json",
+      "interpretation_path": "papers/01-2512.20794/paper_interpretation.md",
+      "publish_date": "2025-12-23",
+      "citation_count": 4,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“The 3rd Workshop and Challenge on Unlearning and Model Editing (U&ME)”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "The 3rd Workshop and Challenge on Unlearning and Model Editing (U&ME)"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "Full ECCV-format papers, up to 14 pages including figures/tables plus references; non-archival papers up to 4 pages excluding references.",
+    "review_type": "OpenReview workshop review",
+    "publication_venue": "ECCV 2026 Workshop Proceedings for accepted full papers; non-archival papers not in proceedings",
+    "double_blind": null,
+    "supplementary_allowed": null,
+    "arxiv_policy": null
+  },
+  "keynotes": [
+    {
+      "speaker_name": "Yezhou Yang",
+      "affiliation": "Arizona State University",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Fabio Galasso",
+      "affiliation": "Sapienza University of Rome",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "William Shen",
+      "affiliation": "University of Cambridge",
+      "talk_title": null,
+      "speaker_homepage": null
+    }
+  ],
+  "previous_editions": [
+    {
+      "year": 2025,
+      "url": "https://sites.google.com/view/u-and-me-workshop/iccv-2025"
+    },
+    {
+      "year": 2024,
+      "url": "https://sites.google.com/view/u-and-me-workshop/eccv-2024"
+    }
+  ],
+  "previous_winners": [],
+  "previous_top_scores": [],
+  "trend_analysis": "U&ME 从概念遗忘扩展到身份/语音/视觉概念的多模态遗忘，评价从单一 erase quality 走向 erasure-retention-robustness 与模型权重变化约束。",
+  "participation_feasibility": {
+    "participation_difficulty": "高",
+    "required_compute": "多卡优先；concept track 可从 Stable Diffusion v1.4 单/多卡起步",
+    "required_expertise": [
+      "machine unlearning",
+      "diffusion models",
+      "face generation",
+      "TTS/voice cloning",
+      "reproducible ML engineering"
+    ],
+    "data_availability": "公开数据/模型入口已列出，但 submission forms 部分 pending",
+    "baseline_availability": true,
+    "team_size_recommendation": "3-5 人",
+    "estimated_time_investment": "2-4 周",
+    "registration_required": true,
+    "registration_url": "https://iab-iitj.github.io/genmu2026/index.html",
+    "deadline_urgency": "<2周",
+    "days_until_deadline": 14,
+    "is_deadline_passed": false
+  },
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方列表确认标题、半天时长与主联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://sites.google.com/view/u-and-me-workshop/",
+      "accessed_at": "2026-06-26",
+      "note": "官网确认主题、日期、speakers、organizers、challenge news 和联系邮箱。"
+    },
+    {
+      "type": "official_cfp",
+      "url": "https://sites.google.com/view/u-and-me-workshop/call-for-papers",
+      "accessed_at": "2026-06-26",
+      "note": "CFP 页面确认 format、投稿截止、通知和 camera-ready。"
+    },
+    {
+      "type": "challenge_page",
+      "url": "https://iab-iitj.github.io/genmu2026/index.html",
+      "accessed_at": "2026-06-26",
+      "note": "Genμ 2.0 页面确认 challenge tracks、timeline、提交要求、metrics 和 leaderboard。"
+    },
+    {
+      "type": "openreview",
+      "url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/UandME",
+      "accessed_at": "2026-06-26",
+      "note": "OpenReview group 确认投稿入口。"
+    }
+  ],
+  "gaps": [
+    "Challenge cash prize、daily limit、team limit 未公开。",
+    "Google Forms for track submissions displayed as link pending at capture time。"
+  ],
+  "student_action_items": [
+    "马上选择 face/speech/concept 单一 track；7月10日挑战截止非常近。",
+    "准备可复现实验 repo、环境、模型权重云盘链接和测试说明，这是提交硬要求。"
+  ],
+  "last_verified_at": "2026-06-26",
+  "evidence_note": "Only public and verifiable information clearly tied to ECCV 2026 was recorded; uncertain fields remain null."
+}

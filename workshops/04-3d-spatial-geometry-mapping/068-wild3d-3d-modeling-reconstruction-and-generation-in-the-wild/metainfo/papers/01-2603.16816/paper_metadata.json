@@ -1,0 +1,115 @@
+{
+  "paper_id": "2603.16816",
+  "title": "WildDepth: A Multimodal Dataset for 3D Wildlife Perception and Depth Estimation",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2603.16816",
+  "pdf_url": "https://arxiv.org/pdf/2603.16816.pdf",
+  "pdf_path": "papers/01-2603.16816/2603.16816.pdf",
+  "metadata_path": "papers/01-2603.16816/paper_metadata.json",
+  "interpretation_path": "papers/01-2603.16816/paper_interpretation.md",
+  "publish_date": "2026-03-17",
+  "citation_count": null,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Wild3D: 3D Modeling, Reconstruction, and Generation in the Wild”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Wild3D: 3D Modeling, Reconstruction, and Generation in the Wild",
+  "authors": [
+    {
+      "name": "Muhammad Aamir",
+      "affiliations": [
+        "University of Oxford"
+      ]
+    },
+    {
+      "name": "Naoya Muramatsu",
+      "affiliations": [
+        "University of Cape Town"
+      ]
+    },
+    {
+      "name": "Sangyun Shin",
+      "affiliations": [
+        "University of Oxford"
+      ]
+    },
+    {
+      "name": "Matthew Wijers",
+      "affiliations": [
+        "University of Oxford"
+      ]
+    },
+    {
+      "name": "Jiaxing Jhong",
+      "affiliations": [
+        "University of Oxford"
+      ]
+    },
+    {
+      "name": "Xinyu Hou",
+      "affiliations": [
+        "University of Oxford"
+      ]
+    },
+    {
+      "name": "Amir Patel",
+      "affiliations": [
+        "University College London"
+      ]
+    },
+    {
+      "name": "Andrew Markham",
+      "affiliations": [
+        "University of Oxford"
+      ]
+    }
+  ],
+  "abstract": "Depth estimation and 3D reconstruction have been extensively studied as core topics in computer vision. Starting from rigid objects with relatively simple geometric shapes, such as vehicles, the research has expanded to address general objects, including challenging deformable objects, such as humans and animals. However, for the animal, in particular, the majority of existing models are trained based on datasets without metric scale, which can help validate image-only models. To address this limitation, we present WildDepth, a multimodal dataset and benchmark suite for depth estimation, behavior detection, and 3D reconstruction from diverse categories of animals ranging from domestic to wild environments with synchronized RGB and LiDAR. Experimental results show that the use of multi-modal data improves depth reliability by up to 10% RMSE, while RGB-LiDAR fusion enhances 3D reconstruction fidelity by 12% in Chamfer distance. By releasing WildDepth and its benchmarks, we aim to foster robust multimodal perception systems that generalize across domains.",
+  "tldr": "[research paper] WildDepth introduces a large-scale, multimodal wildlife dataset with synchronized RGB-LiDAR recordings across three ecologically diverse environments (South Africa, Zimbabwe, UK), enabling depth estimation, 3D reconstruction, and behavior detection for 29 species. The dataset addresses the lack of metric-scale, 3D-grounded wildlife data by providing high-fidelity, real-world sensor fusion, resulting in up to 10% lower RMSE in depth estimation and 12% improved 3D reconstruction fidelity via RGB–LiDAR fusion, establishing new benchmarks for ecological AI.",
+  "categories": [
+    "cs.CV",
+    "cs.DL"
+  ],
+  "keywords": [
+    "multimodal sensor fusion",
+    "3D wildlife perception",
+    "depth estimation in natural environments",
+    "ecological computer vision",
+    "LiDAR-RGB synchronization"
+  ],
+  "venue": null,
+  "journal_name": null,
+  "token_count": 13023,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "WildDepth introduces a novel, large-scale, real-world multimodal wildlife dataset that bridges ecology and computer vision by providing synchronized RGB-LiDAR data across diverse environments for tasks like 3D reconstruction, pose estimation, and morphological analysis, addressing the critical lack of comprehensive, high-quality, and multimodal field data in wildlife monitoring.",
+      "token_count": 1409
+    },
+    {
+      "name": "Related Work",
+      "tldr": "This paper addresses the critical gap in wildlife monitoring by advancing monocular depth estimation and 3D deformable modeling in unstructured wild environments, positioning itself at the intersection of ecological computer vision and metric 3D understanding where existing methods lack realistic, ground-truthed geometric validation.",
+      "token_count": 1205
+    },
+    {
+      "name": "WildDepth",
+      "tldr": "WildDepth is a comprehensive, multimodal wildlife dataset collected across diverse environments—wild savannahs, woodlands, and semi-controlled parks—using synchronized RGB-LiDAR systems to enable robust depth estimation, 3D reconstruction, and behavioral analysis in real-world conditions.",
+      "token_count": 1203
+    },
+    {
+      "name": "Experiment",
+      "tldr": "The experiments show that DepthPro achieves the highest accuracy in depth estimation on wildlife scenes, outperforming DPT, DepthAnything, and MonoDepth2 in both quantitative metrics (e.g., RMSE, MAE) and qualitative consistency, particularly in complex, uncontrolled environments.",
+      "token_count": 3381
+    },
+    {
+      "name": "Discussion",
+      "tldr": "WildDepth demonstrates that large-scale monocular depth models generalize well to wildlife scenes, and even sparse LiDAR can enable accurate 3D geometry recovery and temporally consistent 4D animal modeling, achieving positive $R^{2}$ scores and outperforming baselines in dense depth estimation and geometric fidelity.",
+      "token_count": 454
+    },
+    {
+      "name": "Instructions for reporting errors",
+      "tldr": "Users are encouraged to report HTML rendering errors to improve accessibility and mobile support, with additional opportunities to contribute to open-access improvements through development and package conversion.",
+      "token_count": 253
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

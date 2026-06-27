@@ -1,0 +1,202 @@
+{
+  "workshop_id": 55,
+  "title": "11th Workshop and Competition on Affective & Behavior Analysis in-the-wild",
+  "short_name": null,
+  "edition_number": 11,
+  "official_workshop_url": "https://affective-behavior-analysis-in-the-wild.github.io/11th/",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "half-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Dimitrios Kollias",
+      "role": "main organizer",
+      "email": "d.kollias@qmul.ac.uk",
+      "affiliation": "Queen Mary University of London, UK"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": "2026-07-20",
+    "notification_date": "2026-08-10",
+    "camera_ready": "2026-08-15",
+    "workshop_date": "2026-09-09",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": "可参赛",
+  "days_until_deadline": 24,
+  "tracks": [
+    "Main Workshop Paper Track",
+    "Competition Challenge Track"
+  ],
+  "challenges": [
+    "MTL Challenge",
+    "AH Video Recognition Challenge"
+  ],
+  "challenge_details": [
+    {
+      "challenge_name": "MTL Challenge",
+      "challenge_url": "https://affective-behavior-analysis-in-the-wild.github.io/11th/",
+      "platform": "Custom / Email",
+      "registration_url": "https://affective-behavior-analysis-in-the-wild.github.io/11th/",
+      "registration_deadline": null,
+      "submission_deadline": "2026-07-16",
+      "max_submissions_per_day": null,
+      "team_limit": 8,
+      "dataset": {
+        "name": "s-Aff-Wild2 database",
+        "download_url": "https://affective-behavior-analysis-in-the-wild.github.io/11th/",
+        "size": "221K static frames",
+        "format": "Cropped and Aligned Face Images",
+        "license": "open for academic research",
+        "requires_application": true
+      },
+      "evaluation": {
+        "metrics": [
+          "CCC (Valence & Arousal)",
+          "F1-Score (Expressions & AUs)"
+        ],
+        "evaluation_server_url": null,
+        "test_set_availability": "hidden"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": "P = 0.45 (ConvNeXt baseline)"
+      },
+      "leaderboard_url": "https://affective-behavior-analysis-in-the-wild.github.io/11th/",
+      "prizes": {
+        "has_prize": false,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://affective-behavior-analysis-in-the-wild.github.io/11th/"
+    },
+    {
+      "challenge_name": "AH Video Recognition Challenge",
+      "challenge_url": "https://affective-behavior-analysis-in-the-wild.github.io/11th/",
+      "platform": "Custom / Email",
+      "registration_url": "https://affective-behavior-analysis-in-the-wild.github.io/11th/",
+      "registration_deadline": null,
+      "submission_deadline": "2026-07-16",
+      "max_submissions_per_day": 5,
+      "team_limit": 8,
+      "dataset": {
+        "name": "BAH dataset",
+        "download_url": "https://affective-behavior-analysis-in-the-wild.github.io/11th/",
+        "size": "1,427 videos, 10.60 hours",
+        "format": "Raw videos, cropped faces, transcripts, audio, metadata",
+        "license": "open for academic research",
+        "requires_application": true
+      },
+      "evaluation": {
+        "metrics": [
+          "Macro F1-Score",
+          "Average Precision (AP)"
+        ],
+        "evaluation_server_url": null,
+        "test_set_availability": "hidden"
+      },
+      "baseline": {
+        "code_url": "https://github.com/sbelharbi/zero-shot-m-llm-bah-prediction",
+        "paper_url": "https://arxiv.org/abs/2505.19328",
+        "performance": "P = 0.2827 (Zero-shot Video-LLaVA)"
+      },
+      "leaderboard_url": "https://affective-behavior-analysis-in-the-wild.github.io/11th/",
+      "prizes": {
+        "has_prize": false,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://affective-behavior-analysis-in-the-wild.github.io/11th/"
+    }
+  ],
+  "prizes": "Best performing teams qualify to submit papers to proceedings",
+  "related_resources": [
+    "https://affective-behavior-analysis-in-the-wild.github.io/11th/"
+  ],
+  "papers": [
+    {
+      "paper_id": "2402.19344",
+      "title": "The 6th Affective Behavior Analysis in-the-wild (ABAW) Competition",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2402.19344",
+      "pdf_url": "https://arxiv.org/pdf/2402.19344.pdf",
+      "pdf_path": "papers/01-2402.19344/2402.19344.pdf",
+      "metadata_path": "papers/01-2402.19344/paper_metadata.json",
+      "interpretation_path": "papers/01-2402.19344/paper_interpretation.md",
+      "publish_date": "2024-02-29",
+      "citation_count": 106,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“11th Workshop and Competition on Affective & Behavior Analysis in-the-wild”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "11th Workshop and Competition on Affective & Behavior Analysis in-the-wild"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "ECCV workshop format, 8-14 pages (regular paper), 2-8 pages (competition paper)",
+    "review_type": "peer review",
+    "publication_venue": "ECCV 2026 workshop proceedings",
+    "double_blind": true,
+    "supplementary_allowed": true,
+    "arxiv_policy": true
+  },
+  "keynotes": [],
+  "previous_editions": [
+    {
+      "year": 2017,
+      "url": "https://affective-behavior-analysis-in-the-wild.github.io/1st/"
+    },
+    {
+      "year": 2022,
+      "url": "https://affective-behavior-analysis-in-the-wild.github.io/3rd/"
+    },
+    {
+      "year": 2024,
+      "url": "https://affective-behavior-analysis-in-the-wild.github.io/8th/"
+    },
+    {
+      "year": 2025,
+      "url": "https://affective-behavior-analysis-in-the-wild.github.io/9th/"
+    }
+  ],
+  "participation_feasibility": {
+    "participation_difficulty": "高",
+    "required_compute": "多卡 (处理人脸时序特征、多模态音频文本、大模型微调)",
+    "required_expertise": [
+      "affective behavior analysis",
+      "facial expression recognition",
+      "action unit detection",
+      "multimodal fusion",
+      "VLM fine-tuning"
+    ],
+    "data_availability": "公开申请",
+    "baseline_availability": true,
+    "team_size_recommendation": "2-4 人",
+    "estimated_time_investment": "3-5 周",
+    "registration_required": true,
+    "registration_url": "https://affective-behavior-analysis-in-the-wild.github.io/11th/",
+    "deadline_urgency": "可参赛",
+    "days_until_deadline": 24,
+    "is_deadline_passed": false
+  },
+  "student_action_items": [
+    "在 7月20日前提交独立学术长论文",
+    "或在 7月16日前完成测试集预测并在 7月20日前提交 2-8页的挑战赛论文以进入 proceedings"
+  ],
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://affective-behavior-analysis-in-the-wild.github.io/11th/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "gaps": [],
+  "last_updated": "2026-06-26"
+}

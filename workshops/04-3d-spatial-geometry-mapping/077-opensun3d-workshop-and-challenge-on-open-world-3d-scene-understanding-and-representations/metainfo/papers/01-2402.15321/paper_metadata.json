@@ -1,0 +1,198 @@
+{
+  "paper_id": "2402.15321",
+  "title": "OpenSUN3D: 1st Workshop Challenge on Open-Vocabulary 3D Scene Understanding",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2402.15321",
+  "pdf_url": "https://arxiv.org/pdf/2402.15321.pdf",
+  "pdf_path": "papers/01-2402.15321/2402.15321.pdf",
+  "metadata_path": "papers/01-2402.15321/paper_metadata.json",
+  "interpretation_path": "papers/01-2402.15321/paper_interpretation.md",
+  "publish_date": "2024-02-23",
+  "citation_count": 5,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“OpenSUN3D: Workshop and Challenge on Open-World 3D Scene Understanding and Representations”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "OpenSUN3D: Workshop and Challenge on Open-World 3D Scene Understanding and Representations",
+  "authors": [
+    {
+      "name": "Francis Engelmann",
+      "affiliations": [
+        "ETH Zurich",
+        "Google"
+      ]
+    },
+    {
+      "name": "Ayca Takmaz",
+      "affiliations": [
+        "ETH Zurich"
+      ]
+    },
+    {
+      "name": "Jonas Schult",
+      "affiliations": [
+        "RWTH Aachen"
+      ]
+    },
+    {
+      "name": "Elisabetta Fedele",
+      "affiliations": [
+        "ETH Zurich"
+      ]
+    },
+    {
+      "name": "Johanna Wald",
+      "affiliations": [
+        "Google"
+      ]
+    },
+    {
+      "name": "Songyou Peng",
+      "affiliations": [
+        "ETH Zurich"
+      ]
+    },
+    {
+      "name": "Xi Wang",
+      "affiliations": [
+        "ETH Zurich"
+      ]
+    },
+    {
+      "name": "Or Litany",
+      "affiliations": [
+        "Technion",
+        "NVIDIA"
+      ]
+    },
+    {
+      "name": "Siyu Tang",
+      "affiliations": [
+        "ETH Zurich"
+      ]
+    },
+    {
+      "name": "Federico Tombari",
+      "affiliations": [
+        "Google",
+        "TUM"
+      ]
+    },
+    {
+      "name": "Marc Pollefeys",
+      "affiliations": [
+        "ETH Zurich",
+        "Microsoft"
+      ]
+    },
+    {
+      "name": "Leonidas Guibas",
+      "affiliations": [
+        "Stanford University"
+      ]
+    },
+    {
+      "name": "Hongbo Tian",
+      "affiliations": []
+    },
+    {
+      "name": "Chunjie Wang",
+      "affiliations": []
+    },
+    {
+      "name": "Xiaosheng Yan",
+      "affiliations": []
+    },
+    {
+      "name": "Bingwen Wang",
+      "affiliations": []
+    },
+    {
+      "name": "Xuanyang Zhang",
+      "affiliations": []
+    },
+    {
+      "name": "Xiao Liu",
+      "affiliations": []
+    },
+    {
+      "name": "Phuc Nguyen",
+      "affiliations": []
+    },
+    {
+      "name": "Khoi Nguyen",
+      "affiliations": []
+    },
+    {
+      "name": "Anh Tran",
+      "affiliations": []
+    },
+    {
+      "name": "Cuong Pham",
+      "affiliations": []
+    },
+    {
+      "name": "Zhening Huang",
+      "affiliations": []
+    },
+    {
+      "name": "Xiaoyang Wu",
+      "affiliations": []
+    },
+    {
+      "name": "Xi Chen",
+      "affiliations": []
+    },
+    {
+      "name": "Hengshuang Zhao",
+      "affiliations": []
+    },
+    {
+      "name": "Lei Zhu",
+      "affiliations": []
+    },
+    {
+      "name": "Joan Lasenby",
+      "affiliations": []
+    }
+  ],
+  "abstract": "This report provides an overview of the challenge hosted at the OpenSUN3D Workshop on Open-Vocabulary 3D Scene Understanding held in conjunction with ICCV 2023. The goal of this workshop series is to provide a platform for exploration and discussion of open-vocabulary 3D scene understanding tasks, including but not limited to segmentation, detection and mapping. We provide an overview of the challenge hosted at the workshop, present the challenge dataset, the evaluation methodology, and brief descriptions of the winning methods. For additional details, please see https://opensun3d.github.io/index_iccv23.html.",
+  "tldr": "[workshop challenge report] OpenSUN3D introduces a benchmark for open-vocabulary 3D instance segmentation, where models are evaluated on segmenting arbitrary object instances from point clouds and RGB-D sequences based on free-text queries involving long-tail objects, materials, affordances, and situational context. The challenge leverages ARKitScenes data, uses a two-phase setup to prevent overfitting, and establishes standardized evaluation for comparing generalization and usability of open-vocabulary 3D understanding methods in real-world scenarios.",
+  "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "keywords": [
+    "open-vocabulary 3D segmentation",
+    "text-to-3D instance querying",
+    "arbitrary object property reasoning",
+    "point cloud instance segmentation",
+    "long-tail object detection"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 6355,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This work introduces a novel open-vocabulary 3D scene segmentation challenge that enables arbitrary, text-driven instance segmentation of long-tail objects and complex properties (e.g., materials, affordances) in 3D environments, addressing the lack of standardized benchmarks and quantitative evaluation for generalizable, real-world 3D scene understanding.",
+      "token_count": 1002
+    },
+    {
+      "name": "Challenge",
+      "tldr": "This challenge involves 3D open-vocabulary instance segmentation, where participants segment object instances in 3D scenes based on text queries using the ARKitScenes dataset, evaluated across a development and test phase to prevent overfitting.",
+      "token_count": 1794
+    },
+    {
+      "name": "Winning Methods",
+      "tldr": "The PICO-MR method uses Grounding SAM to generate 2D masks, applies an image-level non-maximum suppression via paired image concatenation to reduce false positives, and employs Bidirectional Merging with erosion to produce accurate 3D instance masks; VinAI-3DIS combines 2D segmentation from Grounding Dino and SAM with CLIP-based feature aggregation and look-back projection to generate refined 3D point cloud features and identify target 3D proposals using open-vocabulary queries.",
+      "token_count": 1418
+    },
+    {
+      "name": "Conclusion and Outlook",
+      "tldr": "The OpenSUN3D 2023 Workshop has established a valuable benchmark for open-vocabulary 3D instance segmentation, with plans for future expansions to include more diverse and comprehensive evaluation tasks.",
+      "token_count": 163
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

@@ -1,0 +1,161 @@
+{
+  "id": 67,
+  "slug": "workshop-on-embodied-multimodal-reasoning-in-physical-environments",
+  "title": "Workshop on Embodied Multimodal Reasoning in Physical Environments",
+  "short_name": "EMR",
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "full-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://emr-workshop.github.io/",
+  "main_organizer": "Shijie Li",
+  "main_contact_email": "Li_Shijie@a-star.edu.sg",
+  "organizers": [
+    {
+      "name": "Shijie Li",
+      "role": "main organizer",
+      "email": "Li_Shijie@a-star.edu.sg",
+      "affiliation": "A*STAR"
+    },
+    {
+      "name": "Sihao Lin",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Adelaide"
+    },
+    {
+      "name": "Yiming Wang",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Fondazione Bruno Kessler"
+    },
+    {
+      "name": "Wenjing Bian",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Tübingen"
+    },
+    {
+      "name": "Angel Xuan Chang",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Simon Fraser University"
+    },
+    {
+      "name": "Alessio Del Bue",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Generative Bionics"
+    },
+    {
+      "name": "Christian Wolf",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Naver Labs Europe"
+    },
+    {
+      "name": "Federico Tombari",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Google / TU Munich"
+    },
+    {
+      "name": "Jiajun Liu",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "CSIRO"
+    },
+    {
+      "name": "Qi Wu",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Adelaide"
+    }
+  ],
+  "topics_zh": [
+    "具身多模态推理",
+    "机器人感知",
+    "物理约束推理",
+    "导航挑战"
+  ],
+  "topics_en": [
+    "embodied multimodal reasoning",
+    "robotic perception",
+    "physically grounded reasoning",
+    "navigation challenge"
+  ],
+  "summary_zh": "EMR 聚焦物理环境中的具身多模态推理，强调机器人中心感知、物理可执行推理、交互式多模态理解和长时程导航/操作。官网确认 full paper 截止 2026-07-12、extended abstract 截止 2026-07-24、通知 2026-07-31、final version 2026-08-14、workshop 日期 2026-09-09，并举办 VLNVerse CodaBench challenge。",
+  "summary_en": "EMR studies embodied multimodal reasoning in physical environments and hosts the VLNVerse challenge for vision-language, object-goal, and visual-reference navigation.",
+  "cfp_url": "https://emr-workshop.github.io/",
+  "submission_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/EMR",
+  "important_dates": {
+    "submission_deadline": "2026-07-12",
+    "notification_date": "2026-07-31",
+    "camera_ready": "2026-08-14",
+    "workshop_date": "2026-09-09",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": true,
+    "has_keynote": true,
+    "has_panel": false,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方 workshop 列表确认标题、全天时长与联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://emr-workshop.github.io/",
+      "accessed_at": "2026-06-26",
+      "note": "官网确认日期、投稿、challenge、speaker、schedule、组织者、CodaBench 和 GitHub 链接。"
+    },
+    {
+      "type": "openreview",
+      "url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/EMR",
+      "accessed_at": "2026-06-26",
+      "note": "OpenReview group 确认论文投稿入口。"
+    },
+    {
+      "type": "challenge_platform",
+      "url": "https://www.codabench.org/competitions/17009/",
+      "accessed_at": "2026-06-26",
+      "note": "官网链接到 VLNVerse 的 CodaBench 提交平台。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2503.15558",
+      "title": "Cosmos-Reason1: From Physical Common Sense To Embodied Reasoning",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2503.15558",
+      "pdf_url": "https://arxiv.org/pdf/2503.15558.pdf",
+      "pdf_path": "papers/01-2503.15558/2503.15558.pdf",
+      "metadata_path": "papers/01-2503.15558/paper_metadata.json",
+      "interpretation_path": "papers/01-2503.15558/paper_interpretation.md",
+      "publish_date": "2025-03-18",
+      "citation_count": 120,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Workshop on Embodied Multimodal Reasoning in Physical Environments”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Workshop on Embodied Multimodal Reasoning in Physical Environments"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [],
+  "status": "enriched"
+}

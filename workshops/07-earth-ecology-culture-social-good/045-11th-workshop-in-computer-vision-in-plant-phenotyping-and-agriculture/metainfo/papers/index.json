@@ -1,0 +1,17 @@
+[
+  {
+    "paper_id": "2006.11391",
+    "title": "Computer Vision with Deep Learning for Plant Phenotyping in Agriculture: A Survey",
+    "source_type": "related_representative",
+    "paper_url": "https://arxiv.org/abs/2006.11391",
+    "pdf_url": "https://arxiv.org/pdf/2006.11391.pdf",
+    "pdf_path": "papers/01-2006.11391/2006.11391.pdf",
+    "metadata_path": "papers/01-2006.11391/paper_metadata.json",
+    "interpretation_path": "papers/01-2006.11391/paper_interpretation.md",
+    "publish_date": "2020-06-18",
+    "citation_count": 57,
+    "evidence_status": "full_text_available",
+    "selection_reason_zh": "这篇论文与 workshop“11th Workshop in Computer Vision in Plant Phenotyping and Agriculture”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+    "query_used": "11th Workshop in Computer Vision in Plant Phenotyping and Agriculture"
+  }
+]

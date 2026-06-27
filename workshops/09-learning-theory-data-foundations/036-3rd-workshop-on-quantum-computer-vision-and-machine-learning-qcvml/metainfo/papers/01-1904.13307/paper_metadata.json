@@ -1,0 +1,47 @@
+{
+  "paper_id": "1904.13307",
+  "title": "Survey of Computer Vision and Machine Learning in Gastrointestinal Endoscopy",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/1904.13307",
+  "pdf_url": "https://arxiv.org/pdf/1904.13307.pdf",
+  "pdf_path": "papers/01-1904.13307/1904.13307.pdf",
+  "metadata_path": "papers/01-1904.13307/paper_metadata.json",
+  "interpretation_path": "papers/01-1904.13307/paper_interpretation.md",
+  "publish_date": "2019-04-26",
+  "citation_count": 4,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“3rd Workshop on Quantum Computer Vision and Machine Learning (QCVML)”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "3rd Workshop on Quantum Computer Vision and Machine Learning (QCVML)",
+  "authors": [
+    {
+      "name": "Anant S. Vemuri",
+      "affiliations": []
+    }
+  ],
+  "abstract": "This paper attempts to provide the reader a place to begin studying the application of computer vision and machine learning to gastrointestinal (GI) endoscopy. They have been classified into 18 categories. It should be be noted by the reader that this is a review from pre-deep learning era. A lot of deep learning based applications have not been covered in this thesis.",
+  "tldr": "This pre-deep learning survey systematically reviews 18 computer vision and machine learning applications in gastrointestinal endoscopy, focusing on polyp detection/classification, ulcer detection, and celiac disease detection. Methods rely heavily on texture analysis via wavelet transforms (Gabor, dual-tree, contourlet, curvelet), color space modeling (HSV, CIE Lab), and classical feature descriptors (LBP, GLCM, lacunarity) combined with SVM, KNN, and neural networks for classification, with emphasis on feature engineering in domain-specific imaging modalities like NBI and zoom endoscopy.",
+  "categories": [
+    "physics.med-ph",
+    "cs.CV",
+    "eess.IV"
+  ],
+  "keywords": [
+    "wavelet texture analysis",
+    "color space feature extraction",
+    "lacunarity-based descriptors",
+    "polyp classification",
+    "ulcer detection in endoscopy"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 41655,
+  "sections": [
+    {
+      "name": "I Endoscopic Applications",
+      "tldr": "This section outlines various endoscopic applications focused on polyp detection and classification in colorectal cancer screening, utilizing advanced image processing techniques such as texture analysis, wavelet transforms, shape descriptors, and machine learning classifiers to improve accuracy and robustness.",
+      "token_count": 12656
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

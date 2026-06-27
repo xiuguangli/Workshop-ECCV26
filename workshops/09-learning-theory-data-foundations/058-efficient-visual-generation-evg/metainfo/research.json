@@ -1,0 +1,104 @@
+{
+  "workshop_id": 58,
+  "title": "Efficient Visual Generation (EVG)",
+  "short_name": "EVG",
+  "edition_number": 1,
+  "official_workshop_url": "https://efficientvg.github.io/workshops/eccv2026.html",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "half-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Shiqi Yang",
+      "role": "main organizer",
+      "email": "shiqi.yang147.jp@gmail.com",
+      "affiliation": "University of Birmingham"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": null,
+    "notification_date": null,
+    "camera_ready": null,
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": "不收稿",
+  "days_until_deadline": null,
+  "tracks": [],
+  "challenges": [],
+  "challenge_details": [],
+  "prizes": null,
+  "related_resources": [
+    "https://efficientvg.github.io/"
+  ],
+  "papers": [
+    {
+      "paper_id": "2310.05400",
+      "title": "Efficient-VQGAN: Towards High-Resolution Image Generation with Efficient Vision Transformers",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2310.05400",
+      "pdf_url": "https://arxiv.org/pdf/2310.05400.pdf",
+      "pdf_path": "papers/01-2310.05400/2310.05400.pdf",
+      "metadata_path": "papers/01-2310.05400/paper_metadata.json",
+      "interpretation_path": "papers/01-2310.05400/paper_interpretation.md",
+      "publish_date": "2023-10-09",
+      "citation_count": 36,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Efficient Visual Generation (EVG)”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Efficient Visual Generation (EVG)"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "We are not accepting submissions this year.",
+    "review_type": null,
+    "publication_venue": null,
+    "double_blind": false,
+    "supplementary_allowed": false,
+    "arxiv_policy": false
+  },
+  "keynotes": [],
+  "previous_editions": [],
+  "participation_feasibility": {
+    "participation_difficulty": "极低",
+    "required_compute": "无 (不收稿)",
+    "required_expertise": [
+      "efficient visual generation",
+      "model compression",
+      "real-time generative models"
+    ],
+    "data_availability": "公开",
+    "baseline_availability": null,
+    "team_size_recommendation": "1 人",
+    "estimated_time_investment": "0 周",
+    "registration_required": false,
+    "registration_url": null,
+    "deadline_urgency": "不收稿",
+    "days_until_deadline": null,
+    "is_deadline_passed": false
+  },
+  "student_action_items": [
+    "本届研讨会不接收外部投稿。学生可在 9月8日下午参加工业界分享和特邀演讲以了解前沿发展。"
+  ],
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://efficientvg.github.io/workshops/eccv2026.html",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "gaps": [
+    "submission_url",
+    "important_dates.submission_deadline",
+    "important_dates.notification_date",
+    "important_dates.camera_ready"
+  ],
+  "last_updated": "2026-06-26"
+}

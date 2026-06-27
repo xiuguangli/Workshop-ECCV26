@@ -1,0 +1,109 @@
+{
+  "workshop_id": 3,
+  "title": "4th LIMIT Workshop",
+  "short_name": null,
+  "edition_number": 4,
+  "official_workshop_url": "https://eccv2026-limit-workshop.limitlab.xyz/",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "half-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Ryousuke Yamada",
+      "role": "main organizer",
+      "email": "ryosuke.yamada@aist.go.jp",
+      "affiliation": "National Institute of Advanced Industrial Science and Technology (AIST)"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": "2026-07-07",
+    "notification_date": "2026-08-08",
+    "camera_ready": "2026-08-14",
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": "可参赛",
+  "days_until_deadline": 11,
+  "tracks": [],
+  "challenges": [],
+  "challenge_details": [],
+  "prizes": null,
+  "related_resources": [],
+  "papers": [
+    {
+      "paper_id": "2001.10189",
+      "title": "LIMITS: Lightweight Machine Learning for IoT Systems with Resource Limitations",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2001.10189",
+      "pdf_url": "https://arxiv.org/pdf/2001.10189.pdf",
+      "pdf_path": "papers/01-2001.10189/2001.10189.pdf",
+      "metadata_path": "papers/01-2001.10189/paper_metadata.json",
+      "interpretation_path": "papers/01-2001.10189/paper_interpretation.md",
+      "publish_date": "2020-01-28",
+      "citation_count": 48,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“4th LIMIT Workshop”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "4th LIMIT Workshop"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "ECCV format, up to 14 pages (excluding references) for full papers, or 4 pages for abstracts",
+    "review_type": "OpenReview double-blind review",
+    "publication_venue": "ECCV 2026 workshop proceedings / OpenReview",
+    "double_blind": true,
+    "supplementary_allowed": true,
+    "arxiv_policy": true
+  },
+  "keynotes": [],
+  "previous_editions": [
+    {
+      "year": 2025,
+      "url": "https://iccv2025-limit-workshop.limitlab.xyz/"
+    },
+    {
+      "year": 2024,
+      "url": null
+    }
+  ],
+  "participation_feasibility": {
+    "participation_difficulty": "中",
+    "required_compute": "单卡",
+    "required_expertise": [
+      "representation learning",
+      "limited resources",
+      "few-shot learning",
+      "model compression"
+    ],
+    "data_availability": "公开",
+    "baseline_availability": null,
+    "team_size_recommendation": "1-3 人",
+    "estimated_time_investment": "2-4 周",
+    "registration_required": true,
+    "registration_url": "https://openreview.net/group?id=ECCV2026/Workshop/LIMIT",
+    "deadline_urgency": "可参赛",
+    "days_until_deadline": 11,
+    "is_deadline_passed": false
+  },
+  "student_action_items": [
+    "准备关于资源受限下表示学习的论文投稿",
+    "关注 OpenReview 投稿截止日期 (7月7日)",
+    "参考往届 LIMIT workshop 的优秀工作"
+  ],
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://eccv2026-limit-workshop.limitlab.xyz/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "gaps": [],
+  "last_updated": "2026-06-26"
+}

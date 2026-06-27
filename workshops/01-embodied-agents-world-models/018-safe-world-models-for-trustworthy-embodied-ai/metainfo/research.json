@@ -1,0 +1,157 @@
+{
+  "workshop_id": 18,
+  "title": "Safe World Models for Trustworthy Embodied AI",
+  "short_name": null,
+  "edition_number": 1,
+  "official_workshop_url": "https://trustworthy-world-models.github.io/ECCV2026/",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "half-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Dandan Zhang",
+      "role": "main organizer",
+      "email": "d.zhang17@imperial.ac.uk",
+      "affiliation": "Imperial College London"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": "2026-07-15",
+    "notification_date": "2026-08-05",
+    "camera_ready": "2026-08-12",
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": "可参赛",
+  "days_until_deadline": 19,
+  "tracks": [
+    "Main Paper Track"
+  ],
+  "challenges": [
+    "Embodied World Model Evaluation"
+  ],
+  "challenge_details": [
+    {
+      "challenge_name": "Embodied World Model Evaluation",
+      "challenge_url": "https://trustworthy-world-models.github.io/ECCV2026/",
+      "platform": "Custom / Simulation",
+      "registration_url": "https://trustworthy-world-models.github.io/ECCV2026/",
+      "registration_deadline": null,
+      "submission_deadline": "2026-07-15",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "dataset": {
+        "name": "Embodied Action World Model Dataset",
+        "download_url": "https://trustworthy-world-models.github.io/ECCV2026/",
+        "size": "Simulation physical streams",
+        "format": "RGB / Physics simulation data",
+        "license": "open",
+        "requires_application": false
+      },
+      "evaluation": {
+        "metrics": [
+          "reliability",
+          "risk_accuracy"
+        ],
+        "evaluation_server_url": null,
+        "test_set_availability": "submission-based"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": null,
+      "prizes": {
+        "has_prize": true,
+        "total_amount": "Best Challenge Awards",
+        "breakdown": null
+      },
+      "rules_url": "https://trustworthy-world-models.github.io/ECCV2026/"
+    }
+  ],
+  "prizes": "Best Challenge Awards",
+  "related_resources": [
+    "https://trustworthy-world-models.github.io/ECCV2026/"
+  ],
+  "papers": [
+    {
+      "paper_id": "2201.03413",
+      "title": "Systems Challenges for Trustworthy Embodied Systems",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2201.03413",
+      "pdf_url": "https://arxiv.org/pdf/2201.03413.pdf",
+      "pdf_path": "papers/01-2201.03413/2201.03413.pdf",
+      "metadata_path": "papers/01-2201.03413/paper_metadata.json",
+      "interpretation_path": "papers/01-2201.03413/paper_interpretation.md",
+      "publish_date": "2022-01-10",
+      "citation_count": 3,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Safe World Models for Trustworthy Embodied AI”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Safe World Models for Trustworthy Embodied AI"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "ECCV format, up to 14 pages",
+    "review_type": "peer review",
+    "publication_venue": "ECCV 2026 workshop proceedings",
+    "double_blind": true,
+    "supplementary_allowed": true,
+    "arxiv_policy": true
+  },
+  "keynotes": [
+    {
+      "speaker_name": "Sergey Levine",
+      "affiliation": "UC Berkeley",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Jiajun Wu",
+      "affiliation": "Stanford University",
+      "talk_title": null,
+      "speaker_homepage": null
+    }
+  ],
+  "previous_editions": [],
+  "participation_feasibility": {
+    "participation_difficulty": "高",
+    "required_compute": "多卡",
+    "required_expertise": [
+      "embodied AI",
+      "world models",
+      "safety evaluation",
+      "reinforcement learning"
+    ],
+    "data_availability": "公开",
+    "baseline_availability": null,
+    "team_size_recommendation": "2-4 人",
+    "estimated_time_investment": "3-6 周",
+    "registration_required": true,
+    "registration_url": "https://trustworthy-world-models.github.io/ECCV2026/",
+    "deadline_urgency": "可参赛",
+    "days_until_deadline": 19,
+    "is_deadline_passed": false
+  },
+  "student_action_items": [
+    "查看并注册 Embodied World Model Evaluation 挑战赛并接入物理仿真流",
+    "准备 14 页的学术论文在 7月15日前提交至 OpenReview 平台"
+  ],
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://trustworthy-world-models.github.io/ECCV2026/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "gaps": [],
+  "last_updated": "2026-06-26"
+}

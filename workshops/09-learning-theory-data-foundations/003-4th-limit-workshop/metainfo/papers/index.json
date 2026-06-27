@@ -1,0 +1,17 @@
+[
+  {
+    "paper_id": "2001.10189",
+    "title": "LIMITS: Lightweight Machine Learning for IoT Systems with Resource Limitations",
+    "source_type": "related_representative",
+    "paper_url": "https://arxiv.org/abs/2001.10189",
+    "pdf_url": "https://arxiv.org/pdf/2001.10189.pdf",
+    "pdf_path": "papers/01-2001.10189/2001.10189.pdf",
+    "metadata_path": "papers/01-2001.10189/paper_metadata.json",
+    "interpretation_path": "papers/01-2001.10189/paper_interpretation.md",
+    "publish_date": "2020-01-28",
+    "citation_count": 48,
+    "evidence_status": "full_text_available",
+    "selection_reason_zh": "这篇论文与 workshop“4th LIMIT Workshop”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+    "query_used": "4th LIMIT Workshop"
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "id": 55,
+  "slug": "11th-workshop-and-competition-on-affective-behavior-analysis-in-the-wild",
+  "title": "11th Workshop and Competition on Affective & Behavior Analysis in-the-wild",
+  "short_name": null,
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://affective-behavior-analysis-in-the-wild.github.io/11th/",
+  "main_organizer": "Dimitrios Kollias",
+  "main_contact_email": "d.kollias@qmul.ac.uk",
+  "organizers": [
+    {
+      "name": "Dimitrios Kollias",
+      "role": "main organizer",
+      "email": "d.kollias@qmul.ac.uk",
+      "affiliation": "Queen Mary University of London, UK"
+    }
+  ],
+  "topics_zh": [
+    "情感计算",
+    "行为分析",
+    "多模态学习"
+  ],
+  "topics_en": [
+    "affective computing",
+    "behavior analysis",
+    "multimodal learning"
+  ],
+  "summary_zh": "ABAW 11th 继续围绕野外情感与行为分析展开，2026 年包含 MTL Challenge 和 AH Video Recognition 两项挑战。官方页已明确工作坊时间为 2026-09-09 上午 8:00-13:00，论文截止 2026-07-20，通知 2026-08-10，camera-ready 2026-08-15。",
+  "summary_en": "ABAW 11th continues to focus on in-the-wild affective and behavior analysis, with two challenges in 2026: the MTL Challenge and AH Video Recognition. The official site confirms the workshop time and provides a full submission timeline.",
+  "cfp_url": "https://affective-behavior-analysis-in-the-wild.github.io/11th/",
+  "submission_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/ABAW",
+  "important_dates": {
+    "submission_deadline": "2026-07-20",
+    "notification_date": "2026-08-10",
+    "camera_ready": "2026-08-15",
+    "workshop_date": "2026-09-09",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": true,
+    "has_keynote": true,
+    "has_panel": false,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://affective-behavior-analysis-in-the-wild.github.io/11th/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2402.19344",
+      "title": "The 6th Affective Behavior Analysis in-the-wild (ABAW) Competition",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2402.19344",
+      "pdf_url": "https://arxiv.org/pdf/2402.19344.pdf",
+      "pdf_path": "papers/01-2402.19344/2402.19344.pdf",
+      "metadata_path": "papers/01-2402.19344/paper_metadata.json",
+      "interpretation_path": "papers/01-2402.19344/paper_interpretation.md",
+      "publish_date": "2024-02-29",
+      "citation_count": 106,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“11th Workshop and Competition on Affective & Behavior Analysis in-the-wild”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "11th Workshop and Competition on Affective & Behavior Analysis in-the-wild"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [],
+  "status": "enriched"
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "paper_id": "1808.03998",
+    "title": "Enhancing camera surveillance using computer vision: a research note",
+    "source_type": "related_representative",
+    "paper_url": "https://arxiv.org/abs/1808.03998",
+    "pdf_url": "https://arxiv.org/pdf/1808.03998.pdf",
+    "pdf_path": "papers/01-1808.03998/1808.03998.pdf",
+    "metadata_path": "papers/01-1808.03998/paper_metadata.json",
+    "interpretation_path": "papers/01-1808.03998/paper_interpretation.md",
+    "publish_date": "2018-08-12",
+    "citation_count": 35,
+    "evidence_status": "full_text_available",
+    "selection_reason_zh": "这篇论文与 workshop“Human-inspired Computer Vision”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+    "query_used": "Human-inspired Computer Vision"
+  }
+]

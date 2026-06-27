@@ -1,0 +1,364 @@
+{
+  "workshop_id": 92,
+  "title": "SLoMO: Story-Level Movie Understanding and Audio Description",
+  "short_name": "SLoMO",
+  "edition_number": 2,
+  "official_workshop_url": "https://slomo-workshop.github.io/eccv2026/",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "half-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Junyu Xie",
+      "role": "organizer",
+      "email": "jyx@robots.ox.ac.uk",
+      "affiliation": "University of Oxford"
+    },
+    {
+      "name": "Ridouane Ghermi",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Ecole Polytechnique, IP Paris"
+    },
+    {
+      "name": "Divy Kala",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "IIIT Hyderabad"
+    },
+    {
+      "name": "Tengda Han",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Google DeepMind"
+    },
+    {
+      "name": "Max Bain",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Google DeepMind"
+    },
+    {
+      "name": "Arsha Nagrani",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Google DeepMind"
+    },
+    {
+      "name": "Xi Wang",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Ecole Polytechnique, IP Paris"
+    },
+    {
+      "name": "Vicky Kalogeiton",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Ecole Polytechnique, IP Paris"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": "2026-08-25",
+    "notification_date": "2026-09-01",
+    "camera_ready": null,
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": ">1月",
+  "days_until_deadline": 60,
+  "tracks": [
+    "Movie Question Answering Track",
+    "Audio Description Generation Track"
+  ],
+  "challenges": [
+    {
+      "challenge_name": "SLoMO Movie Question Answering Track",
+      "challenge_url": "https://slomo-workshop.github.io/eccv2026/",
+      "platform": "Official SLoMO competition server / leaderboard",
+      "registration_url": null,
+      "registration_deadline": null,
+      "submission_deadline": "2026-08-25",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Answer questions that require understanding full story arcs in short films/movies.",
+      "input": "Full short-film/movie videos and question prompts.",
+      "output": "Text answers to movie-level questions.",
+      "dataset": {
+        "name": "Short-Films 20K (SF20K)",
+        "download_url": "https://huggingface.co/datasets/rghermi/sf20k",
+        "size": "20,143 short films; about 3,684 hours; QA split: 19,071 train / 50 public test / 45 private test movies.",
+        "format": "short films with automatically and manually curated QA pairs",
+        "license": null,
+        "requires_application": false
+      },
+      "evaluation": {
+        "metrics": [
+          "LLM-QA-Eval correctness percentage using GPT-4.1-nano judge"
+        ],
+        "evaluation_server_url": null,
+        "test_set_availability": "public test from 2026-06-29; private test from 2026-08-01"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": "https://slomo-workshop.github.io/eccv2026/",
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://slomo-workshop.github.io/eccv2026/"
+    },
+    {
+      "challenge_name": "SLoMO Audio Description Generation Track",
+      "challenge_url": "https://slomo-workshop.github.io/eccv2026/",
+      "platform": "Official SLoMO competition server / leaderboard",
+      "registration_url": null,
+      "registration_deadline": null,
+      "submission_deadline": "2026-08-25",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Generate coherent, story-aware audio descriptions for visually impaired audiences.",
+      "input": "Movie clips / short films with visual and narrative context.",
+      "output": "Textual audio descriptions aligned with the video and narrative context.",
+      "dataset": {
+        "name": "Condensed Movie Dataset for Audio Description (CMD-AD) + SF20K zero-shot split",
+        "download_url": "https://slomo-workshop.github.io/eccv2026/",
+        "size": "CMD-AD: 1,332 train / 98 public test / 100 private test movies; SF20K zero-shot: 17 public test / 45 private test movies.",
+        "format": "movie clips with professional audio-description annotations",
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": [
+          "AD score",
+          "ADQA using Gemini 3.0 Flash",
+          "CIDEr",
+          "AD Duration Check as qualifying criterion"
+        ],
+        "evaluation_server_url": null,
+        "test_set_availability": "public test from 2026-06-29; private test from 2026-08-01"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": "https://slomo-workshop.github.io/eccv2026/",
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://slomo-workshop.github.io/eccv2026/"
+    }
+  ],
+  "challenge_details": [
+    {
+      "challenge_name": "SLoMO Movie Question Answering Track",
+      "challenge_url": "https://slomo-workshop.github.io/eccv2026/",
+      "platform": "Official SLoMO competition server / leaderboard",
+      "registration_url": null,
+      "registration_deadline": null,
+      "submission_deadline": "2026-08-25",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Answer questions that require understanding full story arcs in short films/movies.",
+      "input": "Full short-film/movie videos and question prompts.",
+      "output": "Text answers to movie-level questions.",
+      "dataset": {
+        "name": "Short-Films 20K (SF20K)",
+        "download_url": "https://huggingface.co/datasets/rghermi/sf20k",
+        "size": "20,143 short films; about 3,684 hours; QA split: 19,071 train / 50 public test / 45 private test movies.",
+        "format": "short films with automatically and manually curated QA pairs",
+        "license": null,
+        "requires_application": false
+      },
+      "evaluation": {
+        "metrics": [
+          "LLM-QA-Eval correctness percentage using GPT-4.1-nano judge"
+        ],
+        "evaluation_server_url": null,
+        "test_set_availability": "public test from 2026-06-29; private test from 2026-08-01"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": "https://slomo-workshop.github.io/eccv2026/",
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://slomo-workshop.github.io/eccv2026/"
+    },
+    {
+      "challenge_name": "SLoMO Audio Description Generation Track",
+      "challenge_url": "https://slomo-workshop.github.io/eccv2026/",
+      "platform": "Official SLoMO competition server / leaderboard",
+      "registration_url": null,
+      "registration_deadline": null,
+      "submission_deadline": "2026-08-25",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Generate coherent, story-aware audio descriptions for visually impaired audiences.",
+      "input": "Movie clips / short films with visual and narrative context.",
+      "output": "Textual audio descriptions aligned with the video and narrative context.",
+      "dataset": {
+        "name": "Condensed Movie Dataset for Audio Description (CMD-AD) + SF20K zero-shot split",
+        "download_url": "https://slomo-workshop.github.io/eccv2026/",
+        "size": "CMD-AD: 1,332 train / 98 public test / 100 private test movies; SF20K zero-shot: 17 public test / 45 private test movies.",
+        "format": "movie clips with professional audio-description annotations",
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": [
+          "AD score",
+          "ADQA using Gemini 3.0 Flash",
+          "CIDEr",
+          "AD Duration Check as qualifying criterion"
+        ],
+        "evaluation_server_url": null,
+        "test_set_availability": "public test from 2026-06-29; private test from 2026-08-01"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": "https://slomo-workshop.github.io/eccv2026/",
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://slomo-workshop.github.io/eccv2026/"
+    }
+  ],
+  "prizes": {
+    "has_prize": null,
+    "total_amount": null,
+    "breakdown": "Winners present at the workshop; cash or material prizes not publicly confirmed."
+  },
+  "related_resources": [
+    "https://slomo-workshop.github.io/eccv2026/",
+    "https://huggingface.co/datasets/rghermi/sf20k"
+  ],
+  "papers": [
+    {
+      "paper_id": "1605.03705",
+      "title": "Movie Description",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/1605.03705",
+      "pdf_url": "https://arxiv.org/pdf/1605.03705.pdf",
+      "pdf_path": "papers/01-1605.03705/1605.03705.pdf",
+      "metadata_path": "papers/01-1605.03705/paper_metadata.json",
+      "interpretation_path": "papers/01-1605.03705/paper_interpretation.md",
+      "publish_date": "2016-05-12",
+      "citation_count": 415,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“SLoMO: Story-Level Movie Understanding and Audio Description”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "SLoMO: Story-Level Movie Understanding and Audio Description"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "No separate paper CFP confirmed on the public page; public information emphasizes invited talks and competition tracks.",
+    "review_type": null,
+    "publication_venue": null,
+    "double_blind": null,
+    "supplementary_allowed": null,
+    "arxiv_policy": null
+  },
+  "keynotes": [
+    {
+      "speaker_name": "Bernard Ghanem",
+      "affiliation": "KAUST",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Anna Rohrbach",
+      "affiliation": "TU Darmstadt / hessian.AI",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Fabian Caba Heilbron",
+      "affiliation": "Adobe Research",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Piotr Mirowski",
+      "affiliation": "Google DeepMind",
+      "talk_title": null,
+      "speaker_homepage": null
+    }
+  ],
+  "previous_editions": [
+    {
+      "year": 2025,
+      "url": "https://slomo-workshop.github.io/iccv2025/"
+    }
+  ],
+  "previous_winners": [],
+  "previous_top_scores": [],
+  "trend_analysis": "SLoMO 把视频理解从短 clip 行为识别推进到电影级叙事、角色关系、跨镜头依赖和面向无障碍的生成式描述评测。",
+  "participation_feasibility": {
+    "participation_difficulty": "高",
+    "required_compute": "多卡 GPU / 长上下文视频理解推理资源；轻量方案可用抽帧+VLM/LLM pipeline 起步",
+    "required_expertise": [
+      "long-form video understanding",
+      "video-language models",
+      "LLM/VLM evaluation",
+      "audio description generation",
+      "retrieval and temporal grounding"
+    ],
+    "data_availability": "SF20K 已公开在 Hugging Face；CMD-AD 获取方式和许可证需按官网后续说明复核。",
+    "baseline_availability": null,
+    "team_size_recommendation": "2-4 人",
+    "estimated_time_investment": "4-8 周",
+    "registration_required": null,
+    "registration_url": null,
+    "deadline_urgency": ">1月",
+    "days_until_deadline": 60,
+    "is_deadline_passed": false
+  },
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方列表确认标题、半天时长与主联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://slomo-workshop.github.io/eccv2026/",
+      "accessed_at": "2026-06-26",
+      "note": "官网确认主题、日期、地点、invited speakers、schedule、competition tracks、数据集和比赛时间线。"
+    },
+    {
+      "type": "dataset_page",
+      "url": "https://huggingface.co/datasets/rghermi/sf20k",
+      "accessed_at": "2026-06-26",
+      "note": "SF20K 数据集页面提供公开数据入口。"
+    }
+  ],
+  "gaps": [
+    "未找到独立论文 CFP / OpenReview 投稿入口；当前公开信息以 invited talks 与 competition 为主。",
+    "比赛注册入口、daily submission limit、team size、奖金和部分数据许可证未公开确认。"
+  ],
+  "student_action_items": [
+    "优先下载/浏览 SF20K，确认视频长度和 QA 格式是否适合现有 VLM pipeline。",
+    "在 2026-06-29 public test 发布后尽快跑一版 MovieQA 或 AD baseline。",
+    "2026-08-01 private test 发布后冻结评测流程，2026-08-25 前提交排行榜结果。"
+  ],
+  "last_verified_at": "2026-06-26",
+  "evidence_note": "只记录能公开访问并能明确对应 ECCV 2026 workshop 的信息；未公开确认字段保持 null 或写入 gaps。"
+}

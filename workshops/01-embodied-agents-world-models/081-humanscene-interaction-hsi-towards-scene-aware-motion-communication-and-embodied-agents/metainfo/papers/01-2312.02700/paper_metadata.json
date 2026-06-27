@@ -1,0 +1,114 @@
+{
+  "paper_id": "2312.02700",
+  "title": "Revisit Human-Scene Interaction via Space Occupancy",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2312.02700",
+  "pdf_url": "https://arxiv.org/pdf/2312.02700.pdf",
+  "pdf_path": "papers/01-2312.02700/2312.02700.pdf",
+  "metadata_path": "papers/01-2312.02700/paper_metadata.json",
+  "interpretation_path": "papers/01-2312.02700/paper_interpretation.md",
+  "publish_date": "2023-12-05",
+  "citation_count": 25,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Human–Scene Interaction (HSI): Towards Scene-Aware Motion, Communication, and Embodied Agents”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Human–Scene Interaction (HSI): Towards Scene-Aware Motion, Communication, and Embodied Agents",
+  "authors": [
+    {
+      "name": "Xinpeng Liu",
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ]
+    },
+    {
+      "name": "Haowen Hou",
+      "affiliations": [
+        "Shanghai Jiao Tong University",
+        "Soochow University"
+      ]
+    },
+    {
+      "name": "Yanchao Yang",
+      "affiliations": [
+        "The University of Hong Kong"
+      ]
+    },
+    {
+      "name": "Yong-Lu Li",
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ]
+    },
+    {
+      "name": "Cewu Lu",
+      "affiliations": [
+        "Shanghai Jiao Tong University"
+      ]
+    }
+  ],
+  "abstract": "Human-scene Interaction (HSI) generation is a challenging task and crucial for various downstream tasks. However, one of the major obstacles is its limited data scale. High-quality data with simultaneously captured human and 3D environments is hard to acquire, resulting in limited data diversity and complexity. In this work, we argue that interaction with a scene is essentially interacting with the space occupancy of the scene from an abstract physical perspective, leading us to a unified novel view of Human-Occupancy Interaction. By treating pure motion sequences as records of humans interacting with invisible scene occupancy, we can aggregate motion-only data into a large-scale paired human-occupancy interaction database: Motion Occupancy Base (MOB). Thus, the need for costly paired motion-scene datasets with high-quality scene scans can be substantially alleviated. With this new unified view of Human-Occupancy interaction, a single motion controller is proposed to reach the target state given the surrounding occupancy. Once trained on MOB with complex occupancy layout, which is stringent to human movements, the controller could handle cramped scenes and generalize well to general scenes with limited complexity like regular living rooms. With no GT 3D scenes for training, our method can generate realistic and stable HSI motions in diverse scenarios, including both static and dynamic scenes. The project is available at https://foruck.github.io/occu-page/.",
+  "tldr": "[research paper] The paper proposes a novel framework for Human-Scene Interaction (HSI) by redefining interaction as engagement with space occupancy rather than explicit 3D scenes. It introduces the Motion Occupancy Base (MOB), a large-scale paired human-occupancy database derived from motion-only datasets, enabling training without real 3D scene data. A unified auto-regressive Human-Occupancy Interaction controller is developed that takes surrounding occupancy and target states as inputs to generate stable, diverse, and realistic HSI motions—generalizing across complex and simple scenes, handling dynamic environments (e.g., opening doors), and avoiding collisions via a field regulation module, all without requiring ground-truth 3D scenes.",
+  "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.GR"
+  ],
+  "keywords": [
+    "space occupancy",
+    "motion-only data utilization",
+    "auto-regressive motion generation",
+    "human-occupancy interaction",
+    "dynamic scene handling"
+  ],
+  "venue": "European Conference on Computer Vision",
+  "journal_name": null,
+  "token_count": 17158,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper proposes a novel space-occupancy-centric framework that transforms large-scale motion-only data into a comprehensive Human-Occupancy Interaction database (MOB), enabling stable and diverse static human-scene interactions by treating scene occupancy as the primary interaction signal, thus overcoming the limitations of scarce, scene-specific data and rigid two-stage interaction-locomotion decoupling.",
+      "token_count": 1112
+    },
+    {
+      "name": "Related Work",
+      "tldr": "This paper advances human-scene interaction generation by introducing a human-occupancy interaction framework that enables unified motion control in dynamic 3D environments, addressing the limitations of prior methods in data efficiency and scene complexity.",
+      "token_count": 629
+    },
+    {
+      "name": "Motion Occupancy Base",
+      "tldr": "The Motion Occupancy Base (MOB) transforms motion-only datasets into motion-occupancy pairs by voxelizing the space around human movements to capture human-occupancy interactions, enabling more robust learning of human behavior in constrained environments.",
+      "token_count": 920
+    },
+    {
+      "name": "Versatile Motion Controller",
+      "tldr": "The section proposes a versatile, auto-regressive motion controller that uses comprehensive historical and future motion states, along with canonical occupancy signals, to predict future human motion in a structured and context-aware manner.",
+      "token_count": 4203
+    },
+    {
+      "name": "Experiments",
+      "tldr": "The proposed controller achieves a 92.3% success rate in goal-reaching tasks on MOB, outperforming DIMOS by significantly reducing penetration (avg. 12.4 voxels/frame vs. 45.6) and foot sliding (1.2% vs. 18.7%), while maintaining stable motion and high trajectory similarity to ground truth.",
+      "token_count": 3001
+    },
+    {
+      "name": "Discussion",
+      "tldr": "The proposed controller achieves effective human-interactive motion synthesis in static scenes, with key performance metrics including low collision rates and accurate pose tracking, though limitations in dynamic scene adaptation and foot sliding accuracy remain.",
+      "token_count": 254
+    },
+    {
+      "name": "B Versatile Motion Controller Details",
+      "tldr": "The section defines a consistent human coordinate system using the right-hand rule, with the \"right direction\" derived from the vector sum across shoulders and hips, and the \"forward direction\" determined perpendicularly in the XY-plane to ensure accurate and standardized orientation mapping.",
+      "token_count": 495
+    },
+    {
+      "name": "Experiments#2",
+      "tldr": "Our model achieves lower root translation and rotation errors than OMOMO in human-object interaction, despite higher hand and MPJPE, due to its lightweight real-time design, and successfully handles dynamic scenes with abrupt changes, with performance validated across ablation studies and visualizations.",
+      "token_count": 948
+    },
+    {
+      "name": "Discussion#2",
+      "tldr": "Field regulation effectively prevents penetration with only a marginal increase in foot sliding (from 6.57% to 8.13%), and performance can be tuned via $\\Delta p$ weight (e.g., 0.1 achieves 77.63% Suc., 28.96 PEN, 7.49 FS), while diverse target poses enable varied motion generation on CIRCLE, though the method fails in narrow-space navigation due to poor upper limb control.",
+      "token_count": 491
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

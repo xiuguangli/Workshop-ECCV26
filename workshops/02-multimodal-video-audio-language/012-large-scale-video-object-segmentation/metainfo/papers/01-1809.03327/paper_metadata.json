@@ -1,0 +1,85 @@
+{
+  "paper_id": "1809.03327",
+  "title": "YouTube-VOS: A Large-Scale Video Object Segmentation Benchmark",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/1809.03327",
+  "pdf_url": "https://arxiv.org/pdf/1809.03327.pdf",
+  "pdf_path": "papers/01-1809.03327/1809.03327.pdf",
+  "metadata_path": "papers/01-1809.03327/paper_metadata.json",
+  "interpretation_path": "papers/01-1809.03327/paper_interpretation.md",
+  "publish_date": "2018-09-06",
+  "citation_count": 666,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Large-scale Video Object Segmentation”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Large-scale Video Object Segmentation",
+  "authors": [
+    {
+      "name": "Ning Xu",
+      "affiliations": []
+    },
+    {
+      "name": "Linjie Yang",
+      "affiliations": []
+    },
+    {
+      "name": "Yuchen Fan",
+      "affiliations": []
+    },
+    {
+      "name": "Dingcheng Yue",
+      "affiliations": []
+    },
+    {
+      "name": "Yuchen Liang",
+      "affiliations": []
+    },
+    {
+      "name": "Jianchao Yang",
+      "affiliations": []
+    },
+    {
+      "name": "Thomas Huang",
+      "affiliations": []
+    }
+  ],
+  "abstract": "Learning long-term spatial-temporal features are critical for many video analysis tasks. However, existing video segmentation methods predominantly rely on static image segmentation techniques, and methods capturing temporal dependency for segmentation have to depend on pretrained optical flow models, leading to suboptimal solutions for the problem. End-to-end sequential learning to explore spatialtemporal features for video segmentation is largely limited by the scale of available video segmentation datasets, i.e., even the largest video segmentation dataset only contains 90 short video clips. To solve this problem, we build a new large-scale video object segmentation dataset called YouTube Video Object Segmentation dataset (YouTube-VOS). Our dataset contains 4,453 YouTube video clips and 94 object categories. This is by far the largest video object segmentation dataset to our knowledge and has been released at http://youtube-vos.org. We further evaluate several existing state-of-the-art video object segmentation algorithms on this dataset which aims to establish baselines for the development of new algorithms in the future.",
+  "tldr": "[research paper] Introduces YouTube-VOS, the largest video object segmentation dataset to date, comprising 4,453 YouTube clips with 94 object categories and over 197,000 annotations across 334.81 minutes of video. Addresses the scalability bottleneck in training end-to-end spatial-temporal models by providing a large-scale, real-world dataset with diverse objects, occlusions, and dynamic scenes; evaluates state-of-the-art methods on a validation set with unseen categories to assess generalization, revealing performance gaps in temporal modeling and category adaptation.",
+  "categories": [
+    "cs.CV",
+    "cs.AI"
+  ],
+  "keywords": [
+    "long video processing",
+    "object instance segmentation",
+    "spatial-temporal feature learning",
+    "real-world video benchmark",
+    "unseen category generalization"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 8038,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces YouTube-VOS, the first large-scale video object segmentation dataset with 4,453 YouTube videos, 94 object categories, and extensive manual annotations, addressing the lack of sufficient scale and diversity in existing datasets to enable effective learning of long-term spatial-temporal features for video object segmentation.",
+      "token_count": 1473
+    },
+    {
+      "name": "Related work",
+      "tldr": "This paper addresses the challenge of robust video object segmentation under complex real-world conditions, positioning itself within the evolving landscape of deep learning-based methods that aim to achieve end-to-end spatial-temporal modeling without relying on pretrained motion or optical flow models.",
+      "token_count": 758
+    },
+    {
+      "name": "YouTube-VOS",
+      "tldr": "YouTube-VOS is a diverse video object segmentation dataset curated from YouTube-8M, containing 78 object categories with high-resolution videos that exhibit varied appearances, motions, and camera conditions to challenge and improve real-world object segmentation performance.",
+      "token_count": 1957
+    },
+    {
+      "name": "Experiments",
+      "tldr": "Retraining state-of-the-art video object segmentation methods on YouTube-VOS shows that S2S achieves superior performance—particularly with online learning, outperforming others by ~6% in overall accuracy—and highlights the importance of long-term temporal coherence, while OSVOS demonstrates the best generalization to unseen categories, underscoring the challenge of online adaptation in complex, dynamically changing scenes.",
+      "token_count": 1562
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "paper_id": "2507.01994",
+    "title": "Curated Collaborative AI Edge with Network Data Analytics for B5G/6G Radio Access Networks",
+    "source_type": "related_representative",
+    "paper_url": "https://arxiv.org/abs/2507.01994",
+    "pdf_url": "https://arxiv.org/pdf/2507.01994.pdf",
+    "pdf_path": "papers/01-2507.01994/2507.01994.pdf",
+    "metadata_path": "papers/01-2507.01994/paper_metadata.json",
+    "interpretation_path": "papers/01-2507.01994/paper_interpretation.md",
+    "publish_date": "2025-06-30",
+    "citation_count": 0,
+    "evidence_status": "full_text_available",
+    "selection_reason_zh": "这篇论文与 workshop“The 2nd Workshop on Curated Data for Efficient Learning (CDEL)”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+    "query_used": "The 2nd Workshop on Curated Data for Efficient Learning (CDEL)"
+  }
+]

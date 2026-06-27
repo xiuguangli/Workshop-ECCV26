@@ -1,0 +1,79 @@
+{
+  "paper_id": "2201.03413",
+  "title": "Systems Challenges for Trustworthy Embodied Systems",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2201.03413",
+  "pdf_url": "https://arxiv.org/pdf/2201.03413.pdf",
+  "pdf_path": "papers/01-2201.03413/2201.03413.pdf",
+  "metadata_path": "papers/01-2201.03413/paper_metadata.json",
+  "interpretation_path": "papers/01-2201.03413/paper_interpretation.md",
+  "publish_date": "2022-01-10",
+  "citation_count": 3,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Safe World Models for Trustworthy Embodied AI”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Safe World Models for Trustworthy Embodied AI",
+  "authors": [
+    {
+      "name": "Dr. Harald Rueß",
+      "affiliations": [
+        "fortissGmbH",
+        "fortiss - Research Institute of the Free State of Bavaria"
+      ]
+    }
+  ],
+  "abstract": "A new generation of increasingly autonomous and self-learning embodied systems is about to be developed. When deploying embodied systems into a real-life context we face various engineering challenges, as it is crucial to coordinate the behavior of embodied systems in a beneficial manner, ensure their compatibility with our human-centered social values, and design verifiably safe and reliable human-machine interaction. We are arguing that traditional systems engineering is coming to a climacteric from embedded to embodied systems, and with assuring the trustworthiness of dynamic federations of situationally aware, intent-driven, explorative, ever-evolving, largely non-predictable, and increasingly autonomous embodied systems in uncertain, complex, and unpredictable real-world contexts. We are therefore identifying a number of urgent systems challenges for trustworthy embodied systems, including robust and human-centric AI, cognitive architectures, uncertainty quantification, trustworthy self-integration, and continual analysis and assurance.",
+  "tldr": "[research paper] This paper identifies critical systems engineering challenges for trustworthy embodied systems—dynamic, intent-driven, self-learning actors operating in uncertain, complex real-world environments. It argues that traditional safety and systems engineering paradigms fail to address the emergent unpredictability, human-centered behavioral requirements, and lifelong adaptability of such systems, proposing a shift toward robust AI, cognitive architectures, uncertainty quantification, self-integration, and continuous assurance mechanisms to ensure safe, beneficial, and verifiable human-machine coexistence.",
+  "categories": [
+    "cs.AI",
+    "cs.CY"
+  ],
+  "keywords": [
+    "intent-driven systems",
+    "self-integration",
+    "uncertainty quantification",
+    "human-centered AI",
+    "federated systems"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 31391,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces a novel framework for embodied intelligence that addresses the critical challenge of safely and ethically deploying autonomous machines in real-world environments by ensuring their behavior aligns with human values through meaningful, context-sensitive control, thereby solving the problem of unanticipated, potentially harmful emergent behaviors in self-learning agents.",
+      "token_count": 1211
+    },
+    {
+      "name": "Embodied Systems",
+      "tldr": "Embodied systems are decentralized, self-learning, and adaptive systems that leverage real-world interactions to enable flexible, robust, and cooperative behavior in complex, uncertain environments, supporting both human-machine coevolution and autonomous task execution.",
+      "token_count": 2808
+    },
+    {
+      "name": "Characteristics",
+      "tldr": "Embodied systems are cognitive, intent-driven, federated, autonomous, and self-learning systems that operate in dynamic environments by perceiving, interpreting, reasoning, and adapting through interaction and experience, far surpassing traditional functional automated systems in capability and adaptability.",
+      "token_count": 3242
+    },
+    {
+      "name": "Trustworthiness",
+      "tldr": "Trustworthiness is essential for the deployment of embodied systems, requiring lawful, ethical, and robust behavior grounded in human oversight, transparency, and alignment with societal values to ensure safe, reliable, and socially acceptable operation.",
+      "token_count": 1876
+    },
+    {
+      "name": "Challenges",
+      "tldr": "The transition from traditional embedded to embodied systems introduces significant challenges in ensuring trustworthiness due to their federated architecture, unpredictable behavior, uncertain environments, continuous learning, lack of human fallback, and inability to be certified, necessitating a shift from a design-build-commission cycle to a continuous design-operation lifecycle.",
+      "token_count": 13379
+    },
+    {
+      "name": "Conclusions",
+      "tldr": "The development of trustworthy, autonomous, and self-learning embodied systems presents significant technical challenges that require a rigorous, synergistic evolution of model- and data-driven engineering approaches to ensure safety, reliability, and alignment with human values in real-world applications.",
+      "token_count": 1156
+    },
+    {
+      "name": "Footnotes",
+      "tldr": "The section lists citations and acknowledgments for research contributions, funding sources, and key references supporting the discussion on embodied intelligence, autonomous systems, and human-centered design.",
+      "token_count": 7454
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

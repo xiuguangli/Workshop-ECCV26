@@ -1,0 +1,78 @@
+{
+  "paper_id": "2403.09228",
+  "title": "Uncertainty Quantification for cross-subject Motor Imagery classification",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2403.09228",
+  "pdf_url": "https://arxiv.org/pdf/2403.09228.pdf",
+  "pdf_path": "papers/01-2403.09228/2403.09228.pdf",
+  "metadata_path": "papers/01-2403.09228/paper_metadata.json",
+  "interpretation_path": "papers/01-2403.09228/paper_interpretation.md",
+  "publish_date": "2024-03-14",
+  "citation_count": 4,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Uncertainty Quantification for Computer Vision (UNCV)”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Uncertainty Quantification for Computer Vision (UNCV)",
+  "authors": [
+    {
+      "name": "Prithviraj Manivannan",
+      "affiliations": [
+        "Department of Artificial Intelligence",
+        "Bernoulli Institute",
+        "University of Groningen",
+        "The Netherlands"
+      ]
+    },
+    {
+      "name": "Ivo Pascal de Jong",
+      "affiliations": [
+        "Department of Artificial Intelligence",
+        "Bernoulli Institute",
+        "University of Groningen",
+        "The Netherlands"
+      ]
+    },
+    {
+      "name": "Matias Valdenegro-Toro",
+      "affiliations": [
+        "Department of Artificial Intelligence",
+        "Bernoulli Institute",
+        "University of Groningen",
+        "The Netherlands"
+      ]
+    },
+    {
+      "name": "Andreea Ioana Sburlea",
+      "affiliations": [
+        "Department of Artificial Intelligence",
+        "Bernoulli Institute",
+        "University of Groningen",
+        "The Netherlands"
+      ]
+    }
+  ],
+  "abstract": "Uncertainty Quantification aims to determine when the prediction from a Machine Learning model is likely to be wrong. Computer Vision research has explored methods for determining epistemic uncertainty (also known as model uncertainty), which should correspond with generalisation error. These methods theoretically allow to predict misclassifications due to inter-subject variability. We applied a variety of Uncertainty Quantification methods to predict misclassifications for a Motor Imagery Brain Computer Interface. Deep Ensembles performed best, both in terms of classification performance and cross-subject Uncertainty Quantification performance. However, we found that standard CNNs with Softmax output performed better than some of the more advanced methods.",
+  "tldr": "[research paper] This study evaluates epistemic uncertainty quantification (UQ) methods in cross-subject motor imagery brain-computer interface (BCI) classification, finding that deep ensembles outperform other UQ techniques in uncertainty prediction, yet standard CNNs with Softmax outputs achieve better cross-subject classification accuracy and rejection performance. The analysis reveals that while advanced UQ methods like Bayesian Neural Networks (BNNs) and DUQ are theoretically sound, their practical performance is often inferior to baseline Softmax-based uncertainty estimates due to poor calibration and sensitivity to inter-subject variability, highlighting a gap between theoretical UQ design and real-world BCI robustness.",
+  "categories": [
+    "cs.LG",
+    "cs.CV"
+  ],
+  "keywords": [
+    "epistemic uncertainty",
+    "cross-subject variability",
+    "motor imagery BCI",
+    "deep ensembles",
+    "uncertainty rejection"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 7987,
+  "sections": [
+    {
+      "name": "References",
+      "tldr": null,
+      "token_count": null
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

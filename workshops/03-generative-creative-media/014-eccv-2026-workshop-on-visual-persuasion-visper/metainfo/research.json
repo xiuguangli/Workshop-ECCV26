@@ -1,0 +1,102 @@
+{
+  "workshop_id": 14,
+  "title": "ECCV 2026 Workshop on Visual Persuasion (VisPer)",
+  "short_name": "VisPer",
+  "edition_number": 1,
+  "official_workshop_url": "https://sites.google.com/view/eccv-2026-visper/",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "half-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Sina Malakouti",
+      "role": "main organizer",
+      "email": "sem238@pitt.edu",
+      "affiliation": "University of Pittsburgh"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": "2026-07-15",
+    "notification_date": null,
+    "camera_ready": null,
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": "可参赛",
+  "days_until_deadline": 19,
+  "tracks": [
+    "Main Paper Track"
+  ],
+  "challenges": [],
+  "challenge_details": [],
+  "prizes": null,
+  "related_resources": [],
+  "papers": [
+    {
+      "paper_id": "2510.08991",
+      "title": "Creation, Critique, and Consumption: Exploring Generative AI Descriptions for Supporting Blind and Low Vision Professionals with Visual Tasks",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2510.08991",
+      "pdf_url": "https://arxiv.org/pdf/2510.08991.pdf",
+      "pdf_path": "papers/01-2510.08991/2510.08991.pdf",
+      "metadata_path": "papers/01-2510.08991/paper_metadata.json",
+      "interpretation_path": "papers/01-2510.08991/paper_interpretation.md",
+      "publish_date": "2025-10-10",
+      "citation_count": 0,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“ECCV 2026 Workshop on Visual Persuasion (VisPer)”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "ECCV 2026 Workshop on Visual Persuasion (VisPer)"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "ECCV format, standard length",
+    "review_type": "peer review",
+    "publication_venue": "ECCV 2026 workshop proceedings",
+    "double_blind": true,
+    "supplementary_allowed": true,
+    "arxiv_policy": true
+  },
+  "keynotes": [],
+  "previous_editions": [],
+  "participation_feasibility": {
+    "participation_difficulty": "中",
+    "required_compute": "单卡",
+    "required_expertise": [
+      "visual persuasion",
+      "multimodal reasoning",
+      "advertisement generation"
+    ],
+    "data_availability": "公开",
+    "baseline_availability": null,
+    "team_size_recommendation": "1-2 人",
+    "estimated_time_investment": "2-4 周",
+    "registration_required": true,
+    "registration_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/VisPer",
+    "deadline_urgency": "可参赛",
+    "days_until_deadline": 19,
+    "is_deadline_passed": false
+  },
+  "student_action_items": [
+    "在 7月15日前将关于视觉说服和广告生成的论文提交至 OpenReview"
+  ],
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://sites.google.com/view/eccv-2026-visper/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "gaps": [
+    "important_dates.notification_date",
+    "important_dates.camera_ready"
+  ],
+  "last_updated": "2026-06-26"
+}

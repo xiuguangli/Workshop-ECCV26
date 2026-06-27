@@ -1,0 +1,1919 @@
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en"> 
+
+<head>
+    <style>html { scroll-padding-top: 70px; /* height of sticky header plus extra */ }</style>
+    
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="/static/virtual/js/virtual.js"></script>
+    <meta name="google-site-verification" content="0jwPnVXIAk4FvFdT37dwMmd-kjHF86e5DKwvqlStUW0">
+
+
+    
+    <link rel="stylesheet" href="/static/core/css/core.css" type="text/css">
+    <link rel="stylesheet" href="/static/virtual/css/virtual.css" type="text/css">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="/static/core/css/custom.css" type="text/css">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-select@1.14.0-beta3/dist/css/bootstrap-select.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Exo:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <script nonce="37kg8Oe3ziL/oAdHDkQ7yA==">
+        window.MathJax = {
+          tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']],
+            displayMath: [['\\[', '\\]']],
+            processEscapes: true,
+          },
+          options: {
+            ignoreHtmlClass: 'no-mathjax',
+          }
+        };
+    </script>
+
+    <script id="MathJax-script" async
+            src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"
+            nonce="37kg8Oe3ziL/oAdHDkQ7yA==" >
+    </script>
+
+    <!--This script keeps local links inside the web app rather than opening them
+in Safari, and has nothing to do with editing or Aloha.-->
+
+<script nonce="37kg8Oe3ziL/oAdHDkQ7yA==">
+    (function (document, navigator, standalone) {
+
+        if ((standalone in navigator) && navigator[standalone]) {
+            var curnode, location = document.location, stop = /^(a|html)$/i;
+            document.addEventListener('click', function (e) {
+                curnode = e.target;
+                while (!(stop).test(curnode.nodeName)) {
+                    curnode = curnode.parentNode;
+                }
+
+                if (
+                    'href' in curnode && // is a link
+                    (chref = curnode.href).replace(location.href, '').indexOf('#') && // is not an anchor
+                    (!(/^[a-z\+\.\-]+:/i).test(chref) ||                       // either does not have a proper scheme (relative links)
+                        chref.indexOf(location.protocol + '//' + location.host) === 0) // or is in the same protocol and domain
+                ) {
+                    e.preventDefault();
+                    location.href = curnode.href;
+                }
+            }, false);
+        }
+    })(document, window.navigator, 'standalone');
+</script>
+
+
+<style>
+
+    @media screen and (min-width: 767px) {
+        .blurb {
+            min-height: 260px;
+        }
+    }
+</style>
+    
+
+<script src="https://code.jquery.com/jquery-3.6.1.min.js"
+        integrity="sha256-o88AwQnZB+VDvE9tvIXrMQaPlFFSUTR+nldQm1LuPXQ=" crossorigin="anonymous">
+</script>
+
+<script nonce="37kg8Oe3ziL/oAdHDkQ7yA==">
+    if (typeof jQuery === 'undefined') {
+        var script = document.createElement('script');
+        script.type = 'text/javascript';
+        script.src = "/static/core/js/jquery-3.6.1.min.js";
+        document.head.appendChild(script);
+    }
+</script>
+
+    
+    <script nonce="37kg8Oe3ziL/oAdHDkQ7yA==">
+        var $ = jQuery;
+    </script>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+
+    <script src="/static/core/js/ajax-csrf-snippet.js"></script>
+    
+    <link rel="stylesheet" href="/static/fontawesomefree/css/all.min.css">
+    <script src="/static/fontawesomefree/js/all.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap-select@1.14.0-beta3/dist/js/bootstrap-select.min.js"></script>
+
+
+    <style nonce="37kg8Oe3ziL/oAdHDkQ7yA==">
+        body {
+            font-family: Exo;}
+    </style>
+
+
+
+
+
+
+
+
+        
+
+
+    <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic">
+    <link href="https://fonts.googleapis.com/css2?family=Exo:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/virtual/css/virtual.css">
+    <script src="https://d3js.org/d3.v5.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/corejs-typeahead/1.3.1/typeahead.bundle.min.js" integrity="sha512-lEb9Vp/rkl9g2E/LdHIMFTqz21+LA79f84gqP75fbimHqVTu6483JG1AwJlWLLQ8ezTehty78fObKupq3HSHPQ==" crossorigin="anonymous"></script>
+    <script src="/static/core/js/moment/min/moment.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/js-cookie@2/src/js.cookie.min.js"></script>
+    <script src="/static/core/js/ajax-csrf-snippet.js" ></script>
+    <script src="/static/virtual/js/virtual.js"></script>
+    
+
+    
+
+    
+    <link rel="canonical" href="https://eccv.ecva.net/Conferences/2026/Workshops">
+
+    <title>2026 Workshops</title>
+</head>
+
+<body>
+<!-- <h1><a href="#" onclick="alert('CSP Test');">CSP Test</a></h1> -->
+
+
+
+
+<div class="noprint">
+    
+        
+            <!--Navbar start-->
+<header>
+    <a href="#child-menu" class="off-screen">Skip to yearly menu bar</a>
+    <a href="#main" class="off-screen">Skip to main content</a>
+    <div id="id_navbar" class="navbar navbar-expand-sm navbar-dark" aria-label="Main Navigation"
+         style="background-color:#212529">
+        <h2 class="off-screen">Main Navigation</h2>
+        <div class="container-fluid">
+            <div><a class="navbar-brand" href="/" aria-label="Home">
+
+                <img src="/static/core/img/eccv-navbar-logo.svg" alt="conference_logo" height="40"></a></div>
+
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarToggler1"
+                    aria-expanded="false" aria-label="Toggle main navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarToggler1">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    
+
+
+    <li class="dropdown-item dropdown pe-3">
+        <a class="nav-link dropdown-toggle border-3  btn btn-primary text-white p-1" style= "background-color: #070bff; font-size: 1.2 em;"
+           href="#"
+           role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Select Year: (2026)
+        </a>
+        <ul class="dropdown-menu">
+            
+    
+        
+            <li class="dropdown-item " >
+                <a class="dropdown-item p-1"
+                   href="/Conferences/2026">2026
+                </a>
+                
+                    <hr class="dropdown-divider" aria-hidden="true">
+                
+            </li>
+        
+
+    
+
+
+
+    
+        
+            <li class="dropdown-item " >
+                <a class="dropdown-item p-1"
+                   href="/Conferences/2024">2024
+                </a>
+                
+                    <hr class="dropdown-divider" aria-hidden="true">
+                
+            </li>
+        
+
+    
+
+
+
+    
+        
+            <li class="dropdown-item " >
+                <a class="dropdown-item p-1"
+                   href="https://eccv2022.ecva.net/">2022
+                </a>
+                
+            </li>
+        
+
+    
+
+
+
+        </ul>
+    </li>
+    
+
+
+
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/MyStuff">
+                    <span >
+                        My Stuff
+                    </span>
+                </a>
+                
+            </li>
+
+        
+
+    
+
+
+
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Profile/create">
+                    <span >
+                        Create Profile
+                    </span>
+                </a>
+                
+            </li>
+
+        
+
+    
+
+
+
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/resetpassword">
+                    <span >
+                        Reset Password
+                    </span>
+                </a>
+                
+            </li>
+
+        
+
+    
+
+
+
+                    
+                </ul>
+
+                
+                <form class="d-flex mx-2" aria-label="Search" role="search" action="/search">
+                    <div class="input-group" role="search" style="outline-color:green;">
+                        <input type="text" class="form-control" placeholder="Search" name="q"
+                               value=""
+                               aria-label="Search" aria-describedby="btnGroupAddon"
+                                id="navbar-search">
+                        <div class="input-group-text btn-primary" id="btnGroupAddon">
+                            <button style="border: none; background-color: transparent; padding: 0;" type="submit" aria-label="execute search">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </button>
+                        </div>
+                    </div>
+                </form>
+                
+
+                
+                    <a href="/accounts/login?nextp=/ " class="navbar-brand"><span
+                            class="fa-solid fa-right-to-bracket"></span> Login</a>
+                
+
+            </div>
+        </div>
+    </div>
+</header>
+<!--Navbar end-->
+        
+    
+</div><!--noprint div-->
+
+<!--This holds the whole page including the navbar-->
+<main id="main">
+    
+        
+            <div class="container-fluid">
+                
+<!--Navbar start-->
+
+
+
+
+<div class="container-fluid">
+
+    <div class="dropdown" id="child-menu">
+        <nav class="align-middle navbar navbar-expand-lg mx-4 border border-3 border-top-0 rounded-bottom"
+             style="min-height: 57px; background-color: #F6f6f6;">
+            <div class="container-fluid">
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarToggler750"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarToggler750">
+                    <ul class="navbar-nav me-auto mb-lg-0">
+                        
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/Dates">
+                    <span >
+                        Dates
+                    </span>
+                </a>
+                
+            </li>
+
+        
+
+    
+
+
+
+    <li class="dropdown-item dropdown pe-3">
+        <a class="nav-link dropdown-toggle  p-1" 
+           href="#"
+           role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Policies
+        </a>
+        <ul class="dropdown-menu">
+            
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/CodeOfConduct">
+                    <span >
+                        Code of Conduct
+                    </span>
+                </a>
+                
+                    <hr class="dropdown-divider" aria-hidden="true">
+                
+            </li>
+
+        
+
+    
+
+
+
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/EthicsGuidelines">
+                    <span >
+                        Ethics Guidelines
+                    </span>
+                </a>
+                
+                    <hr class="dropdown-divider" aria-hidden="true">
+                
+            </li>
+
+        
+
+    
+
+
+
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="https://www.springernature.com/gp/authors/book-authors-code-of-conduct">
+                    <span >
+                        Springer Nature Code of Conduct
+                    </span>
+                </a>
+                
+            </li>
+
+        
+
+    
+
+
+
+        </ul>
+    </li>
+    
+
+
+
+    <li class="dropdown-item dropdown pe-3">
+        <a class="nav-link dropdown-toggle  p-1" 
+           href="#"
+           role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Calls
+        </a>
+        <ul class="dropdown-menu">
+            
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/CallForPapers">
+                    <span >
+                        Call for Papers
+                    </span>
+                </a>
+                
+                    <hr class="dropdown-divider" aria-hidden="true">
+                
+            </li>
+
+        
+
+    
+
+
+
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/CallForWorkshops">
+                    <span >
+                        Call for Workshops
+                    </span>
+                </a>
+                
+                    <hr class="dropdown-divider" aria-hidden="true">
+                
+            </li>
+
+        
+
+    
+
+
+
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/CallForTutorials">
+                    <span >
+                        Call for Tutorials
+                    </span>
+                </a>
+                
+                    <hr class="dropdown-divider" aria-hidden="true">
+                
+            </li>
+
+        
+
+    
+
+
+
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/CallForDemos">
+                    <span >
+                        Call for Demos
+                    </span>
+                </a>
+                
+                    <hr class="dropdown-divider" aria-hidden="true">
+                
+            </li>
+
+        
+
+    
+
+
+
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/CallForDoctoralConsortium">
+                    <span >
+                        Call for Doctoral Consortium
+                    </span>
+                </a>
+                
+                    <hr class="dropdown-divider" aria-hidden="true">
+                
+            </li>
+
+        
+
+    
+
+
+
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/CallForSpeedMentoring">
+                    <span >
+                        Call for Speed Mentoring
+                    </span>
+                </a>
+                
+                    <hr class="dropdown-divider" aria-hidden="true">
+                
+            </li>
+
+        
+
+    
+
+
+
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/CallForArt">
+                    <span >
+                        Call for Art
+                    </span>
+                </a>
+                
+            </li>
+
+        
+
+    
+
+
+
+        </ul>
+    </li>
+    
+
+
+
+    <li class="dropdown-item dropdown pe-3">
+        <a class="nav-link dropdown-toggle  p-1" 
+           href="#"
+           role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Authors
+        </a>
+        <ul class="dropdown-menu">
+            
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/AuthorGuide">
+                    <span >
+                        Submission Guide
+                    </span>
+                </a>
+                
+                    <hr class="dropdown-divider" aria-hidden="true">
+                
+            </li>
+
+        
+
+    
+
+
+
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/SubmissionPolicies">
+                    <span >
+                        Submission Policies & Paper Kit
+                    </span>
+                </a>
+                
+                    <hr class="dropdown-divider" aria-hidden="true">
+                
+            </li>
+
+        
+
+    
+
+
+
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/AuthorPractices">
+                    <span >
+                        Suggested Practices
+                    </span>
+                </a>
+                
+                    <hr class="dropdown-divider" aria-hidden="true">
+                
+            </li>
+
+        
+
+    
+
+
+
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/EthicsGuidelines">
+                    <span >
+                        Ethics Guidelines
+                    </span>
+                </a>
+                
+                    <hr class="dropdown-divider" aria-hidden="true">
+                
+            </li>
+
+        
+
+    
+
+
+
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/FAQs">
+                    <span >
+                        Author FAQs
+                    </span>
+                </a>
+                
+                    <hr class="dropdown-divider" aria-hidden="true">
+                
+            </li>
+
+        
+
+    
+
+
+
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/AuthorContributionTypes">
+                    <span >
+                        Guidance to Authors on Contribution Types
+                    </span>
+                </a>
+                
+            </li>
+
+        
+
+    
+
+
+
+        </ul>
+    </li>
+    
+
+
+
+    <li class="dropdown-item dropdown pe-3">
+        <a class="nav-link dropdown-toggle  p-1" 
+           href="#"
+           role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Reviewers
+        </a>
+        <ul class="dropdown-menu">
+            
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/ReviewerGuide">
+                    <span >
+                        Reviewer Guidelines
+                    </span>
+                </a>
+                
+                    <hr class="dropdown-divider" aria-hidden="true">
+                
+            </li>
+
+        
+
+    
+
+
+
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/ReviewerFAQs">
+                    <span >
+                        Reviewer FAQs
+                    </span>
+                </a>
+                
+                    <hr class="dropdown-divider" aria-hidden="true">
+                
+            </li>
+
+        
+
+    
+
+
+
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/ReviewerContributionTypes">
+                    <span >
+                        Guidance to Reviewers on Contribution Types
+                    </span>
+                </a>
+                
+            </li>
+
+        
+
+    
+
+
+
+        </ul>
+    </li>
+    
+
+
+
+    <li class="dropdown-item dropdown pe-3">
+        <a class="nav-link dropdown-toggle  p-1" 
+           href="#"
+           role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Expo / Sponsors
+        </a>
+        <ul class="dropdown-menu">
+            
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/Sponsors">
+                    <span >
+                        Sponsors
+                    </span>
+                </a>
+                
+                    <hr class="dropdown-divider" aria-hidden="true">
+                
+            </li>
+
+        
+
+    
+
+
+
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/Expo">
+                    <span >
+                        Expo
+                    </span>
+                </a>
+                
+            </li>
+
+        
+
+    
+
+
+
+        </ul>
+    </li>
+    
+
+
+
+    <li class="dropdown-item dropdown pe-3">
+        <a class="nav-link dropdown-toggle  p-1" 
+           href="#"
+           role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Organization
+        </a>
+        <ul class="dropdown-menu">
+            
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/Committees">
+                    <span >
+                        Organizing Committee
+                    </span>
+                </a>
+                
+                    <hr class="dropdown-divider" aria-hidden="true">
+                
+            </li>
+
+        
+
+    
+
+
+
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/AreaChairs">
+                    <span >
+                        Area Chairs
+                    </span>
+                </a>
+                
+            </li>
+
+        
+
+    
+
+
+
+        </ul>
+    </li>
+    
+
+
+
+    <li class="dropdown-item dropdown pe-3">
+        <a class="nav-link dropdown-toggle  p-1" 
+           href="#"
+           role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            ACs & SACs
+        </a>
+        <ul class="dropdown-menu">
+            
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/ACGuideLines">
+                    <span >
+                        Area Chair Guidelines
+                    </span>
+                </a>
+                
+                    <hr class="dropdown-divider" aria-hidden="true">
+                
+            </li>
+
+        
+
+    
+
+
+
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/ACGuidance">
+                    <span >
+                        Guidance to ACs on Contribution Types
+                    </span>
+                </a>
+                
+                    <hr class="dropdown-divider" aria-hidden="true">
+                
+            </li>
+
+        
+
+    
+
+
+
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/SACGuide">
+                    <span >
+                        Senior Area Chair Guidelines
+                    </span>
+                </a>
+                
+            </li>
+
+        
+
+    
+
+
+
+        </ul>
+    </li>
+    
+
+
+
+    <li class="dropdown-item dropdown pe-3">
+        <a class="nav-link dropdown-toggle  p-1" 
+           href="#"
+           role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            What's new
+        </a>
+        <ul class="dropdown-menu">
+            
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/CompleteYourORProfile">
+                    <span >
+                        Completing Your OpenReview Profile
+                    </span>
+                </a>
+                
+                    <hr class="dropdown-divider" aria-hidden="true">
+                
+            </li>
+
+        
+
+    
+
+
+
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/WhatIsNew">
+                    <span >
+                        Overview: What’s new?
+                    </span>
+                </a>
+                
+            </li>
+
+        
+
+    
+
+
+
+        </ul>
+    </li>
+    
+
+
+
+    <li class="dropdown-item dropdown pe-3">
+        <a class="nav-link dropdown-toggle  p-1" 
+           href="#"
+           role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Attend
+        </a>
+        <ul class="dropdown-menu">
+            
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/Hotels">
+                    <span >
+                        Book Hotel
+                    </span>
+                </a>
+                
+                    <hr class="dropdown-divider" aria-hidden="true">
+                
+            </li>
+
+        
+
+    
+
+
+
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/Registration">
+                    <span >
+                        Register
+                    </span>
+                </a>
+                
+                    <hr class="dropdown-divider" aria-hidden="true">
+                
+            </li>
+
+        
+
+    
+
+
+
+    
+        
+            <li class="dropdown-item  pe-2" >
+                <a class="nav-link p-1"  href="/Conferences/2026/DEI">
+                    <span >
+                        Diversity, Equity, and Inclusion
+                    </span>
+                </a>
+                
+            </li>
+
+        
+
+    
+
+
+
+        </ul>
+    </li>
+    
+
+
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </div>
+    <!--Navbar end-->
+
+            </div>
+            <br><br>
+        
+    
+    
+        
+        <div class="container">
+    
+    
+
+    
+    <div class="container">
+        
+            <!--JUst above the HTML in document-snippet.html-->
+            <div> <div>
+<div class="workshops-header">
+<h1>ECCV 2026 Workshops</h1>
+
+<p class="text-muted mb-0">September 8–12, 2026 · Malmö, Sweden<br>
+ </p>
+</div>
+
+<div class="table-responsive rounded">
+<table class="mb-0 table table-bordered table-hover workshops-table">
+	<thead>
+		<tr>
+			<th>Workshop Title</th>
+			<th style="width:18%">Main Organizer (contact)</th>
+			<th style="text-align:center; width:10%">Duration</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td>Agent in World: Living Worlds with Interactive Agents</td>
+			<td><a href="mailto:wangzx1994@gmail.com">Zhixiang Wang</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Third Workshop on Audio-Visual Generation and Learning (AVGenL)</td>
+			<td><a href="mailto:rmira@google.com">Rodrigo Mira</a></td>
+			<td style="text-align:center"><span class="badge-full">Full-day</span></td>
+		</tr>
+		<tr>
+			<td>4th LIMIT Workshop</td>
+			<td><a href="mailto:ryosuke.yamada@aist.go.jp">Ryousuke Yamada</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Embodied Agent and Dialog</td>
+			<td><a href="mailto:happilee12@korea.ac.kr">Leekyeung Han</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>E.T.: Empirical Theory in Representation Learning</td>
+			<td><a href="mailto:j.c.vangemert@tudelft.nl">Jan van Gemert</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Third Workshop on Foundation and Generative Models in Biometrics</td>
+			<td><a href="mailto:hatef.otroshi@idiap.ch">Hatef Otroshi Shahreza</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>UniWorld: Universal Representations for Perception, Reasoning, and World Modeling</td>
+			<td><a href="mailto:whli.bristol@gmail.com">Wei-Hong Li</a></td>
+			<td style="text-align:center"><span class="badge-full">Full-day</span></td>
+		</tr>
+		<tr>
+			<td>CONTEXTUS: Understanding Multi-Actor Scene Interaction in Context</td>
+			<td><a href="mailto:cristina.palmero@kcl.ac.uk">Cristina Palmero</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Human-Centered Multimodal Intelligence in the Wild: Foundation Models and Beyond</td>
+			<td><a href="mailto:tuzhigang@whu.edu.cn">Zhigang Tu</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Data Curation and Augmentation in Medical Imaging</td>
+			<td><a href="mailto:art_jiang@outlook.com">Fengyi Jiang</a></td>
+			<td style="text-align:center"><span class="badge-full">Full-day</span></td>
+		</tr>
+		<tr>
+			<td>2nd Workshop on Benchmarking Evidence-Aligned Multimodal Reasoning (BEAM 2)</td>
+			<td><a href="mailto:laszlojeni@cmu.edu">Laszlo A. Jeni</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Large-scale Video Object Segmentation</td>
+			<td><a href="mailto:henghui.ding@gmail.com">Henghui Ding</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>3rd Workshop on Fairness and Ethics in AI: Facing the ChalLEnge through Model Debiasing (FAILED)</td>
+			<td><a href="mailto:vito.paolo.pastore@unige.it">Vito Paolo Pastore</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>ECCV 2026 Workshop on Visual Persuasion (VisPer)</td>
+			<td><a href="mailto:sem238@pitt.edu">Sina Malakouti</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Workshop on Medical Video Understanding (MedVidU)</td>
+			<td><a href="mailto:anwesa.jhinuk@gmail.com">Anwesa Choudhuri</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Real-World Video Representation Learning</td>
+			<td><a href="mailto:e.talaveramartinez@utwente.nl">Estefania Talavera</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Workshop on Neuromorphic Vision (NeVi)</td>
+			<td><a href="mailto:federico.becattini@unisi.it">Federico Becattini</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Safe World Models for Trustworthy Embodied AI</td>
+			<td><a href="mailto:d.zhang17@imperial.ac.uk">Dandan Zhang</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Computer Vision for MUltimedia Spatial intelligence through Time (MUSTCV, formerly CV4Metaverse)</td>
+			<td><a href="mailto:macri.gianluca@spes.uniud.it">Gianluca Macrì</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Emerging Behaviors in Embodied AI for Achieving Robust Autonomy</td>
+			<td><a href="mailto:farisjanjos@gmail.com">Faris Janjos</a></td>
+			<td style="text-align:center"><span class="badge-full">Full-day</span></td>
+		</tr>
+		<tr>
+			<td>Hyperbolic Deep Learning for Computer Vision: 3rd Beyond Euclidean Workshop</td>
+			<td><a href="mailto:p.s.m.mettes@uva.nl">Pascal Mettes</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Biomedical Image and Signal Computing for Unbiasedness, Interpretability, and Trustworthiness</td>
+			<td><a href="mailto:lanzino@kth.se">Romeo Lanzino</a></td>
+			<td style="text-align:center"><span class="badge-full">Full-day</span></td>
+		</tr>
+		<tr>
+			<td>CVNH – Computer Vision for Natural Heritage</td>
+			<td><a href="mailto:jmvma@dtu.dk">Juan Miguel Valverde</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>The Path to Manufacturing: Evolving 3D Generation to Intelligent Computer-Aided Design</td>
+			<td><a href="mailto:chenyuwang@connect.hku.hk">Chenyu Wang</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Privacy-Preserving Visual Localization and Mapping</td>
+			<td><a href="mailto:torsten.sattler@cvut.cz">Torsten Sattler</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>The 4th AI for Visual Arts Workshop and Challenges (AI4VA)</td>
+			<td><a href="mailto:db2466@bath.ac.uk">Deblina Bhattacharjee</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>The 2nd Workshop on Generative AI for Audio-Visual Content Creation</td>
+			<td><a href="mailto:masato.a.ishii@sony.com">Masato Ishii</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>DriveX – Foundation Models for Autonomous Driving</td>
+			<td><a href="mailto:wz@ucla.edu">Walter Zimmer</a></td>
+			<td style="text-align:center"><span class="badge-full">Full-day</span></td>
+		</tr>
+		<tr>
+			<td>Safe and Defensive Autonomous Driving</td>
+			<td><a href="mailto:cqf@ust.hk">Qifeng Chen</a></td>
+			<td style="text-align:center"><span class="badge-full">Full-day</span></td>
+		</tr>
+		<tr>
+			<td>GAIA 2026: Geospatial AI and Foundation Models</td>
+			<td><a href="mailto:danda.paudel@insait.ai">Danda Paudel</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Workshop on Artificial Intelligence for Multimedia Forensics and Disinformation Detection (AI4MFDD)</td>
+			<td><a href="mailto:v.f.sanchez-silva@warwick.ac.uk">Victor Sanchez</a></td>
+			<td style="text-align:center"><span class="badge-full">Full-day</span></td>
+		</tr>
+		<tr>
+			<td>Instance-Level Recognition and Generation</td>
+			<td><a href="mailto:kordogeo@fel.cvut.cz">Giorgos Kordopatis-Zilos</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>RetailVision7 – Revolutionizing the World of Retail</td>
+			<td><a href="mailto:ehud.barnea@gmail.com">Ehud Barnea</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Low-Level Vision Frontiers with Generative AI, Preference Optimization, and Agentic Systems</td>
+			<td><a href="mailto:xin.li@ustc.edu.cn">Xin Li</a></td>
+			<td style="text-align:center"><span class="badge-full">Full-day</span></td>
+		</tr>
+		<tr>
+			<td>Multimodal Reasoning and Slow Thinking in the Large Model Era: Towards System 2 and Beyond</td>
+			<td><a href="mailto:longxw22@mails.tsinghua.edu.cn">Xinwei Long</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>3rd Workshop on Quantum Computer Vision and Machine Learning (QCVML)</td>
+			<td><a href="mailto:frances.yfy@gmail.com">Frances Yang</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Functionality, Articulation, and Interaction for Modeling and Generating 3D Objects</td>
+			<td><a href="mailto:mza143@sfu.ca">Mingrui Zhao</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>14th International Workshop on Assistive Computer Vision and Robotics</td>
+			<td><a href="mailto:marco.leo@cnr.it">Marco Leo</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>LifeGenIP: Life-Cycle Intellectual Property Governance of Visual Generative Models</td>
+			<td><a href="mailto:ziming.hong@sydney.edu.au">Ziming Hong</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>3rd International Workshop on Privacy-Preserving Computer Vision</td>
+			<td><a href="mailto:sharma.vivek@live.in">Vivek Sharma</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Privacy, Fairness, Accountability and Transparency in Computer Vision (PFATCV)</td>
+			<td><a href="mailto:fani.deligianni@glasgow.ac.uk">Fani Deligianni</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>On-device Embodied World Models</td>
+			<td><a href="mailto:puren.guler@ericsson.com">Püren Güler</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>World Models in the Loop: Towards Application-Driven World Model Evaluation</td>
+			<td><a href="mailto:oduenkel@mpi-inf.mpg.de">Olaf Dünkel</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Perception Test: from Tabletop to City Scale</td>
+			<td><a href="mailto:viorica@google.com">Viorica Patraucean</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>11th Workshop in Computer Vision in Plant Phenotyping and Agriculture</td>
+			<td><a href="mailto:ronjag@dtu.dk">Ronja Güldenring</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>2nd Workshop on Marine Vision</td>
+			<td><a href="mailto:mape@create.aau.dk">Malte Pedersen</a></td>
+			<td style="text-align:center"><span class="badge-full">Full-day</span></td>
+		</tr>
+		<tr>
+			<td>TerraBytes II: Towards Global Datasets and Models for Earth Observation</td>
+			<td><a href="mailto:miko@asterisk.coop">Mikolaj Czerkawski</a></td>
+			<td style="text-align:center"><span class="badge-full">Full-day</span></td>
+		</tr>
+		<tr>
+			<td>AI for Climate and Conservation (AICC)</td>
+			<td><a href="mailto:aleksis.pirinen@ri.se">Aleksis Pirinen</a></td>
+			<td style="text-align:center"><span class="badge-full">Full-day</span></td>
+		</tr>
+		<tr>
+			<td>3rd Workshop on More Exploration, Less Exploitation (MELEX)</td>
+			<td><a href="mailto:vasileios.belagiannis@fau.de">Vasileios Belagiannis</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>AI4M3D: Artificial Intelligence for Medical 3D Vision</td>
+			<td><a href="mailto:e.balloni@pm.univpm.it">Emanuele Balloni</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Observing and Acting as Dexterous Hands</td>
+			<td><a href="mailto:lyang@cuc.edu.cn">Hyung Jin Chang</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Structure-from-Motion in the Age of Deep Learning (SfM-ADL)</td>
+			<td><a href="mailto:federica.arrigoni@polimi.it">Federica Arrigoni</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Uncertainty Quantification for Computer Vision (UNCV)</td>
+			<td><a href="mailto:apilzer@nvidia.com">Andrea Pilzer</a></td>
+			<td style="text-align:center"><span class="badge-full">Full-day</span></td>
+		</tr>
+		<tr>
+			<td>TwinWorld: Visual Intelligence for Built Environment Digital Twins</td>
+			<td><a href="mailto:okw24@cam.ac.uk">Olaf Wysocki</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>11th Workshop and Competition on Affective &amp; Behavior Analysis in-the-wild</td>
+			<td><a href="mailto:d.kollias@qmul.ac.uk">Dimitrios Kollias</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Towards Sim2Real Transfer and Unified Reasoning: 10th AI City Challenge</td>
+			<td><a href="mailto:thtang@nvidia.com">Zheng Tang</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>BioImage Computing</td>
+			<td><a href="mailto:a.f.f.krull@bham.ac.uk">Alexander Krull</a></td>
+			<td style="text-align:center"><span class="badge-full">Full-day</span></td>
+		</tr>
+		<tr>
+			<td>Efficient Visual Generation (EVG)</td>
+			<td><a href="mailto:shiqi.yang147.jp@gmail.com">Shiqi Yang</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>The 2nd Workshop on Curated Data for Efficient Learning (CDEL)</td>
+			<td><a href="mailto:gcaz@mit.edu">George Cazenavette</a></td>
+			<td style="text-align:center"><span class="badge-full">Full-day</span></td>
+		</tr>
+		<tr>
+			<td>Workshop on Visual Perception and Reasoning in the Interactable World</td>
+			<td><a href="mailto:katieluo@stanford.edu">Katie Luo</a></td>
+			<td style="text-align:center"><span class="badge-full">Full-day</span></td>
+		</tr>
+		<tr>
+			<td>CV4GOOD: Computer Vision for Humanitarian Action</td>
+			<td><a href="mailto:pier@thegoodailab.org">Pier Luigi Dovesi</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>3rd Neural SLAM Workshop (NeuSLAM)</td>
+			<td><a href="mailto:m.r.oswald@uva.nl">Martin R. Oswald</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>2nd Workshop on MUCG: Multimodal Large Language Models for Unified Comprehension and Generation</td>
+			<td><a href="mailto:shengqiong.wu@cs.ox.ac.uk">Shengqiong Wu</a></td>
+			<td style="text-align:center"><span class="badge-full">Full-day</span></td>
+		</tr>
+		<tr>
+			<td>Scalable 3D Scene Generation and 3D Geometric Scene Understanding</td>
+			<td><a href="mailto:miaomiao.liu@anu.edu.au">Miaomiao Liu</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>How to Build Effective World Models for Embodied AI</td>
+			<td><a href="mailto:arasouli.ai@gmail.com">Amir Rasouli</a></td>
+			<td style="text-align:center"><span class="badge-full">Full-day</span></td>
+		</tr>
+		<tr>
+			<td>Women in Computer Vision</td>
+			<td><a href="mailto:supatta.viri@gmail.com">Supatta Viriyavisuthisakul</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Workshop on Embodied Multimodal Reasoning in Physical Environments</td>
+			<td><a href="mailto:Li_Shijie@a-star.edu.sg">Shijie Li</a></td>
+			<td style="text-align:center"><span class="badge-full">Full-day</span></td>
+		</tr>
+		<tr>
+			<td>Wild3D: 3D Modeling, Reconstruction, and Generation in the Wild</td>
+			<td><a href="mailto:weichiu@cornell.edu">Wei-Chiu Ma</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Recovering 6D Object Pose</td>
+			<td><a href="mailto:tom.hodan@gmail.com">Tomas Hodan</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Vision for Art and Culture (VISART) VIII</td>
+			<td><a href="mailto:stuart.a.james@durham.ac.uk">Stuart James</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Interactive Social Avatars with the 4th GENEA Gesture Generation Challenge</td>
+			<td><a href="mailto:jomat@meta.com">Joanna Materzyńska</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>3rd Workshop on Explainable CV (eXCV): Challenges and Opportunities in the Era of Foundation Models</td>
+			<td><a href="mailto:mparcham@mpi-inf.mpg.de">Amin Parchami-Araghi</a></td>
+			<td style="text-align:center"><span class="badge-full">Full-day</span></td>
+		</tr>
+		<tr>
+			<td>2nd Workshop on Foundation Data for Industrial Tech Transfer</td>
+			<td><a href="mailto:gatheluck@gmail.com">Yoshihiro Fukuhara</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Workshop on Geometric Intelligence: From Vision to Scientific Discovery</td>
+			<td><a href="mailto:lbastian@ic.uc.uk">Lennart Bastian</a></td>
+			<td style="text-align:center"><span class="badge-full">Full-day</span></td>
+		</tr>
+		<tr>
+			<td>Wearables AI Workshop: Towards Building Real-time Multimodal Contextual Assistants</td>
+			<td><a href="mailto:shanemoon@meta.com">Seungwhan Moon</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>3D in the Era of World Models</td>
+			<td><a href="mailto:hwjiang1510@gmail.com">Hanwen Jiang</a></td>
+			<td style="text-align:center"><span class="badge-full">Full-day</span></td>
+		</tr>
+		<tr>
+			<td>OpenSUN3D: Workshop and Challenge on Open-World 3D Scene Understanding and Representations</td>
+			<td><a href="mailto:francis.engelmann@usi.ch">Francis Engelmann</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Physical AI: Understanding and Building the Physical World</td>
+			<td><a href="mailto:lanyushi15@gmail.com">Yushi Lan</a></td>
+			<td style="text-align:center"><span class="badge-full">Full-day</span></td>
+		</tr>
+		<tr>
+			<td>Multimodal Digital Agents Workshop</td>
+			<td><a href="mailto:piperw@allenai.org">Piper Wolters</a></td>
+			<td style="text-align:center"><span class="badge-full">Full-day</span></td>
+		</tr>
+		<tr>
+			<td>3rd Workshop on Computer Vision for Ecology</td>
+			<td><a href="mailto:chaenayo@mit.edu">Julia Chae</a></td>
+			<td style="text-align:center"><span class="badge-full">Full-day</span></td>
+		</tr>
+		<tr>
+			<td>Human–Scene Interaction (HSI): Towards Scene-Aware Motion, Communication, and Embodied Agents</td>
+			<td><a href="mailto:deichler@kth.se">Anna Deichler</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Event-Based Multimodal Vision: Imaging, Perception, and Understanding</td>
+			<td><a href="mailto:hyzhouboy@gmail.com">Hanyu Zhou</a></td>
+			<td style="text-align:center"><span class="badge-full">Full-day</span></td>
+		</tr>
+		<tr>
+			<td>Human-inspired Computer Vision</td>
+			<td><a href="mailto:lucia.schiatti@iit.it">Lucia Schiatti</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Human Motion-Informed World Models and Socially Intelligent Action</td>
+			<td><a href="mailto:yufei.zhu@oru.se">Yufei Zhu</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Human Motion in Real-World and Clinical Setting – Benchmark and Challenge on Parkinsonian Gait</td>
+			<td><a href="mailto:taati@cs.toronto.edu">Babak Taati</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>3D Human Understanding (Third Edition)</td>
+			<td><a href="mailto:rawalkhirodkar@gmail.com">Rawal Khirodkar</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Medical Foundation Models and Benchmarks</td>
+			<td><a href="mailto:xiangteng.he@ubc.ca">Xiangteng He</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>The 3rd Workshop and Challenge on Unlearning and Model Editing (U&amp;ME)</td>
+			<td><a href="mailto:masi@di.uniroma1.it">Iacopo Masi</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Force-Grounded, Cross-View Articulated Manipulation</td>
+			<td><a href="mailto:zbauer@ethz.ch">Zuria Bauer</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>ViLMa – 2nd Workshop on Visual Localization and Mapping: From Optimization to 3D Foundation Models</td>
+			<td><a href="mailto:niclas.zeller@h-ka.de">Niclas Zeller</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Visual Object Tracking and Segmentation Challenge VOTS2026 Workshop</td>
+			<td><a href="mailto:matej.kristan@fri.uni-lj.si">Matej Kristan</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>SLoMO: Story-Level Movie Understanding and Audio Description</td>
+			<td><a href="mailto:jyx@robots.ox.ac.uk">Junyu Xie</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+		<tr>
+			<td>Workshop on Human-AI Co-Creation</td>
+			<td><a href="mailto:ywang@fbk.eu">Yiming Wang</a></td>
+			<td style="text-align:center"><span class="badge-half">Half-day</span></td>
+		</tr>
+	</tbody>
+</table>
+</div>
+</div>
+</div>
+        
+    </div>
+
+
+
+    
+        </div>
+    
+
+</main>
+<!--END BLOCK CONTENT-->
+
+
+<!--Footer for the edit button-->
+
+
+<script nonce="37kg8Oe3ziL/oAdHDkQ7yA==">
+
+    $(function () {
+        if ($(".editable").length == 0) {
+            $("#editFooter").hide();
+        }
+
+        // Event bindings for edit buttons
+        $('.startEditBtn').on('click', function() {
+            start_edit();
+        });
+        
+        $('.stopEditBtn').on('click', function() {
+            stop_edit();
+        });
+        $('#id_accepted_terms_and_conditions').on('change', function() {
+            this.form.submit();
+        });
+        $('.accepted_terms_and_conditions').on('change', function() {
+            this.form.submit();
+        });
+        $('.workshopstatus').on('change', function() {
+            changeStatus(this);
+        });
+        $('.action-select').on('change', function() {
+            actionChanged(this);
+        });
+        $('.extra').on('change', function() {
+            extraChanged(this);
+        });
+        $('.filter_workshop').on('change', function() {
+            this.form.submit();
+        });
+        $('.volunteer-status, .recommendation-letter-status').on('change', function() {
+            setStatus(this);
+        });
+        $('.status-form-show').on('change', function() {
+            this.form.submit();
+        });
+        $('.download-form-download').on('change', function() {
+            this.form.submit();
+        });
+        $('.presentation-type-form-presentation-type').on('change', function() {
+            this.form.submit();
+        });
+        $('.export-form-resource').on('change', function() {
+            showFieldsForResource(this.value);
+        });
+        $('.import-form-resource').on('change', function() {
+            showFieldsForResource(this.value);
+        });
+        $('.vol-email-form-to, .vol-email-form-template').on('change', function() {
+            this.form.submit();
+        });
+        $('.organizer-alert').on('click', function() {
+            getUserCreateForm(this.href);
+        });
+    })
+</script>
+
+<script src="/static/core/js/fastclick.min.js" ></script>
+
+<!--We don't know if there are editable tags on the page until after the django template engine has rendered the page. So,
+test in javascript for "editable" tags and if present, load the ckeditor engine dynamically. -->
+
+<script nonce="37kg8Oe3ziL/oAdHDkQ7yA==">
+    if (document.getElementsByClassName('editable').length > 0) {
+        var script = document.createElement("script");
+        script.type = "text/javascript";
+        script.src = "/static/core/ckeditor/4.18/ckeditor.js";    // use this for linked script
+      script.onload = function () {
+        console.log("ckeditor loaded");
+        // Initial setup when each editor is ready
+        CKEDITOR.on("instanceReady", function (e) {
+          updateToggleDocName(e.editor);
+        });
+
+        // React to any editor entering/leaving read-only
+        CKEDITOR.on("readOnly", function (e) {
+          updateToggleDocName(e.editor);
+        });
+      };
+        document.body.appendChild(script);
+    }
+
+    function updateToggleDocName(editor) {
+      var id = editor && editor.name;
+      if (!id || id.indexOf("id_") !== 0) return;
+
+      var doc_name_element = document.getElementById("document_name_" + id.slice(3));
+      console.log(doc_name_element);
+      if (!doc_name_element) return;
+
+      doc_name_element.style.display = editor.readOnly ? "none" : "block";
+    }
+
+</script>
+
+
+<script nonce="37kg8Oe3ziL/oAdHDkQ7yA==">
+    function fetchContent() {
+        $(".editable").each(function (index) {
+            var myself = this;
+            var docvID = this.getAttribute('id').replace("id_", "");
+            var blurbtext = this.getAttribute("blurbtext");
+            $.ajax({
+                url: "/Admin/RetrieveDocumentVersion",
+                type: "POST",
+                data: {
+                    docvID: docvID,
+                    blurbtext: blurbtext,
+                    csrfmiddlewaretoken: csrftoken,
+                },
+                success: function (data, textStatus, jqXHR) {
+                    myself.setAttribute("contenteditable", "true");
+                    myself.innerHTML = data;
+                    CKEDITOR.inline(myself.id);
+                },
+            });
+        })
+    }
+
+    $("#nopageedit").hide();
+
+    function start_edit() {
+
+        $(".editable").addClass("warning-ring");
+
+        //At the beginning of an edit, we need to replace the content of the
+        //editable div with it's databased content in order to preserve the
+        //template tags. We want the tag, not the rendered tag.
+
+        /* You must remove any countdown.js timers on the page before replacing the page with it's
+        document version otherwise, Javascript will throw an exception.  */
+
+
+        $("[class$='-countdown']").parent().remove();
+        fetchContent();
+        $(".editable").attr("onblur", "ckeditorsave(this)");
+        window.status.bold();
+        window.status = "Click outside the editable area to save. Changes are LIVE!! Refresh page to discard changes.";
+        $("#editpage").hide();
+        $("#noeditpage").show();
+    }
+
+
+    function stop_edit() {
+        ckeditorsave();
+        $("#noeditpage").hide();
+        $("#editpage").show();
+        window.location.reload();
+    }
+
+    function ckeditorsave(event) {
+        for (var name in CKEDITOR.instances) {
+            if (CKEDITOR.instances[name].checkDirty()) {
+                editor = CKEDITOR.instances[name];
+                saveEditable(editor);
+            }
+        }
+    }
+
+    function saveEditable(editor) {
+        var content = editor.getData();
+        var contentId = editor.name;
+        var pageId = window.location.pathname;
+        var originalContent = "N/A";
+        var documentversion = editor.container.getAttribute("id").replace("id_", "");
+        var blurbtext = editor.container.getAttribute("blurbtext");
+        if (contentId.match(/-aloha$/gi)) {
+            contentId = contentId.replace(/-aloha/gi, '');
+        }  /*I'm not sure what this does but it seems like it would matter*/
+        var request = jQuery.ajax({
+            url: "/Admin/SaveDocument",
+            type: "POST",
+            async: false,
+            data: {
+                content: content,
+                originalContent: originalContent,
+                contentId: contentId,
+                pageId: pageId,
+                documentversion: documentversion,
+                blurbtext: blurbtext,
+                csrfmiddlewaretoken: csrftoken
+            },
+            success: function (data) {
+                if (data['message']) {
+                    alert(data['message']);
+                }
+            },
+            error: function (xqXHR, textStatus) {
+                window.status = textStatus;
+                debugger;
+            }
+
+        });
+
+    };
+
+
+</script>
+
+<script nonce="37kg8Oe3ziL/oAdHDkQ7yA==">
+    jQuery(document).ajaxSend(function (event, xhr, settings) {
+        function getCookie(name) {
+            var cookieValue = null;
+            if (document.cookie && document.cookie != '') {
+                var cookies = document.cookie.split(';');
+                for (var i = 0; i < cookies.length; i++) {
+                    var cookie = jQuery.trim(cookies[i]);
+                    // Does this cookie string begin with the name we want?
+                    if (cookie.substring(0, name.length + 1) == (name + '=')) {
+                        cookieValue = decodeURIComponent(cookie.substring(name.length + 1));
+                        break;
+                    }
+                }
+            }
+            return cookieValue;
+        }
+
+        function sameOrigin(url) {
+            // url could be relative or scheme relative or absolute
+            var host = document.location.host; // host + port
+            var protocol = document.location.protocol;
+            var sr_origin = '//' + host;
+            var origin = protocol + sr_origin;
+            // Allow absolute or scheme relative URLs to same origin
+            return (url == origin || url.slice(0, origin.length + 1) == origin + '/') ||
+                (url == sr_origin || url.slice(0, sr_origin.length + 1) == sr_origin + '/') ||
+                // or any other URL that isn't scheme relative or absolute i.e relative.
+                !(/^(\/\/|http:|https:).*/.test(url));
+        }
+
+        function safeMethod(method) {
+            return (/^(GET|HEAD|OPTIONS|TRACE)$/.test(method));
+        }
+
+        if (!safeMethod(settings.type) && sameOrigin(settings.url)) {
+            xhr.setRequestHeader("X-CSRFToken", getCookie('csrftoken'));
+        }
+    });
+</script>
+
+
+
+
+
+<div id="successful-page-load" class='hidden'>Successful Page Load</div>
+
+
+
+
+
+    
+        <link href="/static/conf_gdpr/css/conf_gdpr.css" rel="stylesheet">
+        <div id="cookie-bar" style="z-index: 8">
+            <table class="gdpr-statement">
+                <col>
+                <col style="width:120px">
+                <tr>
+                    <td style="padding:5px">
+                        ECCV uses cookies for essential functions only. We do not sell your personal
+                        information.
+                        <a href="/public/PrivacyPolicy">Our Privacy Policy &raquo;&nbsp;</a>
+                    </td>
+                    <td>
+                        <button float-end class="btn btn-light btn-sm btn btn-outline-dark" id="accept_cookies_button" >Accept</button>
+                           
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+        <script nonce="37kg8Oe3ziL/oAdHDkQ7yA==">
+            function accept_cookies() {
+
+                $.ajax({
+                    method: "POST",
+                    url: "/conf_gdpr/accept",
+                    data: {
+                        csrfmiddlewaretoken: csrftoken,
+                    },
+                }).done(function (data) {
+                    console.log(data);
+                    $("#cookie-bar").fadeOut();
+                }).fail(function (jqXHR, textStatus) {
+                    alert(textStatus);
+                });
+            }
+            $("#accept_cookies_button").on("click", () => {
+                accept_cookies();
+            });
+        </script>
+
+    
+
+
+
+
+
+
+
+
+<br>
+<div class="noprint">
+    <footer id="bootstrap-footer" class="text-center text-lg-start bg-light text-muted">
+
+        <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+            <div>
+             <h5><a href="/Help/Contact">Contact ECCV</a></h5>
+
+            </div>
+        </div>
+        <!-- Copyright -->
+    </footer>
+</div>
+<!-- Footer -->
+
+
+<!-- Footer -->
+
+</body>
+</html>

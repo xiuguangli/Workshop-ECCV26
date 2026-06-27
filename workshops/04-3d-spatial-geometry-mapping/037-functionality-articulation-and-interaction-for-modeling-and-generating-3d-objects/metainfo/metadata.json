@@ -1,0 +1,89 @@
+{
+  "id": 37,
+  "slug": "functionality-articulation-and-interaction-for-modeling-and-generating-3d-objects",
+  "title": "Functionality, Articulation, and Interaction for Modeling and Generating 3D Objects",
+  "short_name": null,
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://diliash.github.io/fai_eccv_workshop_2026/",
+  "main_organizer": "Mingrui Zhao",
+  "main_contact_email": "mza143@sfu.ca",
+  "organizers": [
+    {
+      "name": "Mingrui Zhao",
+      "role": "main organizer",
+      "email": "mza143@sfu.ca",
+      "affiliation": "Simon Fraser University"
+    }
+  ],
+  "topics_zh": [
+    "三维视觉"
+  ],
+  "topics_en": [
+    "3d vision"
+  ],
+  "summary_zh": "FAI 2026 研讨会关注可交互、可动三维物体的建模与生成，探究物体功能性、关节活动性及其物理响应。本研讨会投稿为非正式出版（Non-archival），学术论文投稿截止日期为 2026-07-24。",
+  "summary_en": "This workshop centers on 3d vision in the context of \"Functionality, Articulation, and Interaction for Modeling and Generating 3D Objects\". The ECCV 2026 official workshops page currently confirms it as a half-day event. This workspace also adds openly downloadable representative papers because many official accepted-paper lists are not yet public.",
+  "cfp_url": "https://diliash.github.io/fai_eccv_workshop_2026/#cfp",
+  "submission_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/FAI",
+  "important_dates": {
+    "submission_deadline": "2026-07-24",
+    "notification_date": "2026-08-07",
+    "camera_ready": "2026-08-15",
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": false,
+    "has_keynote": true,
+    "has_panel": true,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://diliash.github.io/fai_eccv_workshop_2026/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2604.11038",
+      "title": "EgoFun3D: Modeling Interactive Objects from Egocentric Videos using Function Templates",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2604.11038",
+      "pdf_url": "https://arxiv.org/pdf/2604.11038.pdf",
+      "pdf_path": "papers/01-2604.11038/2604.11038.pdf",
+      "metadata_path": "papers/01-2604.11038/paper_metadata.json",
+      "interpretation_path": "papers/01-2604.11038/paper_interpretation.md",
+      "publish_date": "2026-04-13",
+      "citation_count": 0,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Functionality, Articulation, and Interaction for Modeling and Generating 3D Objects”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Functionality, Articulation, and Interaction for Modeling and Generating 3D Objects"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [],
+  "status": "enriched"
+}

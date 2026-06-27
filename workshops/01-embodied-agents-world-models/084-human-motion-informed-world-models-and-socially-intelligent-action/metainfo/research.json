@@ -1,0 +1,209 @@
+{
+  "workshop_id": 84,
+  "title": "Human Motion-Informed World Models and Socially Intelligent Action",
+  "short_name": "HuMoWM",
+  "edition_number": 1,
+  "official_workshop_url": "https://human-motion-world-model.github.io/",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "half-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Yasamin Borhani",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "EPFL"
+    },
+    {
+      "name": "Mariam Hassan",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "EPFL"
+    },
+    {
+      "name": "Yang Gao",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "EPFL"
+    },
+    {
+      "name": "Yi Yang",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "KTH / Scania"
+    },
+    {
+      "name": "Yufei Zhu",
+      "role": "organizer",
+      "email": "yufei.zhu@oru.se",
+      "affiliation": "Örebro University"
+    },
+    {
+      "name": "Andrey Rudenko",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "TU Munich"
+    },
+    {
+      "name": "Wanyu Ma",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "The Chinese University of Hong Kong"
+    },
+    {
+      "name": "Achim J. Lilienthal",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "TU Munich"
+    },
+    {
+      "name": "Martin Magnusson",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Örebro University"
+    },
+    {
+      "name": "Chuan Guo",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Meta Reality Labs"
+    },
+    {
+      "name": "Narūnas Vaškevicius",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Bosch Center for Artificial Intelligence"
+    },
+    {
+      "name": "Luigi Palmieri",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Bosch Center for Artificial Intelligence"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": "2026-07-26",
+    "notification_date": "2026-08-08",
+    "camera_ready": "2026-08-15",
+    "workshop_date": null,
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": "<1月",
+  "days_until_deadline": 30,
+  "tracks": [
+    "Archival submissions",
+    "Non-archival submissions"
+  ],
+  "challenges": [],
+  "challenge_details": [],
+  "prizes": "Best Paper Presentation & Award listed; amount not public.",
+  "related_resources": [
+    "https://human-motion-world-model.github.io/",
+    "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/HuMoWM"
+  ],
+  "papers": [
+    {
+      "paper_id": "2409.12278",
+      "title": "Making Large Language Models into World Models with Precondition and Effect Knowledge",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2409.12278",
+      "pdf_url": "https://arxiv.org/pdf/2409.12278.pdf",
+      "pdf_path": "papers/01-2409.12278/2409.12278.pdf",
+      "metadata_path": "papers/01-2409.12278/paper_metadata.json",
+      "interpretation_path": "papers/01-2409.12278/paper_interpretation.md",
+      "publish_date": "2024-09-18",
+      "citation_count": 20,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Human Motion-Informed World Models and Socially Intelligent Action”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Human Motion-Informed World Models and Socially Intelligent Action"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "Archival and non-archival submissions, official ECCV format, up to 7 pages excluding references.",
+    "review_type": "double-blind peer review",
+    "publication_venue": "ECCV 2026 Workshop Proceedings for accepted archival papers; non-archival papers presented but not in proceedings",
+    "double_blind": true,
+    "supplementary_allowed": null,
+    "arxiv_policy": null
+  },
+  "keynotes": [
+    {
+      "speaker_name": "Gerard Pons-Moll",
+      "affiliation": "University of Tübingen",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Matthieu Cord",
+      "affiliation": "Sorbonne University / valeo.ai",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Lingni Ma",
+      "affiliation": "Meta Reality Labs",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Yuji Yasui",
+      "affiliation": "Honda R&D",
+      "talk_title": null,
+      "speaker_homepage": null
+    }
+  ],
+  "previous_editions": [],
+  "previous_winners": [],
+  "previous_top_scores": [],
+  "trend_analysis": null,
+  "participation_feasibility": {
+    "participation_difficulty": "中等偏高",
+    "required_compute": "单卡到多卡",
+    "required_expertise": [
+      "human motion modeling",
+      "world models",
+      "embodied AI",
+      "trajectory forecasting"
+    ],
+    "data_availability": "论文投稿为主；无公开 challenge 数据集要求",
+    "baseline_availability": false,
+    "team_size_recommendation": "1-3 人",
+    "estimated_time_investment": "3-5 周",
+    "registration_required": false,
+    "registration_url": null,
+    "deadline_urgency": "<1月",
+    "days_until_deadline": 30,
+    "is_deadline_passed": false
+  },
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方列表确认标题、半天时长与主联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://human-motion-world-model.github.io/",
+      "accessed_at": "2026-06-26",
+      "note": "官网确认主题、投稿要求、日期、keynotes、schedule、organizers 和 OpenReview。"
+    },
+    {
+      "type": "openreview",
+      "url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/HuMoWM",
+      "accessed_at": "2026-06-26",
+      "note": "OpenReview group 和 submission invitation 确认投稿入口及截止时间。"
+    }
+  ],
+  "gaps": [
+    "Workshop Day 仍写 ECCV 2026 / Exact date TBA。",
+    "supplementary、arXiv policy 和 award amount 未公开。"
+  ],
+  "student_action_items": [
+    "7月26日前准备 7 页以内 ECCV 格式论文，明确 archival/non-archival。",
+    "如果做自动驾驶/机器人方向，突出 human motion 如何改善 prediction/planning。"
+  ],
+  "last_verified_at": "2026-06-26",
+  "evidence_note": "Only public and verifiable information clearly tied to ECCV 2026 was recorded; uncertain fields remain null."
+}

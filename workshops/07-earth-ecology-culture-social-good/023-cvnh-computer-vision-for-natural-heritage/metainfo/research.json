@@ -1,0 +1,188 @@
+{
+  "workshop_id": 23,
+  "title": "CVNH – Computer Vision for Natural Heritage",
+  "short_name": "CVNH",
+  "edition_number": 1,
+  "official_workshop_url": "https://computer-vision-for-natural-heritage.github.io/",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "half-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Juan Miguel Valverde",
+      "role": "main organizer",
+      "email": "jmvma@dtu.dk",
+      "affiliation": "Technical University of Denmark"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": "2026-07-08",
+    "notification_date": null,
+    "camera_ready": null,
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": "可参赛",
+  "days_until_deadline": 12,
+  "tracks": [
+    "Main Paper Track"
+  ],
+  "challenges": [
+    "Foram2026",
+    "MuseumSCAT2026"
+  ],
+  "challenge_details": [
+    {
+      "challenge_name": "Foram2026",
+      "challenge_url": "https://computer-vision-for-natural-heritage.github.io/",
+      "platform": "Custom / GitHub",
+      "registration_url": "https://computer-vision-for-natural-heritage.github.io/",
+      "registration_deadline": null,
+      "submission_deadline": "2026-07-08",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "dataset": {
+        "name": "Foraminifera microCT 3D scan dataset",
+        "download_url": "https://computer-vision-for-natural-heritage.github.io/",
+        "size": "Heterogeneous 3D microCT scans",
+        "format": "TIFF / 3D arrays",
+        "license": "open",
+        "requires_application": false
+      },
+      "evaluation": {
+        "metrics": [
+          "Precision",
+          "Recall",
+          "F1-Score"
+        ],
+        "evaluation_server_url": null,
+        "test_set_availability": "submission-based"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": null,
+      "prizes": {
+        "has_prize": false,
+        "total_amount": "Joint paper authorship",
+        "breakdown": null
+      },
+      "rules_url": "https://computer-vision-for-natural-heritage.github.io/"
+    },
+    {
+      "challenge_name": "MuseumSCAT2026",
+      "challenge_url": "https://www.kaggle.com/competitions/museumscat-eccv26",
+      "platform": "Kaggle",
+      "registration_url": "https://www.kaggle.com/competitions/museumscat-eccv26",
+      "registration_deadline": null,
+      "submission_deadline": "2026-07-08",
+      "max_submissions_per_day": 5,
+      "team_limit": null,
+      "dataset": {
+        "name": "Danish Dung Beetle specimen labels dataset",
+        "download_url": "https://www.kaggle.com/competitions/museumscat-eccv26",
+        "size": "Thousands of museum specimen label images",
+        "format": "PNG / JPEG / Text",
+        "license": "open",
+        "requires_application": false
+      },
+      "evaluation": {
+        "metrics": [
+          "Word Error Rate (WER)",
+          "Character Error Rate (CER)"
+        ],
+        "evaluation_server_url": null,
+        "test_set_availability": "hidden"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": "https://www.kaggle.com/competitions/museumscat-eccv26/leaderboard",
+      "prizes": {
+        "has_prize": false,
+        "total_amount": "Joint paper authorship",
+        "breakdown": null
+      },
+      "rules_url": "https://www.kaggle.com/competitions/museumscat-eccv26"
+    }
+  ],
+  "prizes": "Joint paper authorship invitation for top teams",
+  "related_resources": [
+    "https://computer-vision-for-natural-heritage.github.io/",
+    "https://www.kaggle.com/competitions/museumscat-eccv26"
+  ],
+  "papers": [
+    {
+      "paper_id": "2508.00849",
+      "title": "A Modular, Low-Cost IoT System for Environmental and Behavioural Monitoring in Cultural Heritage Sites",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2508.00849",
+      "pdf_url": "https://arxiv.org/pdf/2508.00849.pdf",
+      "pdf_path": "papers/01-2508.00849/2508.00849.pdf",
+      "metadata_path": "papers/01-2508.00849/paper_metadata.json",
+      "interpretation_path": "papers/01-2508.00849/paper_interpretation.md",
+      "publish_date": "2025-07-11",
+      "citation_count": 2,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“CVNH – Computer Vision for Natural Heritage”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "CVNH – Computer Vision for Natural Heritage"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "ECCV format, up to 14 pages",
+    "review_type": "peer review",
+    "publication_venue": "ECCV 2026 workshop proceedings",
+    "double_blind": true,
+    "supplementary_allowed": true,
+    "arxiv_policy": true
+  },
+  "keynotes": [],
+  "previous_editions": [],
+  "participation_feasibility": {
+    "participation_difficulty": "高",
+    "required_compute": "单卡到多卡",
+    "required_expertise": [
+      "OCR / transcription",
+      "3D image classification",
+      "specimen analysis"
+    ],
+    "data_availability": "公开",
+    "baseline_availability": null,
+    "team_size_recommendation": "2-3 人",
+    "estimated_time_investment": "2-4 周",
+    "registration_required": true,
+    "registration_url": "https://openreview.net/group?id=ECCV2026/Workshop/CVNH",
+    "deadline_urgency": "可参赛",
+    "days_until_deadline": 12,
+    "is_deadline_passed": false
+  },
+  "student_action_items": [
+    "在 Kaggle 上注册账号并参加 MuseumSCAT2026 丹麦粪金龟标本标签 OCR 挑战",
+    "下载 Foram2026 的有孔虫 3D microCT 扫描数据集并配置基准",
+    "准备 14 页的学术论文在 7月8日前提交至 OpenReview 平台"
+  ],
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://computer-vision-for-natural-heritage.github.io/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "gaps": [
+    "important_dates.notification_date",
+    "important_dates.camera_ready"
+  ],
+  "last_updated": "2026-06-26"
+}

@@ -1,0 +1,65 @@
+{
+  "paper_id": "2402.12095",
+  "title": "Major TOM: Expandable Datasets for Earth Observation",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2402.12095",
+  "pdf_url": "https://arxiv.org/pdf/2402.12095.pdf",
+  "pdf_path": "papers/01-2402.12095/2402.12095.pdf",
+  "metadata_path": "papers/01-2402.12095/paper_metadata.json",
+  "interpretation_path": "papers/01-2402.12095/paper_interpretation.md",
+  "publish_date": "2024-02-19",
+  "citation_count": 33,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“TerraBytes II: Towards Global Datasets and Models for Earth Observation”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "TerraBytes II: Towards Global Datasets and Models for Earth Observation",
+  "authors": [
+    {
+      "name": "Alistair Francis",
+      "affiliations": []
+    },
+    {
+      "name": "Mikolaj Czerkawski",
+      "affiliations": []
+    }
+  ],
+  "abstract": "Deep learning models are increasingly data-hungry, requiring significant resources to collect and compile the datasets needed to train them, with Earth Observation (EO) models being no exception. However, the landscape of datasets in EO is relatively atomised, with interoperability made difficult by diverse formats and data structures. If ever larger datasets are to be built, and duplication of effort minimised, then a shared framework that allows users to combine and access multiple datasets is needed. Here, Major TOM (Terrestrial Observation Metaset) is proposed as this extensible framework. Primarily, it consists of a geographical indexing system based on a set of grid points and a metadata structure that allows multiple datasets with different sources to be merged. Besides the specification of Major TOM as a framework, this work also presents a large, open-access dataset, MajorTOM-Core, which covers the vast majority of the Earth's land surface. This dataset provides the community with both an immediately useful resource, as well as acting as a template for future additions to the Major TOM ecosystem. Access: https://huggingface.co/Major-TOM",
+  "tldr": "[research paper] Major TOM introduces a standardized, extensible framework for Earth Observation (EO) datasets using a global grid-based indexing system and unified metadata to enable interoperability across diverse EO data sources. The framework supports scalable, reproducible dataset construction and combines multiple data modalities (e.g., Sentinel-2, SAR) into a single coherent metaset, with MajorTOM-Core providing over 2 trillion pixels of Sentinel-2 imagery across nearly all terrestrial land areas—representing the largest open-access EO dataset to date—while enabling future expansion via modular, interoperable design.",
+  "categories": [
+    "cs.CV",
+    "cs.DB"
+  ],
+  "keywords": [
+    "geographical indexing",
+    "open-access datasets",
+    "multimodal EO data fusion",
+    "grid-based data standardization",
+    "large-scale Earth observation preprocessing"
+  ],
+  "venue": "IEEE International Geoscience and Remote Sensing Symposium",
+  "journal_name": "IGARSS 2024 - 2024 IEEE International Geoscience and Remote Sensing Symposium",
+  "token_count": 7008,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces Major TOM, a novel, flexible framework and the largest openly available Sentinel-2 dataset (MajorTOM-Core), addressing the problem of fragmented, project-specific EO datasets by enabling scalable, interoperable, and geographically structured data sharing for large-scale Earth observation model training.",
+      "token_count": 801
+    },
+    {
+      "name": "Related Work",
+      "tldr": "This paper addresses the critical gap in Earth observation datasets by proposing MajorTOM—a globally comprehensive, scalable, and multi-modal dataset that overcomes the geographic limitations, limited sample sizes, and narrow task focus of existing large-scale EO datasets, thereby enabling more robust and generalizable deep learning applications in Earth observation.",
+      "token_count": 1614
+    },
+    {
+      "name": "Design of MajorTOM",
+      "tldr": "The Major TOM grid uses a simple, uniform nominal spacing $D$ (set to 10 km) to define a scalable, equidistant sampling grid over the Earth's surface, ensuring consistent and distortion-minimized indexing across data sources without imposing a specific projection.",
+      "token_count": 1321
+    },
+    {
+      "name": "Major TOM Datasets",
+      "tldr": "The MajorTOM-Core dataset is the largest ever Sentinel-2 dataset, comprising 2.25 million cloud-free image samples covering nearly half the Earth's surface with high-quality, minimally processed geospatial data, while MajorTOM-LUCAS-2018 provides ground control for heterogeneous geospatial data integration.",
+      "token_count": 1113
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

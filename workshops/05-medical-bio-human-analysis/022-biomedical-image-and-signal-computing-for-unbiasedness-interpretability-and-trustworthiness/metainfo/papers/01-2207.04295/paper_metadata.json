@@ -1,0 +1,83 @@
+{
+  "paper_id": "2207.04295",
+  "title": "Explainable AI (XAI) in Biomedical Signal and Image Processing: Promises and Challenges",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2207.04295",
+  "pdf_url": "https://arxiv.org/pdf/2207.04295.pdf",
+  "pdf_path": "papers/01-2207.04295/2207.04295.pdf",
+  "metadata_path": "papers/01-2207.04295/paper_metadata.json",
+  "interpretation_path": "papers/01-2207.04295/paper_interpretation.md",
+  "publish_date": "2022-07-09",
+  "citation_count": 10,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Biomedical Image and Signal Computing for Unbiasedness, Interpretability, and Trustworthiness”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Biomedical Image and Signal Computing for Unbiasedness, Interpretability, and Trustworthiness",
+  "authors": [
+    {
+      "name": "Guang Yang",
+      "affiliations": []
+    },
+    {
+      "name": "Arvind Rao",
+      "affiliations": []
+    },
+    {
+      "name": "Christine Fernandez-Maloigne",
+      "affiliations": []
+    },
+    {
+      "name": "Vince Calhoun",
+      "affiliations": []
+    },
+    {
+      "name": "Gloria Menegaz",
+      "affiliations": []
+    }
+  ],
+  "abstract": "Artificial intelligence has become pervasive across disciplines and fields, and biomedical image and signal processing is no exception. The growing and widespread interest on the topic has triggered a vast research activity that is reflected in an exponential research effort. Through study of massive and diverse biomedical data, machine and deep learning models have revolutionized various tasks such as modeling, segmentation, registration, classification and synthesis, outperforming traditional techniques. However, the difficulty in translating the results into biologically/clinically interpretable information is preventing their full exploitation in the field. Explainable AI (XAI) attempts to fill this translational gap by providing means to make the models interpretable and providing explanations. Different solutions have been proposed so far and are gaining increasing interest from the community. This paper aims at providing an overview on XAI in biomedical data processing and points to an upcoming Special Issue on Deep Learning in Biomedical Image and Signal Processing of the IEEE Signal Processing Magazine that is going to appear in March 2022.",
+  "tldr": "This survey paper synthesizes Explainable AI (XAI) methodologies in biomedical signal and image processing, highlighting the gap between deep learning's performance and clinical interpretability. It identifies key challenges such as data heterogeneity, noise, and lack of validation, and reviews post-hoc XAI techniques like SHAP, LIME, Grad-CAM, and DeepLIFT, emphasizing their limitations in biomedical contexts where biological plausibility and uncertainty quantification are critical.",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CV"
+  ],
+  "keywords": [
+    "post-hoc interpretability",
+    "biomedical data heterogeneity",
+    "uncertainty validation",
+    "model-agnostic explanations",
+    "clinical trustworthiness"
+  ],
+  "venue": "International Conference on Information Photonics",
+  "journal_name": "2022 IEEE International Conference on Image Processing (ICIP)",
+  "token_count": 6105,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper makes a novel contribution by providing a comprehensive, structured overview of Explainable AI (XAI) methods in biomedical signal and image processing, addressing the critical problem of user trust and algorithmic transparency to enable wider adoption and validation of AI systems in healthcare.",
+      "token_count": 570
+    },
+    {
+      "name": "eXplainable AI: a brief survey",
+      "tldr": "This section surveys the concepts, terminology, and key methods in Explainable AI, distinguishing between interpretability and explainability and highlighting post-hoc and model-agnostic techniques like SHAP, LIME, Grad-CAM, and DeepLIFT for interpreting deep learning models.",
+      "token_count": 569
+    },
+    {
+      "name": "XAI in the biomedical field",
+      "tldr": "This section highlights the unique challenges of biomedical data—such as heterogeneity, noise, and scarcity—and emphasizes the critical need for interpretable, trustworthy, and validated explanations in AI models, particularly through methods like heatmaps and LRP, to ensure clinical plausibility and robustness.",
+      "token_count": 989
+    },
+    {
+      "name": "Case Studies",
+      "tldr": "This section highlights the application of explainable AI (XAI) in neuroimaging for brain aging and COVID-19 diagnosis, emphasizing the use of visualization techniques like saliency maps, Grad-CAM, and activation mapping to enhance model interpretability, improve diagnostic accuracy, and support clinical decision-making.",
+      "token_count": 1104
+    },
+    {
+      "name": "Discussion and Future Perspectives",
+      "tldr": "The experiment concludes that while XAI in biomedical signal and image processing faces significant challenges—such as lack of clear definitions, validation difficulties, and learning biases—key performance metrics like stability, plausibility, and uncertainty must be objectively assessed, and approaches incorporating domain priors, human-centered evaluation, and rule-based methods show promise in improving interpretability and trust.",
+      "token_count": 764
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

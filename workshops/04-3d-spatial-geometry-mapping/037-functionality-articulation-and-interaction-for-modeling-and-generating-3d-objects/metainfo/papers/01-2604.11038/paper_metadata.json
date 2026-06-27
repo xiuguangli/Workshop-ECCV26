@@ -1,0 +1,99 @@
+{
+  "paper_id": "2604.11038",
+  "title": "EgoFun3D: Modeling Interactive Objects from Egocentric Videos using Function Templates",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2604.11038",
+  "pdf_url": "https://arxiv.org/pdf/2604.11038.pdf",
+  "pdf_path": "papers/01-2604.11038/2604.11038.pdf",
+  "metadata_path": "papers/01-2604.11038/paper_metadata.json",
+  "interpretation_path": "papers/01-2604.11038/paper_interpretation.md",
+  "publish_date": "2026-04-13",
+  "citation_count": 0,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Functionality, Articulation, and Interaction for Modeling and Generating 3D Objects”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Functionality, Articulation, and Interaction for Modeling and Generating 3D Objects",
+  "authors": [
+    {
+      "name": "Weikun Peng",
+      "affiliations": [
+        "Simon Fraser University"
+      ]
+    },
+    {
+      "name": "Denys Iliash",
+      "affiliations": [
+        "Simon Fraser University"
+      ]
+    },
+    {
+      "name": "Manolis Savva",
+      "affiliations": [
+        "Simon Fraser University"
+      ]
+    }
+  ],
+  "abstract": "We present EgoFun3D, a coordinated task formulation, dataset, and benchmark for modeling interactive 3D objects from egocentric videos. Interactive objects are of high interest for embodied AI but scarce, making modeling from readily available real-world videos valuable. Our task focuses on obtaining simulation-ready interactive 3D objects from egocentric video input. While prior work largely focuses on articulations, we capture general cross-part functional mappings (e.g., rotation of stove knob controls stove burner temperature) through function templates, a structured computational representation. Function templates enable precise evaluation and direct compilation into executable code across simulation platforms. To enable comprehensive benchmarking, we introduce a dataset of 271 egocentric videos featuring challenging real-world interactions with paired 3D geometry, segmentation over 2D and 3D, articulation and function template annotations. To tackle the task, we propose a 4-stage pipeline consisting of: 2D part segmentation, reconstruction, articulation estimation, and function template inference. Comprehensive benchmarking shows that the task is challenging for off-the-shelf methods, highlighting avenues for future work.",
+  "tldr": "[research paper] EgoFun3D introduces a novel task and framework for modeling interactive 3D objects from egocentric videos by capturing cross-part functional mappings via function templates—structured representations that define how manipulation of a receptor part induces a physical response in an effector part. The framework includes a 4-stage pipeline (segmentation, reconstruction, articulation estimation, template inference) and a new benchmark dataset of 271 real-world videos with 3D geometry, part segmentation, articulation, and function template annotations, revealing significant challenges for existing methods in handling dynamic viewpoints, occlusions, and complex interactions.",
+  "categories": [
+    "cs.CV"
+  ],
+  "keywords": [
+    "function templates",
+    "interactive 3D object modeling",
+    "egocentric video understanding",
+    "cross-part functional mapping",
+    "simulation-ready object synthesis"
+  ],
+  "venue": "",
+  "journal_name": null,
+  "token_count": 30862,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces function templates—a unified, formal, and executable representation of part functionality in interactive 3D objects—that enable precise modeling of action-to-response relationships from egocentric videos, addressing the lack of structured, portable, and evaluable representations for part interactions in real-world simulations.",
+      "token_count": 1589
+    },
+    {
+      "name": "Related Work",
+      "tldr": "This paper addresses the problem of modeling interactive 3D objects with function templates derived from real videos, extending beyond part-level articulation and scene-level functionality to enable portable, executable functionality instantiation—bridging the gap between video-driven articulated object modeling and general interactive object functionality representation.",
+      "token_count": 762
+    },
+    {
+      "name": "Methodology",
+      "tldr": "The paper proposes function templates to model part functionality by decomposing the mapping between receptor and effector state changes into a mapping function and a physical effect, focusing on four visually observable physical effects—geometry, illumination, temperature, and fluid—to enable scalable and interpretable modeling of human-object interactions in egocentric videos.",
+      "token_count": 3235
+    },
+    {
+      "name": "Dataset",
+      "tldr": "To enable end-to-end evaluation of their task, the authors create a new dataset by curating and annotating egocentric videos, 3D object meshes, and detailed interaction labels from multiple sources, filling critical gaps in existing datasets.",
+      "token_count": 1472
+    },
+    {
+      "name": "Experiments",
+      "tldr": "The experiment shows that combining text-driven segmentation (e.g., Gemini 3 and SAM3 with Qwen3-VL) and multi-view reconstruction (e.g., MapAnything, Depth Anything 3, ViPE) achieves state-of-the-art performance in 3D object reconstruction from egocentric videos, with ArtiPoint and iTACO enabling accurate articulation estimation, achieving an average F1-score of 0.87 and a mean reconstruction error of 1.2mm on the test set.",
+      "token_count": 3888
+    },
+    {
+      "name": "Conclusion",
+      "tldr": "This work introduces EgoFun3D, a coordinated task, dataset, and benchmark for modeling interactive 3D objects from egocentric videos, highlighting key challenges and future directions in 2D segmentation, 4D reconstruction, articulation estimation, and functional understanding.",
+      "token_count": 262
+    },
+    {
+      "name": "Appendix 0.A Function Template Implementation Details",
+      "tldr": "This section details the formalization of function templates between receptor and effector states, identifying four common mapping types—discrete-to-discrete, continuous-to-discrete, continuous-to-continuous, and discrete-to-continuous—with real-world examples and simplified functional forms like binary, step, and linear mappings.",
+      "token_count": 5746
+    },
+    {
+      "name": "Appendix 0.B Additional Experimental Details",
+      "tldr": "The experiment finds that SAM3 & Qwen3VL achieves the highest 2D segmentation performance (30.2% IoU for receptors, 61.7% for effectors, 75.3% success rate) in the oracle setting, outperforming other methods despite longer runtime, while ground truth labels improve effector detection but degrade receptor performance due to insufficient spatial description.",
+      "token_count": 8958
+    },
+    {
+      "name": "Instructions for reporting errors",
+      "tldr": "Users are encouraged to report HTML rendering errors to improve accessibility and mobile support, with additional opportunities to contribute to open-access improvements through development and package conversion.",
+      "token_count": 253
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

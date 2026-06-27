@@ -1,0 +1,298 @@
+{
+  "workshop_id": 80,
+  "title": "3rd Workshop on Computer Vision for Ecology",
+  "short_name": "CV4Ecology",
+  "edition_number": 3,
+  "official_workshop_url": "https://cv4e-workshop.github.io/",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "full-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Sara Beery",
+      "role": "organizer",
+      "email": null,
+      "affiliation": null
+    },
+    {
+      "name": "Julia Chae",
+      "role": "organizer",
+      "email": "chaenayo@mit.edu",
+      "affiliation": null
+    },
+    {
+      "name": "Rupa Kurinchi-Vendhan",
+      "role": "organizer",
+      "email": null,
+      "affiliation": null
+    },
+    {
+      "name": "Cheng Zhang",
+      "role": "organizer",
+      "email": null,
+      "affiliation": null
+    },
+    {
+      "name": "Mohamed Elhoseiny",
+      "role": "organizer",
+      "email": null,
+      "affiliation": null
+    },
+    {
+      "name": "Faizan Khan",
+      "role": "organizer",
+      "email": null,
+      "affiliation": null
+    },
+    {
+      "name": "Arpita Chowdhury",
+      "role": "organizer",
+      "email": null,
+      "affiliation": null
+    },
+    {
+      "name": "Elizabeth Campolongo",
+      "role": "organizer",
+      "email": null,
+      "affiliation": null
+    },
+    {
+      "name": "Jianyang Gu",
+      "role": "organizer",
+      "email": null,
+      "affiliation": null
+    },
+    {
+      "name": "Melisande Teng",
+      "role": "organizer",
+      "email": null,
+      "affiliation": null
+    },
+    {
+      "name": "Mridul Khurana",
+      "role": "organizer",
+      "email": null,
+      "affiliation": null
+    },
+    {
+      "name": "S M Rayeed",
+      "role": "organizer",
+      "email": null,
+      "affiliation": null
+    },
+    {
+      "name": "Yuqian Fu",
+      "role": "organizer",
+      "email": null,
+      "affiliation": null
+    },
+    {
+      "name": "Andrew Temple",
+      "role": "organizer",
+      "email": null,
+      "affiliation": null
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": "2026-07-10",
+    "notification_date": "2026-07-17",
+    "camera_ready": null,
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": "<2周",
+  "days_until_deadline": 14,
+  "tracks": [
+    "Archival Track",
+    "Non-archival Track",
+    "Fish Species Recognition Challenge"
+  ],
+  "challenges": [
+    {
+      "challenge_name": "Fish Species Recognition Challenge",
+      "challenge_url": "https://cv4e-workshop.github.io/competition.html",
+      "platform": "CodaBench",
+      "registration_url": "https://www.codabench.org/competitions/16815",
+      "registration_deadline": null,
+      "submission_deadline": "2026-09-30",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Build an open-set fish species classifier from labelled training images and class descriptions.",
+      "input": "Labelled fish images, class descriptions, and unlabelled test images.",
+      "output": "Predicted fish species labels for known and unseen species.",
+      "dataset": {
+        "name": "Fish Species Recognition Challenge dataset",
+        "download_url": null,
+        "size": null,
+        "format": "image classification dataset plus class descriptions",
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": [
+          "overall classification accuracy",
+          "seen-class accuracy",
+          "unseen-class accuracy"
+        ],
+        "evaluation_server_url": "https://www.codabench.org/competitions/16815",
+        "test_set_availability": "hidden"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": "https://www.codabench.org/competitions/16815",
+      "prizes": {
+        "has_prize": true,
+        "total_amount": null,
+        "breakdown": "Top-performing teams prizes plus Most Creative Solution Award"
+      },
+      "rules_url": "https://cv4e-workshop.github.io/competition.html"
+    }
+  ],
+  "challenge_details": [
+    {
+      "challenge_name": "Fish Species Recognition Challenge",
+      "challenge_url": "https://cv4e-workshop.github.io/competition.html",
+      "platform": "CodaBench",
+      "registration_url": "https://www.codabench.org/competitions/16815",
+      "registration_deadline": null,
+      "submission_deadline": "2026-09-30",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Build an open-set fish species classifier from labelled training images and class descriptions.",
+      "input": "Labelled fish images, class descriptions, and unlabelled test images.",
+      "output": "Predicted fish species labels for known and unseen species.",
+      "dataset": {
+        "name": "Fish Species Recognition Challenge dataset",
+        "download_url": null,
+        "size": null,
+        "format": "image classification dataset plus class descriptions",
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": [
+          "overall classification accuracy",
+          "seen-class accuracy",
+          "unseen-class accuracy"
+        ],
+        "evaluation_server_url": "https://www.codabench.org/competitions/16815",
+        "test_set_availability": "hidden"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": "https://www.codabench.org/competitions/16815",
+      "prizes": {
+        "has_prize": true,
+        "total_amount": null,
+        "breakdown": "Top-performing teams prizes plus Most Creative Solution Award"
+      },
+      "rules_url": "https://cv4e-workshop.github.io/competition.html"
+    }
+  ],
+  "prizes": "Top-performing teams prizes and Most Creative Solution Award; amounts not publicly listed.",
+  "related_resources": [
+    "https://cv4e-workshop.github.io/",
+    "https://cv4e-workshop.github.io/competition.html",
+    "https://www.codabench.org/competitions/16815"
+  ],
+  "papers": [
+    {
+      "paper_id": "2301.02211",
+      "title": "Teaching Computer Vision for Ecology",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2301.02211",
+      "pdf_url": "https://arxiv.org/pdf/2301.02211.pdf",
+      "pdf_path": "papers/01-2301.02211/2301.02211.pdf",
+      "metadata_path": "papers/01-2301.02211/paper_metadata.json",
+      "interpretation_path": "papers/01-2301.02211/paper_interpretation.md",
+      "publish_date": "2023-01-05",
+      "citation_count": 4,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“3rd Workshop on Computer Vision for Ecology”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "3rd Workshop on Computer Vision for Ecology"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "Archival paper track plus non-archival track; official page lists separate deadlines.",
+    "review_type": "peer review / organizer review via OpenReview",
+    "publication_venue": "ECCV 2026 workshop proceedings for archival accepted papers",
+    "double_blind": null,
+    "supplementary_allowed": null,
+    "arxiv_policy": null
+  },
+  "keynotes": [],
+  "previous_editions": [
+    {
+      "year": 2025,
+      "url": "https://cv4e.netlify.app/"
+    },
+    {
+      "year": 2024,
+      "url": "https://cv4e.netlify.app/"
+    }
+  ],
+  "previous_winners": [],
+  "previous_top_scores": [],
+  "trend_analysis": "生态视觉从物种/个体识别扩展到开放集、长尾、零样本、多模态和可部署监测系统。",
+  "participation_feasibility": {
+    "participation_difficulty": "中等",
+    "required_compute": "单卡到多卡",
+    "required_expertise": [
+      "open-set recognition",
+      "fine-grained recognition",
+      "vision-language models"
+    ],
+    "data_availability": "Codabench challenge page; dataset details need platform check",
+    "baseline_availability": null,
+    "team_size_recommendation": "2-4 人",
+    "estimated_time_investment": "4-8 周",
+    "registration_required": true,
+    "registration_url": "https://www.codabench.org/competitions/16815",
+    "deadline_urgency": ">1月",
+    "days_until_deadline": 96,
+    "is_deadline_passed": false
+  },
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方列表确认标题、时长与主联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://cv4e-workshop.github.io/",
+      "accessed_at": "2026-06-26",
+      "note": "官网确认主题、日期、组织者、往届链接和 challenge。"
+    },
+    {
+      "type": "challenge_page",
+      "url": "https://cv4e-workshop.github.io/competition.html",
+      "accessed_at": "2026-06-26",
+      "note": "Competition 页面确认任务、时间线、Codabench 和评价方式。"
+    },
+    {
+      "type": "openreview",
+      "url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/CV4E",
+      "accessed_at": "2026-06-26",
+      "note": "OpenReview group 确认投稿入口；submission invitation 为 2026-07-11 12:00 UTC，等价于 AoE 7月10日。"
+    }
+  ],
+  "gaps": [
+    "Workshop exact day on official page says To be announced despite header/OpenReview showing ECCV Sep 8-9 window.",
+    "Challenge prize amount、baseline、daily submission limit、team size 和 dataset license 未公开。"
+  ],
+  "student_action_items": [
+    "尽快打开 Codabench 16815 确认数据下载和提交格式。",
+    "先做 CLIP/ViT 细粒度分类基线，再加入 class descriptions 处理 unseen species。"
+  ],
+  "last_verified_at": "2026-06-26",
+  "evidence_note": "Only public and verifiable information clearly tied to ECCV 2026 was recorded; uncertain fields remain null."
+}

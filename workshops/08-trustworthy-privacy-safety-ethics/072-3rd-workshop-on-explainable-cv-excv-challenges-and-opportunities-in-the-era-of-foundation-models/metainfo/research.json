@@ -1,0 +1,142 @@
+{
+  "workshop_id": 72,
+  "title": "3rd Workshop on Explainable CV (eXCV): Challenges and Opportunities in the Era of Foundation Models",
+  "short_name": "eXCV",
+  "edition_number": 3,
+  "official_workshop_url": "https://excv-workshop.github.io/",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "full-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Amin Parchami-Araghi",
+      "role": "main organizer",
+      "email": "mparcham@mpi-inf.mpg.de",
+      "affiliation": "MPI for Informatics"
+    },
+    {
+      "name": "Sukrut Rao",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "MPI for Informatics"
+    },
+    {
+      "name": "Robin Hesse",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "MPI for Informatics"
+    },
+    {
+      "name": "Moritz Böhle",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "MPI for Informatics"
+    },
+    {
+      "name": "Quentin Bouniot",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "MPI for Informatics"
+    },
+    {
+      "name": "Simone Schaub-Meyer",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "TU Darmstadt"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": "2026-07-07",
+    "notification_date": "2026-08-04",
+    "camera_ready": "2026-08-11",
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": "可参赛",
+  "days_until_deadline": 10,
+  "tracks": [
+    "Proceedings Track",
+    "Nectar (Non-proceedings) Track"
+  ],
+  "challenges": [],
+  "challenge_details": [],
+  "prizes": "TBD",
+  "related_resources": [
+    "https://excv-workshop.github.io/"
+  ],
+  "papers": [
+    {
+      "paper_id": "2501.12203",
+      "title": "Explainability for Vision Foundation Models: A Survey",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2501.12203",
+      "pdf_url": "https://arxiv.org/pdf/2501.12203.pdf",
+      "pdf_path": "papers/01-2501.12203/2501.12203.pdf",
+      "metadata_path": "papers/01-2501.12203/paper_metadata.json",
+      "interpretation_path": "papers/01-2501.12203/paper_interpretation.md",
+      "publish_date": "2025-01-21",
+      "citation_count": 8,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“3rd Workshop on Explainable CV (eXCV): Challenges and Opportunities in the Era of Foundation Models”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "3rd Workshop on Explainable CV (eXCV): Challenges and Opportunities in the Era of Foundation Models"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "ECCV format, up to 14 pages (proceedings), short/extended abstracts (Nectar)",
+    "review_type": "peer review",
+    "publication_venue": "ECCV 2026 workshop proceedings (only proceedings track)",
+    "double_blind": true,
+    "supplementary_allowed": true,
+    "arxiv_policy": true
+  },
+  "keynotes": [],
+  "previous_editions": [
+    {
+      "year": 2024,
+      "url": "/2024/"
+    },
+    {
+      "year": 2025,
+      "url": "/2025/"
+    }
+  ],
+  "participation_feasibility": {
+    "participation_difficulty": "高",
+    "required_compute": "单卡到多卡",
+    "required_expertise": [
+      "explainable AI",
+      "interpretability",
+      "foundation models",
+      "transparency and trust in AI"
+    ],
+    "data_availability": "公开",
+    "baseline_availability": null,
+    "team_size_recommendation": "1-3 人",
+    "estimated_time_investment": "3-4 周",
+    "registration_required": true,
+    "registration_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/eXCV",
+    "deadline_urgency": "可参赛",
+    "days_until_deadline": 10,
+    "is_deadline_passed": false
+  },
+  "student_action_items": [
+    "在 7月7日前通过 OpenReview 提交可解释计算机视觉（eXCV）相关的学术论文至 Proceedings Track"
+  ],
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://excv-workshop.github.io/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "gaps": [],
+  "last_updated": "2026-06-26"
+}

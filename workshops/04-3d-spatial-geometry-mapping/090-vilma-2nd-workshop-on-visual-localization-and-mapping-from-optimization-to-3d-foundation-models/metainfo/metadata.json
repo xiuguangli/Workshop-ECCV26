@@ -1,0 +1,103 @@
+{
+  "id": 90,
+  "slug": "vilma-2nd-workshop-on-visual-localization-and-mapping-from-optimization-to-3d-foundation-models",
+  "title": "ViLMa – 2nd Workshop on Visual Localization and Mapping: From Optimization to 3D Foundation Models",
+  "short_name": "ViLMa",
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": null,
+  "main_organizer": "Niclas Zeller",
+  "main_contact_email": "niclas.zeller@h-ka.de",
+  "organizers": [
+    {
+      "name": "Niclas Zeller",
+      "role": "main organizer",
+      "email": "niclas.zeller@h-ka.de",
+      "affiliation": null
+    }
+  ],
+  "topics_zh": [
+    "视觉定位",
+    "视觉建图",
+    "3D foundation models",
+    "优化与 SLAM"
+  ],
+  "topics_en": [
+    "visual localization",
+    "visual mapping",
+    "3D foundation models",
+    "optimization and SLAM"
+  ],
+  "summary_zh": "ViLMa – 2nd Workshop on Visual Localization and Mapping 在 ECCV 2026 官方列表中确认为半天 workshop，主题从传统优化走向 3D foundation models；本轮只找到旧版 ViLMa/CVPR 2024 等相关页面，未找到可明确对应 ECCV 2026 的官网、CFP 或 OpenReview，因此核心日期与投稿信息保持空值。",
+  "summary_en": "ViLMa 2nd Workshop on Visual Localization and Mapping is confirmed by the ECCV 2026 official workshop list, but no public ECCV 2026-specific website, CFP, or OpenReview venue was verified in this pass.",
+  "cfp_url": null,
+  "submission_url": null,
+  "important_dates": {
+    "submission_deadline": null,
+    "notification_date": null,
+    "camera_ready": null,
+    "workshop_date": null,
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": null,
+    "has_keynote": null,
+    "has_panel": null,
+    "has_schedule": null
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方列表确认标题、半天时长与主联系人。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2503.21761",
+      "title": "Uni4D: Unifying Visual Foundation Models for 4D Modeling from a Single Video",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2503.21761",
+      "pdf_url": "https://arxiv.org/pdf/2503.21761.pdf",
+      "pdf_path": "papers/01-2503.21761/2503.21761.pdf",
+      "metadata_path": "papers/01-2503.21761/paper_metadata.json",
+      "interpretation_path": "papers/01-2503.21761/paper_interpretation.md",
+      "publish_date": "2025-03-27",
+      "citation_count": 26,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“ViLMa – 2nd Workshop on Visual Localization and Mapping: From Optimization to 3D Foundation Models”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "ViLMa – 2nd Workshop on Visual Localization and Mapping: From Optimization to 3D Foundation Models"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [
+    "official_workshop_url",
+    "cfp_url",
+    "submission_url",
+    "important_dates.submission_deadline",
+    "important_dates.notification_date",
+    "important_dates.camera_ready",
+    "important_dates.workshop_date",
+    "activities.has_challenge",
+    "activities.has_keynote",
+    "activities.has_panel",
+    "activities.has_schedule",
+    "未找到可公开验证的 ECCV 2026 official workshop URL。",
+    "未找到 CFP、OpenReview、重要日期、完整组织者、keynote、schedule 或 challenge 信息。"
+  ],
+  "status": "partially_enriched"
+}

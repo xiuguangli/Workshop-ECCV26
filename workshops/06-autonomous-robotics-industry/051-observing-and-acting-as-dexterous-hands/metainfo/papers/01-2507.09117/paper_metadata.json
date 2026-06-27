@@ -1,0 +1,42 @@
+{
+  "paper_id": "2507.09117",
+  "title": "Towards Human-level Dexterity via Robot Learning",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2507.09117",
+  "pdf_url": "https://arxiv.org/pdf/2507.09117.pdf",
+  "pdf_path": "papers/01-2507.09117/2507.09117.pdf",
+  "metadata_path": "papers/01-2507.09117/paper_metadata.json",
+  "interpretation_path": "papers/01-2507.09117/paper_interpretation.md",
+  "publish_date": "2025-07-12",
+  "citation_count": 0,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Observing and Acting as Dexterous Hands”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Observing and Acting as Dexterous Hands",
+  "authors": [
+    {
+      "name": "Gagan Muralidhar Khandate",
+      "affiliations": [
+        "COLUMBIA UNIVERSITY"
+      ]
+    }
+  ],
+  "abstract": "Dexterous intelligence -- the ability to perform complex interactions with multi-fingered hands -- is a pinnacle of human physical intelligence and emergent higher-order cognitive skills. However, contrary to Moravec's paradox, dexterous intelligence in humans appears simple only superficially. Many million years were spent co-evolving the human brain and hands including rich tactile sensing. Achieving human-level dexterity with robotic hands has long been a fundamental goal in robotics and represents a critical milestone toward general embodied intelligence. In this pursuit, computational sensorimotor learning has made significant progress, enabling feats such as arbitrary in-hand object reorientation. However, we observe that achieving higher levels of dexterity requires overcoming very fundamental limitations of computational sensorimotor learning.\\\n  I develop robot learning methods for highly dexterous multi-fingered manipulation by directly addressing these limitations at their root cause. Chiefly, through key studies, this disseration progressively builds an effective framework for reinforcement learning of dexterous multi-fingered manipulation skills. These methods adopt structured exploration, effectively overcoming the limitations of random exploration in reinforcement learning. The insights gained culminate in a highly effective reinforcement learning that incorporates sampling-based planning for direct exploration. Additionally, this thesis explores a new paradigm of using visuo-tactile human demonstrations for dexterity, introducing corresponding imitation learning techniques.",
+  "tldr": "This dissertation advances robot learning for human-level dexterity in multi-fingered hands by addressing fundamental limitations in exploration and data scarcity. It introduces structured exploration via state and action priors—using human-provided state priors and sub-skill controllers to guide efficient, diverse, and robust policy learning—enabling successful in-hand object reorientation without external pose sensing. A novel imitation learning paradigm leverages visuo-tactile human demonstrations with self-distillation to learn latent action policies via forward dynamics, achieving generalization across objects and conditions in both simulation and real-world settings.",
+  "categories": [
+    "cs.RO",
+    "cs.AI"
+  ],
+  "keywords": [
+    "structured exploration",
+    "action priors",
+    "state priors",
+    "finger-gaiting",
+    "visuo-tactile imitation learning"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 55451,
+  "sections": [],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

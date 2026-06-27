@@ -1,0 +1,41 @@
+{
+  "paper_id": "gr-qc/0204089",
+  "title": "Inflation in Bianchi models and the cosmic no hair theorem in brane world",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/gr-qc/0204089",
+  "pdf_url": "https://arxiv.org/pdf/gr-qc/0204089.pdf",
+  "pdf_path": "papers/01-gr-qc/0204089/gr-qc/0204089.pdf",
+  "metadata_path": "papers/01-gr-qc/0204089/paper_metadata.json",
+  "interpretation_path": "papers/01-gr-qc/0204089/paper_interpretation.md",
+  "publish_date": "2002-04-30",
+  "citation_count": 24,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“3D in the Era of World Models”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "3D in the Era of World Models",
+  "authors": [
+    {
+      "name": "Bikash Chandra Paul",
+      "affiliations": [
+        "Physics Department, North Bengal University, Siliguri, Dist. : Darjeeling, Pin : 734 430, West Bengal, India"
+      ]
+    }
+  ],
+  "abstract": "In this paper, the cosmic no hair theorem for anisotropic Bianchi models which admit inflation with a scalar field is studied in the framework of Brane world. It is found that all Bianchi models except Bianchi type IX, transit to an inflationary regime with vanishing anisotropy. In the Brane world, anisotropic universe approaches the inflationary era much faster than that in the general theory of relativity. The form of the potential does not affect the evolution in the inflationary epoch. However, the late time behaviour is controlled by a constant additive factor in the potential for the inflaton field.",
+  "tldr": "[theoretical physics / cosmology] In brane world cosmology, anisotropic Bianchi models (except Bianchi IX) undergo rapid isotropization and transition into inflationary regimes faster than in general relativity, due to bulk gravitational effects. The inflationary dynamics are independent of the inflaton potential shape, but late-time evolution is governed by a constant additive term in the potential. Anisotropy is damped more efficiently in brane world scenarios, accelerating the approach to de Sitter inflation, with the cosmic no hair theorem being satisfied for all models except Bianchi IX.",
+  "categories": [
+    "gr-qc"
+  ],
+  "keywords": [
+    "brane world cosmology",
+    "anisotropic Bianchi models",
+    "inflationary transition",
+    "cosmic no hair theorem",
+    "effective cosmological constant"
+  ],
+  "venue": "",
+  "journal_name": "Physical Review D",
+  "token_count": 6875,
+  "sections": [],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

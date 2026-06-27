@@ -1,0 +1,94 @@
+{
+  "id": 25,
+  "slug": "privacy-preserving-visual-localization-and-mapping",
+  "title": "Privacy-Preserving Visual Localization and Mapping",
+  "short_name": null,
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": null,
+  "main_organizer": "Torsten Sattler",
+  "main_contact_email": "torsten.sattler@cvut.cz",
+  "organizers": [
+    {
+      "name": "Torsten Sattler",
+      "role": "main organizer",
+      "email": "torsten.sattler@cvut.cz",
+      "affiliation": "Czech Technical University in Prague"
+    }
+  ],
+  "topics_zh": [
+    "定位",
+    "建图",
+    "隐私保护"
+  ],
+  "topics_en": [
+    "localization",
+    "mapping",
+    "privacy-preserving ai"
+  ],
+  "summary_zh": "该研讨会关注隐私保护下的视觉定位与三维重建，讨论特征混淆、线云定位、事件相机和抗重构攻击的端到端 SLAM 方案。",
+  "summary_en": "This workshop centers on localization, mapping, privacy-preserving ai in the context of \"Privacy-Preserving Visual Localization and Mapping\". The ECCV 2026 official workshops page currently confirms it as a half-day event. This workspace also adds openly downloadable representative papers because many official accepted-paper lists are not yet public.",
+  "cfp_url": null,
+  "submission_url": null,
+  "important_dates": {
+    "submission_deadline": null,
+    "notification_date": null,
+    "camera_ready": null,
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": false,
+    "has_keynote": false,
+    "has_panel": false,
+    "has_schedule": false
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2604.12068",
+      "title": "Privacy-Preserving Structureless Visual Localization via Image Obfuscation",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2604.12068",
+      "pdf_url": "https://arxiv.org/pdf/2604.12068.pdf",
+      "pdf_path": "papers/01-2604.12068/2604.12068.pdf",
+      "metadata_path": "papers/01-2604.12068/paper_metadata.json",
+      "interpretation_path": "papers/01-2604.12068/paper_interpretation.md",
+      "publish_date": "2026-04-13",
+      "citation_count": 0,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Privacy-Preserving Visual Localization and Mapping”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Privacy-Preserving Visual Localization and Mapping"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [
+    "official_workshop_url",
+    "cfp_url",
+    "submission_url",
+    "important_dates.submission_deadline",
+    "important_dates.notification_date",
+    "important_dates.camera_ready"
+  ],
+  "status": "partially_enriched"
+}

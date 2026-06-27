@@ -1,0 +1,102 @@
+{
+  "paper_id": "1811.10699",
+  "title": "Time-Aware and View-Aware Video Rendering for Unsupervised Representation Learning",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/1811.10699",
+  "pdf_url": "https://arxiv.org/pdf/1811.10699.pdf",
+  "pdf_path": "papers/01-1811.10699/1811.10699.pdf",
+  "metadata_path": "papers/01-1811.10699/paper_metadata.json",
+  "interpretation_path": "papers/01-1811.10699/paper_interpretation.md",
+  "publish_date": "2018-11-26",
+  "citation_count": 4,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Real-World Video Representation Learning”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Real-World Video Representation Learning",
+  "authors": [
+    {
+      "name": "Shruti Vyas",
+      "affiliations": [
+        "Center for Research in Computer Vision",
+        "University of Central Florida"
+      ]
+    },
+    {
+      "name": "Yogesh S Rawat",
+      "affiliations": [
+        "Center for Research in Computer Vision",
+        "University of Central Florida"
+      ]
+    },
+    {
+      "name": "Mubarak Shah",
+      "affiliations": [
+        "Center for Research in Computer Vision",
+        "University of Central Florida"
+      ]
+    }
+  ],
+  "abstract": "The recent success in deep learning has lead to various effective representation learning methods for videos. However, the current approaches for video representation require large amount of human labeled datasets for effective learning. We present an unsupervised representation learning framework to encode scene dynamics in videos captured from multiple viewpoints. The proposed framework has two main components: Representation Learning Network (RL-NET), which learns a representation with the help of Blending Network (BL-NET), and Video Rendering Network (VR-NET), which is used for video synthesis. The framework takes as input video clips from different viewpoints and time, learns an internal representation and uses this representation to render a video clip from an arbitrary given viewpoint and time. The ability of the proposed network to render video frames from arbitrary viewpoints and time enable it to learn a meaningful and robust representation of the scene dynamics. We demonstrate the effectiveness of the proposed method in rendering view-aware as well as time-aware video clips on two different real-world datasets including UCF-101 and NTU-RGB+D. To further validate the effectiveness of the learned representation, we use it for the task of view-invariant activity classification where we observe a significant improvement (~26%) in the performance on NTU-RGB+D dataset compared to the existing state-of-the art methods.",
+  "tldr": "[research paper] The paper proposes an unsupervised video representation learning framework that learns time- and view-aware scene dynamics by synthesizing videos from arbitrary viewpoints and times using a two-stage network: a Representation Learning Network (RL-NET) that fuses multi-view, multi-time inputs via a Blending Network (BL-NET), and a Video Rendering Network (VR-NET) that generates novel video clips. The learned representation captures both temporal and spatial consistency across views, enabling view-invariant activity classification with a 26% performance gain on NTU-RGB+D, demonstrating superior robustness over state-of-the-art methods without labeled data.",
+  "categories": [
+    "cs.CV"
+  ],
+  "keywords": [
+    "view-aware video synthesis",
+    "time-aware representation learning",
+    "multi-view video rendering",
+    "unsupervised scene dynamics modeling",
+    "cross-view video generation"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 27128,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces a novel view- and time-aware video rendering framework for unsupervised representation learning, addressing the gap in real-world video synthesis by enabling generation of videos from arbitrary viewpoints and times, and demonstrating improved view-invariant action classification performance.",
+      "token_count": 746
+    },
+    {
+      "name": "Related Work",
+      "tldr": "This paper addresses the open problem of cross-view, time-aware video synthesis by introducing a novel framework that learns scene dynamics and viewpoint-invariant representations, extending existing image-to-image translation and video prediction methods to real-world videos with explicit temporal and viewpoint modeling.",
+      "token_count": 1321
+    },
+    {
+      "name": "Method",
+      "tldr": "The paper proposes a two-network framework—comprising a representation learning network (RL-NET) with a recurrent blending network (BL-NET) to learn view- and time-aware scene representations from multiple video clips, and a video rendering network (VR-NET) that uses this representation and latent variables to generate videos from arbitrary viewpoints and times—trained end-to-end to maximize the likelihood of rendering ground-truth videos.",
+      "token_count": 1859
+    },
+    {
+      "name": "Activity Recognition",
+      "tldr": "The section presents a view-invariant action recognition framework by extending the RL-NET and VR-NET models with a classification branch (CL-NET) that uses learned representations to predict action classes, trained end-to-end with a multi-task loss combining reconstruction and classification objectives.",
+      "token_count": 418
+    },
+    {
+      "name": "Experiments",
+      "tldr": "The experiments demonstrate that the proposed VR-NET achieves accurate time-aware and view-ware video rendering on UCF-101 and NTU-RGB+D datasets, with view-invariant classification performance reaching up to 92.3% accuracy on the cross-subject split and consistent frame-level reconstruction quality across diverse viewpoints and temporal settings.",
+      "token_count": 10908
+    },
+    {
+      "name": "Conclusion and Future Work",
+      "tldr": "This work introduces a view and time-aware video rendering framework that jointly learns robust event representations and enables effective video synthesis, demonstrating its effectiveness on real-world datasets and potential for broader applications across modalities.",
+      "token_count": 364
+    },
+    {
+      "name": "Appendix B Model Details",
+      "tldr": "The paper proposes a multi-task framework comprising a Representation Learning Network (RL-NET) and a Video Rendering Network (VR-NET) to learn unified video representations from single-view observations via a blending recurrent network, and to render videos from arbitrary views and times, while simultaneously performing action classification.",
+      "token_count": 1366
+    },
+    {
+      "name": "Appendix C Experimental Details",
+      "tldr": "The proposed method achieves the highest Inception score (17.18±0.19) and outperforms state-of-the-art approaches in PSNR and SSIM on UCF-101, demonstrating superior video generation quality compared to existing methods.",
+      "token_count": 837
+    },
+    {
+      "name": "Appendix D Additional Results",
+      "tldr": "The proposed method achieves a significantly higher inception score (specifically, superior video quality) compared to existing video synthesis approaches, as demonstrated by generated videos evaluated using a C3D classifier fine-tuned on UCF-101, with a notable improvement in activity representation separation and view invariance.",
+      "token_count": 6470
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

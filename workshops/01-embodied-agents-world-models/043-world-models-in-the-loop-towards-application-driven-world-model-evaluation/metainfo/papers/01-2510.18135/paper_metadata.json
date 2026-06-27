@@ -1,0 +1,154 @@
+{
+  "paper_id": "2510.18135",
+  "title": "World-in-World: World Models in a Closed-Loop World",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2510.18135",
+  "pdf_url": "https://arxiv.org/pdf/2510.18135.pdf",
+  "pdf_path": "papers/01-2510.18135/2510.18135.pdf",
+  "metadata_path": "papers/01-2510.18135/paper_metadata.json",
+  "interpretation_path": "papers/01-2510.18135/paper_interpretation.md",
+  "publish_date": "2025-10-20",
+  "citation_count": 29,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“World Models in the Loop: Towards Application-Driven World Model Evaluation”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "World Models in the Loop: Towards Application-Driven World Model Evaluation",
+  "authors": [
+    {
+      "name": "Jiahan Zhang",
+      "affiliations": []
+    },
+    {
+      "name": "Muqing Jiang",
+      "affiliations": []
+    },
+    {
+      "name": "Nanru Dai",
+      "affiliations": []
+    },
+    {
+      "name": "Taiming Lu",
+      "affiliations": []
+    },
+    {
+      "name": "Arda Uzunoglu",
+      "affiliations": []
+    },
+    {
+      "name": "Shunchi Zhang",
+      "affiliations": []
+    },
+    {
+      "name": "Yana Wei",
+      "affiliations": []
+    },
+    {
+      "name": "Jiahao Wang",
+      "affiliations": []
+    },
+    {
+      "name": "Vishal M. Patel",
+      "affiliations": []
+    },
+    {
+      "name": "Paul Pu Liang",
+      "affiliations": []
+    },
+    {
+      "name": "Daniel Khashabi",
+      "affiliations": []
+    },
+    {
+      "name": "Cheng Peng",
+      "affiliations": []
+    },
+    {
+      "name": "Rama Chellappa",
+      "affiliations": []
+    },
+    {
+      "name": "Tianmin Shu",
+      "affiliations": []
+    },
+    {
+      "name": "Alan Yuille",
+      "affiliations": []
+    },
+    {
+      "name": "Yilun Du",
+      "affiliations": []
+    },
+    {
+      "name": "Jieneng Chen",
+      "affiliations": []
+    }
+  ],
+  "abstract": "Generative world models (WMs) can now simulate worlds with striking visual realism, which naturally raises the question of whether they can endow embodied agents with predictive perception for decision making. Progress on this question has been limited by fragmented evaluation: most existing benchmarks adopt open-loop protocols that emphasize visual quality in isolation, leaving the core issue of embodied utility unresolved, i.e., do WMs actually help agents succeed at embodied tasks? To address this gap, we introduce World-in-World, the first open platform that benchmarks WMs in a closed-loop world that mirrors real agent-environment interactions. World-in-World provides a unified online planning strategy and a standardized action API, enabling heterogeneous WMs for decision making. We curate four closed-loop environments that rigorously evaluate diverse WMs, prioritize task success as the primary metric, and move beyond the common focus on visual quality; we also present the first data scaling law for world models in embodied settings. Our study uncovers three surprises: (1) visual quality alone does not guarantee task success, controllability matters more; (2) scaling post-training with action-observation data is more effective than upgrading the pretrained video generators; and (3) allocating more inference-time compute allows WMs to substantially improve closed-loop performance.",
+  "tldr": "[research paper] World-in-World introduces the first closed-loop benchmark for evaluating generative world models through embodied task success, revealing that visual quality alone does not ensure performance—controllability and action-observation data scaling are critical. The framework enables unified online planning and action API integration across diverse world models, uncovering that post-training with task-relevant data and increased inference-time compute significantly boost real-world utility in perception, navigation, and manipulation tasks.",
+  "categories": [
+    "cs.CV"
+  ],
+  "keywords": [
+    "closed-loop evaluation",
+    "embodied task success",
+    "action-observation data scaling",
+    "unified action API",
+    "predictive control in world models"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 29718,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "The novel contribution of this work is the introduction of World-in-World, a closed-loop evaluation framework that assesses visual world models by measuring their practical utility in embodied tasks—addressing the critical gap of evaluating world models through real-world interaction rather than just visual quality.",
+      "token_count": 1057
+    },
+    {
+      "name": "World-in-World: a Closed-Loop Interface for Visual World Models",
+      "tldr": "The paper proposes a predictive-control framework that evaluates world-generation models by their ability to support embodied agents in closed-loop decision-making, using a unified strategy that generates candidate action plans, simulates their outcomes via a world model, and refines the best plan through revision before execution.",
+      "token_count": 3495
+    },
+    {
+      "name": "Evaluation Results and Analysis",
+      "tldr": "Post-training video generators significantly improve performance across embodied tasks, with Wan2.1 and Wan2.2 achieving the highest success rates (up to 62.98% in AR and 48.2% in A-EQA) and shortest mean trajectory lengths (down to 4.71), outperforming baseline and other video/image-based models in both navigation accuracy and efficiency.",
+      "token_count": 3911
+    },
+    {
+      "name": "Discussion and Future Directions",
+      "tldr": "Visual world models struggle with generalization, long-horizon planning, and physical interaction fidelity, leading to inconsistent and physically invalid rollouts, with performance limited by weak proposal/revision policies—highlighting the need for improved action representations, long-term memory, physics-aware modeling, and stronger decision policies.",
+      "token_count": 643
+    },
+    {
+      "name": "Conclusion",
+      "tldr": "World-in-World introduces a closed-loop benchmark that evaluates generative world models through embodied interaction, revealing that task success far exceeds visual metrics and highlighting the importance of realistic perception, planning, and action.",
+      "token_count": 153
+    },
+    {
+      "name": "Appendix A Related Work",
+      "tldr": "This paper addresses the lack of a unified, closed-loop evaluation framework for visual generative models in embodied tasks, positioning itself as a comprehensive benchmark that advances both the practical utility and comparative analysis of world models across diverse physical environments.",
+      "token_count": 638
+    },
+    {
+      "name": "Appendix B Embodied Task Details",
+      "tldr": "This section details the setup and world model integration for four embodied tasks—Active Recognition, Image-Goal Navigation, Active Embodied Question Answering, and Robotic Manipulation—in Habitat-Sim, emphasizing how world models enhance perception and planning through synthetic views and simulated action sequences.",
+      "token_count": 5372
+    },
+    {
+      "name": "Appendix C Post-Training Recipe for Embodied World Models",
+      "tldr": "The paper proposes a post-training approach that adapts off-the-shelf video generation models into action-controllable world models by learning to predict future observations conditioned on action sequences, aligning the pretrained model's output with the dynamics of embodied tasks through discrete or continuous action conditioning.",
+      "token_count": 2419
+    },
+    {
+      "name": "Appendix D Post-Training Dataset Construction",
+      "tldr": "This section describes the construction of a large-scale, physically plausible post-training panoramic dataset by generating diverse, feasible, and manageable action trajectories from indoor scenes in HM3D and Matterport3D using a three-stage sampling algorithm that prioritizes diversity, plausibility, and efficiency.",
+      "token_count": 2129
+    },
+    {
+      "name": "Appendix E Visualizing World Model Predictions",
+      "tldr": "The paper proposes evaluating world models by assessing their ability to accurately predict observations under strict action sequences, emphasizing that a well-behaved model must maintain precise action control to avoid hallucinations that mislead downstream planning.",
+      "token_count": 378
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

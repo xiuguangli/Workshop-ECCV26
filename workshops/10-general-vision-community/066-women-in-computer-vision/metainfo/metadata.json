@@ -1,0 +1,109 @@
+{
+  "id": 66,
+  "slug": "women-in-computer-vision",
+  "title": "Women in Computer Vision",
+  "short_name": "WiCV",
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://sites.google.com/view/wicv-eccv-2026/",
+  "main_organizer": "Supatta Viriyavisuthisakul",
+  "main_contact_email": "supatta.viri@gmail.com",
+  "organizers": [
+    {
+      "name": "Supatta Viriyavisuthisakul",
+      "role": "main organizer",
+      "email": "supatta.viri@gmail.com",
+      "affiliation": null
+    }
+  ],
+  "topics_zh": [
+    "女性计算机视觉",
+    "多元包容",
+    "视觉研究社区",
+    "职业发展"
+  ],
+  "topics_en": [
+    "women in computer vision",
+    "diversity and inclusion",
+    "computer vision community",
+    "mentorship"
+  ],
+  "summary_zh": "WiCV ECCV 2026 是 Women in Computer Vision 社区 workshop。ECCV 官方列表确认其为半天 workshop；OpenReview group 确认投稿入口，公开 submission invitation 的截止时间为 2026-07-22 17:00 UTC。Google Sites 官网本轮抓取不稳定，因此 keynote、panel、schedule 和 camera-ready 等信息暂不作确定记录。",
+  "summary_en": "WiCV ECCV 2026 is a Women in Computer Vision community workshop focused on diversity, inclusion, visibility, mentorship, and research exchange in computer vision.",
+  "cfp_url": "https://sites.google.com/view/wicv-eccv-2026/",
+  "submission_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/WICV",
+  "important_dates": {
+    "submission_deadline": "2026-07-22",
+    "notification_date": null,
+    "camera_ready": null,
+    "workshop_date": null,
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": false,
+    "has_keynote": null,
+    "has_panel": null,
+    "has_schedule": null
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方 workshop 列表确认标题、半天时长与联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://sites.google.com/view/wicv-eccv-2026/",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 官方列表与 OpenReview group 指向该网站；Google Sites 正文抓取不稳定。"
+    },
+    {
+      "type": "openreview",
+      "url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/WICV",
+      "accessed_at": "2026-06-26",
+      "note": "OpenReview group 和 submission invitation 确认投稿入口及 2026-07-22 截止。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2208.11388",
+      "title": "WiCV 2022: The Tenth Women In Computer Vision Workshop",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2208.11388",
+      "pdf_url": "https://arxiv.org/pdf/2208.11388.pdf",
+      "pdf_path": "papers/01-2208.11388/2208.11388.pdf",
+      "metadata_path": "papers/01-2208.11388/paper_metadata.json",
+      "interpretation_path": "papers/01-2208.11388/paper_interpretation.md",
+      "publish_date": "2022-08-24",
+      "citation_count": 2,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Women in Computer Vision”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Women in Computer Vision"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [
+    "important_dates.notification_date",
+    "important_dates.camera_ready",
+    "important_dates.workshop_date",
+    "activities.has_keynote",
+    "activities.has_panel",
+    "activities.has_schedule",
+    "organizers[0].affiliation"
+  ],
+  "status": "partially_enriched"
+}

@@ -1,0 +1,344 @@
+{
+  "workshop_id": 85,
+  "title": "Human Motion in Real-World and Clinical Setting – Benchmark and Challenge on Parkinsonian Gait",
+  "short_name": "MoCha",
+  "edition_number": 1,
+  "official_workshop_url": "https://mocha.care-pd.ca/",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "half-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Vida Adeli",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Toronto"
+    },
+    {
+      "name": "Kimia Shaban",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Toronto"
+    },
+    {
+      "name": "Amirhossein Kazerouni",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Toronto"
+    },
+    {
+      "name": "Babak Taati",
+      "role": "organizer",
+      "email": "taati@cs.toronto.edu",
+      "affiliation": "University of Toronto"
+    },
+    {
+      "name": "Ehsan Adeli",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Stanford University"
+    },
+    {
+      "name": "Hamid Rezatofighi",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Monash University"
+    },
+    {
+      "name": "Georgios Pavlakos",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "UT Austin"
+    },
+    {
+      "name": "Eni Halilaj",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Carnegie Mellon University"
+    },
+    {
+      "name": "Youngjoong Kwon",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Emory University"
+    },
+    {
+      "name": "Majid Mirmehdi",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Bristol"
+    },
+    {
+      "name": "Hyewon Seo",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Université de Strasbourg"
+    },
+    {
+      "name": "Andrea Iaboni",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Toronto"
+    },
+    {
+      "name": "Martin McKeown",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of British Columbia"
+    },
+    {
+      "name": "Maryam Mirian",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of British Columbia"
+    },
+    {
+      "name": "Atefeh Irani",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Tehran"
+    },
+    {
+      "name": "Diego Guarin",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Florida"
+    },
+    {
+      "name": "Clint Hansen",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Kiel University"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": "2026-07-08",
+    "notification_date": "2026-07-25",
+    "camera_ready": "2026-08-03",
+    "workshop_date": "2026-09-09",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": "<2周",
+  "days_until_deadline": 12,
+  "tracks": [
+    "Proceedings Track (full paper)",
+    "Non-Proceedings Track",
+    "Parkinsonian Gait Benchmark and Challenge"
+  ],
+  "challenges": [
+    {
+      "challenge_name": "Parkinsonian Gait Benchmark and Challenge",
+      "challenge_url": "https://mocha.care-pd.ca/challenge.html",
+      "platform": "CodaBench",
+      "registration_url": "https://www.codabench.org/competitions/17031",
+      "registration_deadline": null,
+      "submission_deadline": "2026-08-15",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Predict Parkinsonian gait severity score (UPDRS-III) from privacy-preserving 3D gait motion sequences and generalize to unseen clinical sites.",
+      "input": "CARE-PD anonymized SMPL gait mesh sequences.",
+      "output": "Parkinsonian gait severity / UPDRS-III prediction or class label.",
+      "dataset": {
+        "name": "CARE-PD",
+        "download_url": "https://huggingface.co/datasets/care-pd",
+        "size": "multi-site dataset aggregated across nine cohorts plus unseen test sites",
+        "format": "3D SMPL gait mesh sequences",
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": [
+          "Macro-F1"
+        ],
+        "evaluation_server_url": "https://www.codabench.org/competitions/17031",
+        "test_set_availability": "hidden unseen clinical sites"
+      },
+      "baseline": {
+        "code_url": "https://github.com/care-pd",
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": "https://mocha.care-pd.ca/leaderboard.html",
+      "prizes": {
+        "has_prize": true,
+        "total_amount": "€2,000",
+        "breakdown": "First Place €1,000; Runner-Up €500; Best Paper €500"
+      },
+      "rules_url": "https://mocha.care-pd.ca/challenge.html"
+    }
+  ],
+  "challenge_details": [
+    {
+      "challenge_name": "Parkinsonian Gait Benchmark and Challenge",
+      "challenge_url": "https://mocha.care-pd.ca/challenge.html",
+      "platform": "CodaBench",
+      "registration_url": "https://www.codabench.org/competitions/17031",
+      "registration_deadline": null,
+      "submission_deadline": "2026-08-15",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task": "Predict Parkinsonian gait severity score (UPDRS-III) from privacy-preserving 3D gait motion sequences and generalize to unseen clinical sites.",
+      "input": "CARE-PD anonymized SMPL gait mesh sequences.",
+      "output": "Parkinsonian gait severity / UPDRS-III prediction or class label.",
+      "dataset": {
+        "name": "CARE-PD",
+        "download_url": "https://huggingface.co/datasets/care-pd",
+        "size": "multi-site dataset aggregated across nine cohorts plus unseen test sites",
+        "format": "3D SMPL gait mesh sequences",
+        "license": null,
+        "requires_application": null
+      },
+      "evaluation": {
+        "metrics": [
+          "Macro-F1"
+        ],
+        "evaluation_server_url": "https://www.codabench.org/competitions/17031",
+        "test_set_availability": "hidden unseen clinical sites"
+      },
+      "baseline": {
+        "code_url": "https://github.com/care-pd",
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": "https://mocha.care-pd.ca/leaderboard.html",
+      "prizes": {
+        "has_prize": true,
+        "total_amount": "€2,000",
+        "breakdown": "First Place €1,000; Runner-Up €500; Best Paper €500"
+      },
+      "rules_url": "https://mocha.care-pd.ca/challenge.html"
+    }
+  ],
+  "prizes": "Challenge: €1,000 first place + €500 runner-up. Best Paper Award: €500.",
+  "related_resources": [
+    "https://mocha.care-pd.ca/",
+    "https://mocha.care-pd.ca/challenge.html",
+    "https://mocha.care-pd.ca/leaderboard.html",
+    "https://www.codabench.org/competitions/17031",
+    "https://neurips2025.care-pd.ca/",
+    "https://huggingface.co/datasets/care-pd",
+    "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/MoCha"
+  ],
+  "papers": [
+    {
+      "paper_id": "2405.17817",
+      "title": "Benchmarking Skeleton-based Motion Encoder Models for Clinical Applications: Estimating Parkinson's Disease Severity in Walking Sequences",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2405.17817",
+      "pdf_url": "https://arxiv.org/pdf/2405.17817.pdf",
+      "pdf_path": "papers/01-2405.17817/2405.17817.pdf",
+      "metadata_path": "papers/01-2405.17817/paper_metadata.json",
+      "interpretation_path": "papers/01-2405.17817/paper_interpretation.md",
+      "publish_date": "2024-05-28",
+      "citation_count": 11,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Human Motion in Real-World and Clinical Setting – Benchmark and Challenge on Parkinsonian Gait”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Human Motion in Real-World and Clinical Setting – Benchmark and Challenge on Parkinsonian Gait"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "Proceedings full papers up to 14 pages; non-proceedings extended abstracts 2-4 pages, short papers 4-7 pages, full papers up to 14 pages; ECCV style.",
+    "review_type": "single-stage double-blind review without rebuttals",
+    "publication_venue": "ECCV workshop proceedings for Track 1; Track 2 non-archival",
+    "double_blind": true,
+    "supplementary_allowed": true,
+    "arxiv_policy": null
+  },
+  "keynotes": [
+    {
+      "speaker_name": "Gerard Pons-Moll",
+      "affiliation": "University of Tübingen",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Siyu Tang",
+      "affiliation": "ETH Zürich",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Fabien Baradel",
+      "affiliation": "NAVER LABS Europe",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Javier Romero",
+      "affiliation": "Reality Labs Research, Meta",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "R. James Cotton",
+      "affiliation": "Northwestern University & Shirley Ryan AbilityLab",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Ehsan Adeli",
+      "affiliation": "Stanford University",
+      "talk_title": null,
+      "speaker_homepage": null
+    }
+  ],
+  "previous_editions": [],
+  "previous_winners": [],
+  "previous_top_scores": [],
+  "trend_analysis": null,
+  "participation_feasibility": {
+    "participation_difficulty": "中等偏高",
+    "required_compute": "单卡到多卡",
+    "required_expertise": [
+      "3D human motion",
+      "clinical gait analysis",
+      "sequence modeling",
+      "domain generalization"
+    ],
+    "data_availability": "CARE-PD released; CodaBench challenge evaluates hidden unseen sites",
+    "baseline_availability": true,
+    "team_size_recommendation": "3-4 人",
+    "estimated_time_investment": "4-7 周",
+    "registration_required": true,
+    "registration_url": "https://www.codabench.org/competitions/17031",
+    "deadline_urgency": ">1月",
+    "days_until_deadline": 50,
+    "is_deadline_passed": false
+  },
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方列表确认标题、半天时长与主联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://mocha.care-pd.ca/",
+      "accessed_at": "2026-06-26",
+      "note": "官网确认日期、奖金、主题、challenge、CFP、schedule、speakers 和 organizers。"
+    },
+    {
+      "type": "challenge_page",
+      "url": "https://mocha.care-pd.ca/challenge.html",
+      "accessed_at": "2026-06-26",
+      "note": "Challenge instructions 确认 CARE-PD、任务、输入、Macro-F1 和 CodaBench 提交。"
+    },
+    {
+      "type": "openreview",
+      "url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/MoCha",
+      "accessed_at": "2026-06-26",
+      "note": "OpenReview group 确认投稿入口。"
+    }
+  ],
+  "gaps": [
+    "Challenge team limit、daily submission limit、dataset license 和官方 baseline score 未公开。"
+  ],
+  "student_action_items": [
+    "先下载 CARE-PD 数据卡和 GitHub helper code，确认 SMPL 序列维度与标签形式。",
+    "重点做跨站点验证和 domain shift 处理；leaderboard 主指标 Macro-F1。"
+  ],
+  "last_verified_at": "2026-06-26",
+  "evidence_note": "Only public and verifiable information clearly tied to ECCV 2026 was recorded; uncertain fields remain null."
+}

@@ -1,0 +1,107 @@
+{
+  "id": 62,
+  "slug": "3rd-neural-slam-workshop-neuslam",
+  "title": "3rd Neural SLAM Workshop (NeuSLAM)",
+  "short_name": "NeuSLAM",
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://sites.google.com/view/neuslam",
+  "main_organizer": "Martin R. Oswald",
+  "main_contact_email": "m.r.oswald@uva.nl",
+  "organizers": [
+    {
+      "name": "Martin R. Oswald",
+      "role": "main organizer",
+      "email": "m.r.oswald@uva.nl",
+      "affiliation": "University of Amsterdam"
+    }
+  ],
+  "topics_zh": [
+    "神经 SLAM",
+    "三维重建",
+    "场景表示",
+    "机器人感知"
+  ],
+  "topics_en": [
+    "neural SLAM",
+    "3D reconstruction",
+    "scene representation",
+    "robot perception"
+  ],
+  "summary_zh": "NeuSLAM 是第 3 届 Neural SLAM workshop，聚焦神经场、三维表示、定位建图和机器人场景理解。ECCV 官方列表确认其为半天 workshop；OpenReview group 确认 ECCV 2026 NeuSLAM 投稿入口，公开 invitation due date 为 2026-08-01 23:59 UTC。",
+  "summary_en": "NeuSLAM focuses on neural SLAM, neural scene representations, mapping, localization, and 3D reconstruction for embodied and robotic perception.",
+  "cfp_url": "https://sites.google.com/view/neuslam",
+  "submission_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/NeuSLAM",
+  "important_dates": {
+    "submission_deadline": "2026-08-01",
+    "notification_date": null,
+    "camera_ready": null,
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": false,
+    "has_keynote": null,
+    "has_panel": null,
+    "has_schedule": null
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方 workshop 列表确认标题、半天时长与联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://sites.google.com/view/neuslam",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 官方列表与 OpenReview group 均指向该网站；Google Sites 正文抓取不稳定。"
+    },
+    {
+      "type": "openreview",
+      "url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/NeuSLAM",
+      "accessed_at": "2026-06-26",
+      "note": "OpenReview group 和 submission invitation 确认投稿入口及 2026-08-01 截止。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2209.09357",
+      "title": "MeSLAM: Memory Efficient SLAM based on Neural Fields",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2209.09357",
+      "pdf_url": "https://arxiv.org/pdf/2209.09357.pdf",
+      "pdf_path": "papers/01-2209.09357/2209.09357.pdf",
+      "metadata_path": "papers/01-2209.09357/paper_metadata.json",
+      "interpretation_path": "papers/01-2209.09357/paper_interpretation.md",
+      "publish_date": "2022-09-19",
+      "citation_count": 23,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“3rd Neural SLAM Workshop (NeuSLAM)”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "3rd Neural SLAM Workshop (NeuSLAM)"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [
+    "important_dates.notification_date",
+    "important_dates.camera_ready",
+    "activities.has_keynote",
+    "activities.has_panel",
+    "activities.has_schedule"
+  ],
+  "status": "partially_enriched"
+}

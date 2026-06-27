@@ -1,0 +1,74 @@
+{
+  "paper_id": "2510.08991",
+  "title": "Creation, Critique, and Consumption: Exploring Generative AI Descriptions for Supporting Blind and Low Vision Professionals with Visual Tasks",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2510.08991",
+  "pdf_url": "https://arxiv.org/pdf/2510.08991.pdf",
+  "pdf_path": "papers/01-2510.08991/2510.08991.pdf",
+  "metadata_path": "papers/01-2510.08991/paper_metadata.json",
+  "interpretation_path": "papers/01-2510.08991/paper_interpretation.md",
+  "publish_date": "2025-10-10",
+  "citation_count": 0,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“ECCV 2026 Workshop on Visual Persuasion (VisPer)”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "ECCV 2026 Workshop on Visual Persuasion (VisPer)",
+  "authors": [
+    {
+      "name": "Lucy Jiang",
+      "affiliations": [
+        "University of Washington, Seattle, WA, USA"
+      ]
+    },
+    {
+      "name": "Lotus Zhang",
+      "affiliations": [
+        "University of Washington, Seattle, WA, USA"
+      ]
+    },
+    {
+      "name": "Leah Findlater",
+      "affiliations": [
+        "University of Washington, Seattle, WA, USA"
+      ]
+    }
+  ],
+  "abstract": "Many blind and low vision (BLV) people are excluded from professional roles that may involve visual tasks due to access barriers and persisting stigmas. Advancing generative AI systems can support BLV people through providing contextual and personalized visual descriptions for creation, critique, and consumption. In this workshop paper, we provide design suggestions for how visual descriptions can be better contextualized for multiple professional tasks. We conclude by discussing how these designs can improve autonomy, inclusion, and skill development over time.",
+  "tldr": "This workshop paper proposes context-aware, task-specific AI-generated visual descriptions to support blind and low vision (BLV) professionals in visual communication tasks such as video creation and marketing design. It introduces design recommendations for AI systems that go beyond basic accessibility by providing nuanced, personalized descriptions of visual trends, aesthetic qualities, brand guidelines, and collaborative interfaces—including spatial layout, color fidelity, and real-time cursor positioning—thereby enhancing autonomy, inclusion, and professional skill development in visually-oriented work environments.",
+  "categories": [
+    "cs.HC"
+  ],
+  "keywords": [
+    "contextual visual descriptions",
+    "task-specific AI assistance",
+    "visual literacy augmentation",
+    "collaborative workspace accessibility",
+    "aesthetic metadata generation"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 4243,
+  "sections": [
+    {
+      "name": "1. Introduction",
+      "tldr": "This paper introduces a novel contribution by proposing AI-powered, context-aware and personalized visual description systems that go beyond basic accessibility to support blind and low vision professionals in mastering professional visual communication tasks like video creation and marketing design.",
+      "token_count": 413
+    },
+    {
+      "name": "2. Design Suggestions for Visual Descriptions",
+      "tldr": "This section recommends designing AI-powered, personalized visual description systems tailored to the unique needs of blind and low vision professionals in both independent video creation and collaborative advertising environments.",
+      "token_count": 852
+    },
+    {
+      "name": "3. Discussion and Conclusion",
+      "tldr": "BLV people possess deep visual literacy through lived experience, challenging assumptions about visual ability and demonstrating that accessible visual communication tools should augment, not assume, their visual understanding—leading to improved inclusion, autonomy, and workplace representation.",
+      "token_count": 332
+    },
+    {
+      "name": "4. Workshop Involvement",
+      "tldr": "This section introduces the authors' backgrounds in accessibility and human-centered design, highlighting their research on AI-driven accessibility for blind and low vision individuals in creative and professional contexts, and their interest in contributing to and learning from a workshop on inclusive generative AI in the workplace.",
+      "token_count": 362
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

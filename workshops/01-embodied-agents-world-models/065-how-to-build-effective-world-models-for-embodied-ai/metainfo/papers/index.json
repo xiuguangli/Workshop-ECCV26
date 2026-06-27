@@ -1,0 +1,17 @@
+[
+  {
+    "paper_id": "2510.16732",
+    "title": "A Comprehensive Survey on World Models for Embodied AI",
+    "source_type": "related_representative",
+    "paper_url": "https://arxiv.org/abs/2510.16732",
+    "pdf_url": "https://arxiv.org/pdf/2510.16732.pdf",
+    "pdf_path": "papers/01-2510.16732/2510.16732.pdf",
+    "metadata_path": "papers/01-2510.16732/paper_metadata.json",
+    "interpretation_path": "papers/01-2510.16732/paper_interpretation.md",
+    "publish_date": "2025-10-19",
+    "citation_count": 37,
+    "evidence_status": "full_text_available",
+    "selection_reason_zh": "这篇论文与 workshop“How to Build Effective World Models for Embodied AI”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+    "query_used": "How to Build Effective World Models for Embodied AI"
+  }
+]

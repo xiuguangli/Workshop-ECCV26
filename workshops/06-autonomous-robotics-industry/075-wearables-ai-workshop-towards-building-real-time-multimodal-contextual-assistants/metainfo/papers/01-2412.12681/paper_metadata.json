@@ -1,0 +1,90 @@
+{
+  "paper_id": "2412.12681",
+  "title": "Everyday AR through AI-in-the-Loop",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2412.12681",
+  "pdf_url": "https://arxiv.org/pdf/2412.12681.pdf",
+  "pdf_path": "papers/01-2412.12681/2412.12681.pdf",
+  "metadata_path": "papers/01-2412.12681/paper_metadata.json",
+  "interpretation_path": "papers/01-2412.12681/paper_interpretation.md",
+  "publish_date": "2024-12-17",
+  "citation_count": 10,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Wearables AI Workshop: Towards Building Real-time Multimodal Contextual Assistants”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Wearables AI Workshop: Towards Building Real-time Multimodal Contextual Assistants",
+  "authors": [
+    {
+      "name": "Ryo Suzuki",
+      "affiliations": [
+        "University of Colorado Boulder",
+        "Boulder",
+        "USA"
+      ]
+    },
+    {
+      "name": "Mar Gonzalez-Franco",
+      "affiliations": [
+        "Google",
+        "Seattle",
+        "USA"
+      ]
+    },
+    {
+      "name": "Misha Sra",
+      "affiliations": [
+        "UC Santa Barbara",
+        "Santa Barbara",
+        "USA"
+      ]
+    },
+    {
+      "name": "David Lindlbauer",
+      "affiliations": [
+        "Carnegie Mellon University",
+        "Pittsburgh",
+        "USA"
+      ]
+    }
+  ],
+  "abstract": "This workshop brings together experts and practitioners from augmented reality (AR) and artificial intelligence (AI) to shape the future of AI-in-the-loop everyday AR experiences. With recent advancements in both AR hardware and AI capabilities, we envision that everyday AR -- always-available and seamlessly integrated into users' daily environments -- is becoming increasingly feasible. This workshop will explore how AI can drive such everyday AR experiences. We discuss a range of topics, including adaptive and context-aware AR, generative AR content creation, always-on AI assistants, AI-driven accessible design, and real-world-oriented AI agents. Our goal is to identify the opportunities and challenges in AI-enabled AR, focusing on creating novel AR experiences that seamlessly blend the digital and physical worlds. Through the workshop, we aim to foster collaboration, inspire future research, and build a community to advance the research field of AI-enhanced AR.",
+  "tldr": "[Workshop Proposal / Position Paper] This workshop proposes a vision for 'everyday AR' enabled by AI-in-the-loop systems, where AR experiences dynamically adapt to user context, environment, and activity through real-time AI integration. It explores four key domains: context-aware adaptation, always-on LLM-powered assistants, AI-guided task performance (e.g., in physical or manual tasks), and on-demand generative AR content creation using multimodal AI. The paper emphasizes shifting from static, application-specific AR to seamless, anticipatory, and user-centered interactions that blend digital and physical worlds via continuous AI reasoning and real-time content generation.",
+  "categories": [
+    "cs.HC",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "keywords": [
+    "AI-in-the-loop",
+    "context-aware AR",
+    "always-on AI assistant",
+    "multimodal generative AR",
+    "adaptive task guidance"
+  ],
+  "venue": "CHI Extended Abstracts",
+  "journal_name": "Proceedings of the Extended Abstracts of the CHI Conference on Human Factors in Computing Systems",
+  "token_count": 7244,
+  "sections": [
+    {
+      "name": "1. Motivation",
+      "tldr": "This section argues that the convergence of Augmented Reality and Artificial Intelligence—through an AI-in-the-loop approach—enables the realization of everyday AR, where dynamic, context-aware, and adaptive interactions become feasible, paving the way for a user-centered, ubiquitous digital experience.",
+      "token_count": 2056
+    },
+    {
+      "name": "2. Organizers",
+      "tldr": "This section introduces key researchers in augmented reality and human-AI interaction, highlighting their academic affiliations, research focuses, and contributions to advancing AR, XR, and tangible interfaces through AI and adaptive systems.",
+      "token_count": 345
+    },
+    {
+      "name": "3. Workshop Format and Plans",
+      "tldr": "The workshop will be a one-day, in-person event featuring interactive activities, position paper presentations, and keynote talks to foster collaboration and inspire future research on AI-enabled everyday AR.",
+      "token_count": 1275
+    },
+    {
+      "name": "4. Call for Participation",
+      "tldr": "This workshop invites researchers and practitioners to co-create a vision for AI-enabled, everyday augmented reality through collaborative discussions, hands-on activities, and shared research agendas, with a focus on inclusivity, accessibility, and real-world integration.",
+      "token_count": 621
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

@@ -1,0 +1,204 @@
+{
+  "workshop_id": 60,
+  "title": "Workshop on Visual Perception and Reasoning in the Interactable World",
+  "short_name": "X-REASON",
+  "edition_number": 1,
+  "official_workshop_url": "https://xreason-workshop.github.io/",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "full-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Katie Z. Luo",
+      "role": "main organizer",
+      "email": "katieluo@stanford.edu",
+      "affiliation": "Stanford University"
+    },
+    {
+      "name": "Congyue Deng",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "MIT"
+    },
+    {
+      "name": "Haoran Geng",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "UC Berkeley"
+    },
+    {
+      "name": "Lena Wild",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "KTH Royal Institute of Technology"
+    },
+    {
+      "name": "Milan Ganai",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Stanford University"
+    },
+    {
+      "name": "Vitor Guizilini",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Toyota Research Institute"
+    },
+    {
+      "name": "Jitendra Malik",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "UC Berkeley"
+    },
+    {
+      "name": "Leonidas Guibas",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Stanford University"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": "2026-07-31",
+    "notification_date": "2026-08-19",
+    "camera_ready": "2026-08-26",
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": ">1月",
+  "days_until_deadline": 35,
+  "tracks": [
+    "Main Paper Track"
+  ],
+  "challenges": [],
+  "challenge_details": [],
+  "prizes": "Best paper awards are listed in the tentative schedule; prize amount is not public.",
+  "related_resources": [
+    "https://xreason-workshop.github.io/",
+    "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/X-Reason"
+  ],
+  "papers": [
+    {
+      "paper_id": "1806.11490",
+      "title": "Introducing particle physics concepts through visual art",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/1806.11490",
+      "pdf_url": "https://arxiv.org/pdf/1806.11490.pdf",
+      "pdf_path": "papers/01-1806.11490/1806.11490.pdf",
+      "metadata_path": "papers/01-1806.11490/paper_metadata.json",
+      "interpretation_path": "papers/01-1806.11490/paper_interpretation.md",
+      "publish_date": "2018-06-28",
+      "citation_count": 3,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Workshop on Visual Perception and Reasoning in the Interactable World”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Workshop on Visual Perception and Reasoning in the Interactable World"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "4-page extended abstracts or 8-page non-archival workshop papers, ECCV 2026 template",
+    "review_type": "double-blind program committee review",
+    "publication_venue": "Non-archival workshop presentation; official page says papers are not planned for archival proceedings",
+    "double_blind": true,
+    "supplementary_allowed": null,
+    "arxiv_policy": null
+  },
+  "keynotes": [
+    {
+      "speaker_name": "Marco Pavone",
+      "affiliation": "Stanford University",
+      "talk_title": null,
+      "speaker_homepage": "https://web.stanford.edu/~pavone/"
+    },
+    {
+      "speaker_name": "Xiaolong Wang",
+      "affiliation": "UC San Diego & ARI",
+      "talk_title": null,
+      "speaker_homepage": "https://xiaolonw.github.io/"
+    },
+    {
+      "speaker_name": "Bharath Hariharan",
+      "affiliation": "Cornell University",
+      "talk_title": null,
+      "speaker_homepage": "https://www.cs.cornell.edu/~bharathh/"
+    },
+    {
+      "speaker_name": "Vincent Sitzmann",
+      "affiliation": "MIT",
+      "talk_title": null,
+      "speaker_homepage": "https://www.vincentsitzmann.com/"
+    },
+    {
+      "speaker_name": "Boyi Li",
+      "affiliation": "NVIDIA & UC Berkeley",
+      "talk_title": null,
+      "speaker_homepage": "https://sites.google.com/site/boyilics/"
+    },
+    {
+      "speaker_name": "Jiajun Wu",
+      "affiliation": "Stanford University",
+      "talk_title": null,
+      "speaker_homepage": "https://jiajunwu.com/"
+    },
+    {
+      "speaker_name": "Fu-En Yang",
+      "affiliation": "NVIDIA",
+      "talk_title": null,
+      "speaker_homepage": "https://fuenyang1127.github.io/"
+    },
+    {
+      "speaker_name": "Serge Belongie",
+      "affiliation": "University of Copenhagen",
+      "talk_title": null,
+      "speaker_homepage": "https://serge.belongie.com/"
+    }
+  ],
+  "previous_editions": [],
+  "participation_feasibility": {
+    "participation_difficulty": "中等",
+    "required_compute": "单卡到多卡",
+    "required_expertise": [
+      "visual reasoning",
+      "embodied AI",
+      "3D/spatial perception",
+      "robot navigation or manipulation"
+    ],
+    "data_availability": "论文投稿为主；无公开 challenge 数据集要求",
+    "baseline_availability": null,
+    "team_size_recommendation": "1-3 人",
+    "estimated_time_investment": "3-5 周",
+    "registration_required": true,
+    "registration_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/X-Reason",
+    "deadline_urgency": ">1月",
+    "days_until_deadline": 35,
+    "is_deadline_passed": false
+  },
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方 workshop 列表确认标题、时长与联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://xreason-workshop.github.io/",
+      "accessed_at": "2026-06-26",
+      "note": "官网确认主题、日期、投稿说明、日程、invited speakers 与组织者。"
+    },
+    {
+      "type": "openreview",
+      "url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/X-Reason",
+      "accessed_at": "2026-06-26",
+      "note": "OpenReview group 确认投稿入口。"
+    }
+  ],
+  "gaps": [
+    "奖金金额未公开",
+    "supplementary/arXiv policy 未在官网明确说明"
+  ],
+  "student_action_items": [
+    "7月31日前在 OpenReview 提交 4页 extended abstract 或 8页 non-archival workshop paper。",
+    "优先准备视觉推理、物理可供性、空间关系、主动感知或 VLA/embodied reasoning 方向的短论文。"
+  ],
+  "last_updated": "2026-06-26"
+}

@@ -1,0 +1,111 @@
+{
+  "paper_id": "2208.11388",
+  "title": "WiCV 2022: The Tenth Women In Computer Vision Workshop",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2208.11388",
+  "pdf_url": "https://arxiv.org/pdf/2208.11388.pdf",
+  "pdf_path": "papers/01-2208.11388/2208.11388.pdf",
+  "metadata_path": "papers/01-2208.11388/paper_metadata.json",
+  "interpretation_path": "papers/01-2208.11388/paper_interpretation.md",
+  "publish_date": "2022-08-24",
+  "citation_count": 2,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Women in Computer Vision”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Women in Computer Vision",
+  "authors": [
+    {
+      "name": "Doris Antensteiner",
+      "affiliations": [
+        "Austrian Institute of Technology"
+      ]
+    },
+    {
+      "name": "Silvia Bucci",
+      "affiliations": [
+        "Polytechnic of Turin"
+      ]
+    },
+    {
+      "name": "Arushi Goel",
+      "affiliations": [
+        "University of Edinburgh"
+      ]
+    },
+    {
+      "name": "Marah Halawa",
+      "affiliations": [
+        "Technical University of Berlin"
+      ]
+    },
+    {
+      "name": "Niveditha Kalavakonda",
+      "affiliations": [
+        "Univeristy of Washington"
+      ]
+    },
+    {
+      "name": "Tejaswi Kasarla",
+      "affiliations": [
+        "University of Amsterdam"
+      ]
+    },
+    {
+      "name": "Miaomiao Liu",
+      "affiliations": [
+        "Australian National University"
+      ]
+    },
+    {
+      "name": "Nermin Samet",
+      "affiliations": [
+        "Ecole des Ponts ParisTech",
+        "ETS Montreal"
+      ]
+    },
+    {
+      "name": "Ivaxi Sheth",
+      "affiliations": [
+        "Mila-Quebec AI"
+      ]
+    }
+  ],
+  "abstract": "In this paper, we present the details of Women in Computer Vision Workshop - WiCV 2022, organized alongside the hybrid CVPR 2022 in New Orleans, Louisiana. It provides a voice to a minority (female) group in the computer vision community and focuses on increasing the visibility of these researchers, both in academia and industry. WiCV believes that such an event can play an important role in lowering the gender imbalance in the field of computer vision. WiCV is organized each year where it provides a) opportunity for collaboration between researchers from minority groups, b) mentorship to female junior researchers, c) financial support to presenters to overcome monetary burden and d) large and diverse choice of role models, who can serve as examples to younger researchers at the beginning of their careers. In this paper, we present a report on the workshop program, trends over the past years, a summary of statistics regarding presenters, attendees, and sponsorship for the WiCV 2022 workshop.",
+  "tldr": "[workshop report / diversity initiative] WiCV 2022 reports on a hybrid workshop that increased visibility of female researchers in computer vision through diverse keynote talks, peer-reviewed oral/poster presentations, mentoring, and travel grants. Key findings include 70 submissions with 7 oral and 34 poster selections, highlighting growth in participation and topic diversity across deep learning, video understanding, 3D reconstruction, and medical applications; the workshop successfully bridged gender gaps via inclusive programming, financial support, and role modeling across academia and industry.",
+  "categories": [
+    "cs.CV"
+  ],
+  "keywords": [
+    "gender diversity in computer vision",
+    "mentorship in research communities",
+    "hybrid academic workshops",
+    "travel grants for junior researchers",
+    "inclusive research programming"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 3090,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "The novel contribution of the Women in Computer Vision (WiCV) workshop is a targeted, inclusive initiative that addresses the underrepresentation of women in computer vision by fostering mentorship, increasing visibility of female researchers across levels, and providing travel support to enable junior women to attend major conferences—thereby solving the problem of isolation and unequal access to opportunities in the field.",
+      "token_count": 481
+    },
+    {
+      "name": "Workshop Program",
+      "tldr": "The workshop featured a diverse lineup of keynote and oral presentations, panel discussions, and mentoring sessions, adapted to a hybrid format to ensure inclusive and interactive participation for both in-person and virtual attendees.",
+      "token_count": 665
+    },
+    {
+      "name": "Workshop Statistics",
+      "tldr": "The WiCV workshop has seen steady growth in submissions and participation, with high-quality papers accepted for oral and poster presentations, supported by diverse organizing committees and significant sponsorship to promote inclusivity and visibility of female researchers in computer vision.",
+      "token_count": 779
+    },
+    {
+      "name": "Conclusions",
+      "tldr": "WiCV at CVPR 2022 has strengthened the global computer vision community by promoting inclusivity, gender balance, and meaningful connections among female researchers across academia and industry.",
+      "token_count": 134
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

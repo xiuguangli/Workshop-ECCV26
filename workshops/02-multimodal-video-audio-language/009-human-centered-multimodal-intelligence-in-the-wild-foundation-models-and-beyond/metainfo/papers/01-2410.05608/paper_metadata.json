@@ -1,0 +1,79 @@
+{
+  "paper_id": "2410.05608",
+  "title": "Multimodal Large Language Models and Tunings: Vision, Language, Sensors, Audio, and Beyond",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2410.05608",
+  "pdf_url": "https://arxiv.org/pdf/2410.05608.pdf",
+  "pdf_path": "papers/01-2410.05608/2410.05608.pdf",
+  "metadata_path": "papers/01-2410.05608/paper_metadata.json",
+  "interpretation_path": "papers/01-2410.05608/paper_interpretation.md",
+  "publish_date": "2024-10-08",
+  "citation_count": 9,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Human-Centered Multimodal Intelligence in the Wild: Foundation Models and Beyond”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Human-Centered Multimodal Intelligence in the Wild: Foundation Models and Beyond",
+  "authors": [
+    {
+      "name": "Soyeon Caren Han",
+      "affiliations": [
+        "University of Melbourne",
+        "Australia"
+      ]
+    },
+    {
+      "name": "Feiqi Cao",
+      "affiliations": [
+        "University of Sydney",
+        "Australia"
+      ]
+    },
+    {
+      "name": "Josiah Poon",
+      "affiliations": [
+        "University of Sydney",
+        "Australia"
+      ]
+    },
+    {
+      "name": "Roberto Navigli",
+      "affiliations": [
+        "Sapienza University of Rome",
+        "Italy"
+      ]
+    }
+  ],
+  "abstract": "This tutorial explores recent advancements in multimodal pretrained and large models, capable of integrating and processing diverse data forms such as text, images, audio, and video. Participants will gain an understanding of the foundational concepts of multimodality, the evolution of multimodal research, and the key technical challenges addressed by these models. We will cover the latest multimodal datasets and pretrained models, including those beyond vision and language. Additionally, the tutorial will delve into the intricacies of multimodal large models and instruction tuning strategies to optimise performance for specific tasks. Hands-on laboratories will offer practical experience with state-of-the-art multimodal models, demonstrating real-world applications like visual storytelling and visual question answering. This tutorial aims to equip researchers, practitioners, and newcomers with the knowledge and skills to leverage multimodal AI. ACM Multimedia 2024 is the ideal venue for this tutorial, aligning perfectly with our goal of understanding multimodal pretrained and large language models, and their tuning mechanisms.",
+  "tldr": "This tutorial provides a comprehensive overview of multimodal large language models beyond vision-language pairs, covering pretraining on audio, video, and time-series data, instruction tuning strategies (including LoRA/QLoRA), and practical demos of downstream tasks like visual storytelling and VQA. It highlights the technical evolution from vision-language foundations to broader modality integration, emphasizing efficient fine-tuning and domain-specific adaptations while addressing limitations and future directions in multimodal AI.",
+  "categories": [
+    "cs.CL"
+  ],
+  "keywords": [
+    "multimodal instruction tuning",
+    "audio-visual pretraining",
+    "efficient fine-tuning",
+    "video foundation models",
+    "cross-modal alignment"
+  ],
+  "venue": "ACM Multimedia",
+  "journal_name": "Proceedings of the 32nd ACM International Conference on Multimedia",
+  "token_count": 2872,
+  "sections": [
+    {
+      "name": "1. Tutorial Description and Length",
+      "tldr": "This tutorial provides a half-day comprehensive overview of multimodal AI, covering foundational concepts, pretrained and large models, instruction tuning, hands-on demos, and future trends.",
+      "token_count": 285
+    },
+    {
+      "name": "2. Detailed Outline of the Tutorial",
+      "tldr": "This tutorial provides a comprehensive overview of multimodal pretrained and large models, covering their foundational concepts, key techniques, instruction tuning strategies, practical applications through hands-on labs, and future challenges and directions.",
+      "token_count": 803
+    },
+    {
+      "name": "3. Related Tutorials and Why ACM MM?",
+      "tldr": "This paper positions itself at the intersection of multimodal pretraining and large-scale foundation models, offering a comprehensive and cross-domain academic review that fills a critical gap in the literature by extending beyond vision-language paradigms to include diverse modalities and applications.",
+      "token_count": 381
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

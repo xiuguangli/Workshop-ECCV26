@@ -1,0 +1,17 @@
+[
+  {
+    "paper_id": "1605.03705",
+    "title": "Movie Description",
+    "source_type": "related_representative",
+    "paper_url": "https://arxiv.org/abs/1605.03705",
+    "pdf_url": "https://arxiv.org/pdf/1605.03705.pdf",
+    "pdf_path": "papers/01-1605.03705/1605.03705.pdf",
+    "metadata_path": "papers/01-1605.03705/paper_metadata.json",
+    "interpretation_path": "papers/01-1605.03705/paper_interpretation.md",
+    "publish_date": "2016-05-12",
+    "citation_count": 415,
+    "evidence_status": "full_text_available",
+    "selection_reason_zh": "这篇论文与 workshop“SLoMO: Story-Level Movie Understanding and Audio Description”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+    "query_used": "SLoMO: Story-Level Movie Understanding and Audio Description"
+  }
+]

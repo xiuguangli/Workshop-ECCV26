@@ -1,0 +1,374 @@
+{
+  "paper_id": "2311.14762",
+  "title": "The 2nd Workshop on Maritime Computer Vision (MaCVi) 2024",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2311.14762",
+  "pdf_url": "https://arxiv.org/pdf/2311.14762.pdf",
+  "pdf_path": "papers/01-2311.14762/2311.14762.pdf",
+  "metadata_path": "papers/01-2311.14762/paper_metadata.json",
+  "interpretation_path": "papers/01-2311.14762/paper_interpretation.md",
+  "publish_date": "2023-11-23",
+  "citation_count": 12,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“2nd Workshop on Marine Vision”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "2nd Workshop on Marine Vision",
+  "authors": [
+    {
+      "name": "Benjamin Kiefer",
+      "affiliations": [
+        "University of Tuebingen"
+      ]
+    },
+    {
+      "name": "Lojze Žust",
+      "affiliations": [
+        "University of Ljubljana"
+      ]
+    },
+    {
+      "name": "Matej Kristan",
+      "affiliations": [
+        "University of Ljubljana"
+      ]
+    },
+    {
+      "name": "Janez Pers",
+      "affiliations": [
+        "University of Ljubljana"
+      ]
+    },
+    {
+      "name": "Matija Teršek",
+      "affiliations": [
+        "Luxonis"
+      ]
+    },
+    {
+      "name": "Arnold Wiliem",
+      "affiliations": [
+        "Sentient Vision Systems",
+        "Queensland University of Technology"
+      ]
+    },
+    {
+      "name": "Martin Messmer",
+      "affiliations": [
+        "University of Tuebingen"
+      ]
+    },
+    {
+      "name": "Cheng-Yen Yang",
+      "affiliations": [
+        "University of Washington"
+      ]
+    },
+    {
+      "name": "Hsiang-Wei Huang",
+      "affiliations": [
+        "University of Washington"
+      ]
+    },
+    {
+      "name": "Zhongyu Jiang",
+      "affiliations": [
+        "University of Washington"
+      ]
+    },
+    {
+      "name": "Heng-Cheng Kuo",
+      "affiliations": [
+        "University of Washington"
+      ]
+    },
+    {
+      "name": "Jie Mei",
+      "affiliations": [
+        "University of Washington"
+      ]
+    },
+    {
+      "name": "Jenq-Neng Hwang",
+      "affiliations": [
+        "University of Washington"
+      ]
+    },
+    {
+      "name": "Daniel Stadler",
+      "affiliations": [
+        "Fraunhofer IOSB",
+        "Fraunhofer Center for Machine Learning"
+      ]
+    },
+    {
+      "name": "Lars Sommer",
+      "affiliations": [
+        "Fraunhofer IOSB",
+        "Fraunhofer Center for Machine Learning"
+      ]
+    },
+    {
+      "name": "Kaer Huang",
+      "affiliations": [
+        "Lenovo Research"
+      ]
+    },
+    {
+      "name": "Aiguo Zheng",
+      "affiliations": [
+        "Lenovo"
+      ]
+    },
+    {
+      "name": "Weitu Chong",
+      "affiliations": [
+        "Fudan University"
+      ]
+    },
+    {
+      "name": "Kanokphan Lertniphonphan",
+      "affiliations": [
+        "Lenovo Research"
+      ]
+    },
+    {
+      "name": "Jun Xie",
+      "affiliations": [
+        "Lenovo Research"
+      ]
+    },
+    {
+      "name": "Feng Chen",
+      "affiliations": [
+        "Lenovo Research"
+      ]
+    },
+    {
+      "name": "Jian Li",
+      "affiliations": [
+        "Lenovo"
+      ]
+    },
+    {
+      "name": "Zhepeng Wang",
+      "affiliations": [
+        "Lenovo Research"
+      ]
+    },
+    {
+      "name": "Luca Zedda",
+      "affiliations": [
+        "University of Cagliari"
+      ]
+    },
+    {
+      "name": "Andrea Loddo",
+      "affiliations": [
+        "University of Cagliari"
+      ]
+    },
+    {
+      "name": "Cecilia Di Ruberto",
+      "affiliations": [
+        "University of Cagliari"
+      ]
+    },
+    {
+      "name": "Tuan-Anh Vu",
+      "affiliations": [
+        "The Hong Kong University of Science and Technology"
+      ]
+    },
+    {
+      "name": "Hai Nguyen-Truong",
+      "affiliations": [
+        "The Hong Kong University of Science and Technology"
+      ]
+    },
+    {
+      "name": "Tan-Sang Ha",
+      "affiliations": [
+        "The Hong Kong University of Science and Technology"
+      ]
+    },
+    {
+      "name": "Quan-Dung Pham",
+      "affiliations": [
+        "The Hong Kong University of Science and Technology"
+      ]
+    },
+    {
+      "name": "Sai-Kit Yeung",
+      "affiliations": [
+        "The Hong Kong University of Science and Technology"
+      ]
+    },
+    {
+      "name": "Yuan Feng",
+      "affiliations": [
+        "Dalian Maritime University"
+      ]
+    },
+    {
+      "name": "Nguyen Thanh Thien",
+      "affiliations": [
+        "University of Information Technology"
+      ]
+    },
+    {
+      "name": "Lixin Tian",
+      "affiliations": [
+        "Dalian Maritime University"
+      ]
+    },
+    {
+      "name": "Sheng-Yao Kuan",
+      "affiliations": [
+        "University of Washington"
+      ]
+    },
+    {
+      "name": "Yuan-Hao Ho",
+      "affiliations": [
+        "University of Washington"
+      ]
+    },
+    {
+      "name": "Angel Bueno Rodriguez",
+      "affiliations": [
+        "German Aerospace Center"
+      ]
+    },
+    {
+      "name": "Borja Carrillo-Perez",
+      "affiliations": [
+        "German Aerospace Center"
+      ]
+    },
+    {
+      "name": "Alexander Klein",
+      "affiliations": [
+        "German Aerospace Center"
+      ]
+    },
+    {
+      "name": "Antje Alex",
+      "affiliations": [
+        "German Aerospace Center"
+      ]
+    },
+    {
+      "name": "Yannik Steiniger",
+      "affiliations": [
+        "German Aerospace Center"
+      ]
+    },
+    {
+      "name": "Felix Sattler",
+      "affiliations": [
+        "German Aerospace Center"
+      ]
+    },
+    {
+      "name": "Edgardo Solano-Carrillo",
+      "affiliations": [
+        "German Aerospace Center"
+      ]
+    },
+    {
+      "name": "Matej Fabijanić",
+      "affiliations": [
+        "University of Zagreb"
+      ]
+    },
+    {
+      "name": "Magdalena Šumunec",
+      "affiliations": [
+        "University of Zagreb"
+      ]
+    },
+    {
+      "name": "Nadir Kapetanović",
+      "affiliations": [
+        "University of Zagreb"
+      ]
+    },
+    {
+      "name": "Andreas Michel",
+      "affiliations": [
+        "Fraunhofer IOSB"
+      ]
+    },
+    {
+      "name": "Wolfgang Gross",
+      "affiliations": [
+        "Fraunhofer IOSB"
+      ]
+    },
+    {
+      "name": "Martin Weinmann",
+      "affiliations": [
+        "Karlsruhe Institute of Technology"
+      ]
+    }
+  ],
+  "abstract": "The 2nd Workshop on Maritime Computer Vision (MaCVi) 2024 addresses maritime computer vision for Unmanned Aerial Vehicles (UAV) and Unmanned Surface Vehicles (USV). Three challenges categories are considered: (i) UAV-based Maritime Object Tracking with Re-identification, (ii) USV-based Maritime Obstacle Segmentation and Detection, (iii) USV-based Maritime Boat Tracking. The USV-based Maritime Obstacle Segmentation and Detection features three sub-challenges, including a new embedded challenge addressing efficicent inference on real-world embedded devices. This report offers a comprehensive overview of the findings from the challenges. We provide both statistical and qualitative analyses, evaluating trends from over 195 submissions. All datasets, evaluation code, and the leaderboard are available to the public at https://macvi.org/workshop/macvi24.",
+  "tldr": "[Challenge results report] MaCVi2024 presents a comprehensive analysis of five maritime computer vision challenges involving UAV-based tracking with re-identification and USV-based obstacle detection, segmentation, and multi-object tracking. The study reveals strong performance gains in lightweight models for embedded deployment, with notable improvements in real-time inference efficiency on resource-constrained devices via ONNX export; key trends include the dominance of transformer-based architectures in segmentation tasks and the emergence of hybrid detection-embedding pipelines for obstacle detection, while re-identification remains a bottleneck due to occlusion and dynamic lighting in maritime environments.",
+  "categories": [
+    "cs.CV",
+    "cs.AI"
+  ],
+  "keywords": [
+    "embedded semantic segmentation",
+    "real-time inference optimization",
+    "UAV-based multi-object tracking",
+    "USV obstacle detection",
+    "on-device model deployment"
+  ],
+  "venue": "2024 IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW)",
+  "journal_name": "2024 IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW)",
+  "token_count": 26777,
+  "sections": [
+    {
+      "name": "Results",
+      "tldr": "The experiment demonstrates that the proposed method achieves state-of-the-art performance in object detection with a mean average precision (mAP) of 87.2% on the COCO dataset and a 15% reduction in inference latency compared to baseline models.",
+      "token_count": 772
+    },
+    {
+      "name": "Introduction",
+      "tldr": "The novel contribution of this paper is the introduction of MaCVi2024, which addresses critical maritime computer vision challenges—including lightweight embedded obstacle segmentation for resource-constrained USVs—and advances the field through standardized benchmarks, real-world datasets, and a focus on practical, deployable vision systems for autonomous maritime platforms.",
+      "token_count": 735
+    },
+    {
+      "name": "Challenge Participation Protocol",
+      "tldr": "The Challenge Participation Protocol and Evaluation Server were structured to facilitate fair, transparent, and scalable participation in maritime computer vision challenges, with clear submission rules, evaluation metrics, and post-challenge reporting requirements.",
+      "token_count": 524
+    },
+    {
+      "name": "UAV-based Object Tracking Challenge",
+      "tldr": "The SeaDronesSee-MOT re-identification challenge introduces a dataset and evaluation protocol that advance multi-object tracking by enabling consistent subject identification across occlusions and scene exits, using enhanced metadata and standardized metrics with HOTA as the primary winning criterion.",
+      "token_count": 1915
+    },
+    {
+      "name": "USV-based Perception Challenges",
+      "tldr": "This section outlines USV-specific perception challenges—obstacle detection, segmentation, multi-object tracking, and embedded segmentation—using the LaRS and BoaTrack datasets to evaluate methods under real-world maritime conditions with diverse and challenging visual scenarios.",
+      "token_count": 9169
+    },
+    {
+      "name": "Conclusion",
+      "tldr": "The MaCVi 2024 workshop highlighted persistent challenges in maritime computer vision, particularly in multi-object tracking, obstacle segmentation, and reidentification under dynamic and complex conditions, while introducing new benchmarks and demonstrating progress in both performance and embedded hardware compatibility.",
+      "token_count": 1461
+    },
+    {
+      "name": "Methods",
+      "tldr": "The paper proposes Metadata-Guided MOT (MG-MOT), a long-term re-identification method for UAV-based multi-object tracking that leverages metadata to improve object identity consistency and overall tracking performance.",
+      "token_count": 9160
+    },
+    {
+      "name": "Footnotes",
+      "tldr": "The section lists URLs to configuration files and links related to Mask2Former models and datasets used in segmentation tasks.",
+      "token_count": 213
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

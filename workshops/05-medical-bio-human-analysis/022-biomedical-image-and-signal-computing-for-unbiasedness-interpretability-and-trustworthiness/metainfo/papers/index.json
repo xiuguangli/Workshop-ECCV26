@@ -1,0 +1,17 @@
+[
+  {
+    "paper_id": "2207.04295",
+    "title": "Explainable AI (XAI) in Biomedical Signal and Image Processing: Promises and Challenges",
+    "source_type": "related_representative",
+    "paper_url": "https://arxiv.org/abs/2207.04295",
+    "pdf_url": "https://arxiv.org/pdf/2207.04295.pdf",
+    "pdf_path": "papers/01-2207.04295/2207.04295.pdf",
+    "metadata_path": "papers/01-2207.04295/paper_metadata.json",
+    "interpretation_path": "papers/01-2207.04295/paper_interpretation.md",
+    "publish_date": "2022-07-09",
+    "citation_count": 10,
+    "evidence_status": "full_text_available",
+    "selection_reason_zh": "这篇论文与 workshop“Biomedical Image and Signal Computing for Unbiasedness, Interpretability, and Trustworthiness”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+    "query_used": "Biomedical Image and Signal Computing for Unbiasedness, Interpretability, and Trustworthiness"
+  }
+]

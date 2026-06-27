@@ -1,0 +1,124 @@
+{
+  "paper_id": "2605.14398",
+  "title": "Coding Agent Is Good As World Simulator",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2605.14398",
+  "pdf_url": "https://arxiv.org/pdf/2605.14398.pdf",
+  "pdf_path": "papers/01-2605.14398/2605.14398.pdf",
+  "metadata_path": "papers/01-2605.14398/paper_metadata.json",
+  "interpretation_path": "papers/01-2605.14398/paper_interpretation.md",
+  "publish_date": "2026-05-14",
+  "citation_count": null,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Agent in World: Living Worlds with Interactive Agents”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Agent in World: Living Worlds with Interactive Agents",
+  "authors": [
+    {
+      "name": "Hongyu Wang",
+      "affiliations": [
+        "Department of Mechanical Engineering",
+        "University of Wisconsin-Madison",
+        "Madison, WI 53706"
+      ]
+    },
+    {
+      "name": "Jingquan Wang",
+      "affiliations": [
+        "Department of Mechanical Engineering",
+        "University of Wisconsin-Madison",
+        "Madison, WI 53706"
+      ]
+    },
+    {
+      "name": "Bocheng Zou",
+      "affiliations": [
+        "School of Computer, Data, and Information Sciences",
+        "University of Wisconsin-Madison",
+        "Madison, WI 53706"
+      ]
+    },
+    {
+      "name": "Radu Serban",
+      "affiliations": [
+        "Department of Mechanical & Aerospace Engineering",
+        "University of Wisconsin-Madison",
+        "Madison, WI 53706"
+      ]
+    },
+    {
+      "name": "Dan Negrut",
+      "affiliations": [
+        "Department of Mechanical & Aerospace Engineering",
+        "University of Wisconsin-Madison",
+        "Madison, WI 53706"
+      ]
+    }
+  ],
+  "abstract": "World models have emerged as a powerful paradigm for building interactive simulation environments, with recent video-based approaches demonstrating impressive progress in generating visually plausible dynamics. However, because these models typically infer dynamics from video and represent them in latent states, they do not explicitly enforce physical constraints. As a result, the generated video rollouts are not physically plausible, exhibiting unstable contacts, distorted shapes, or inconsistent motion. In this paper, we present an agentic framework constructing physics-based world models through executable simulation code. The framework coordinates planning, code generation, visual review, and physics analysis agents. The planning agent converts the natural language prompt into a structured scene plan, the code agent implements it as executable simulation code, and the visual review agent provide visual feedback while the physics analysis agent checks physical consistency. The code is iteratively revised based on the feedback until the simulation matches the prompt reqirements and physical constraints. Experimental results show that our framework outperforms advanced video-based models in physical accuracy, instruction fidelity and visual quality, which could be applied to various scenarios including driving simulation and embodied robot tasks.",
+  "tldr": "[research paper] The paper proposes an agentic framework that constructs physically accurate world models by generating executable simulation code instead of relying on latent or video-based dynamics. It employs a multi-agent system—planning, code generation, visual review, and physics analysis—that iteratively refines simulation code based on feedback until it satisfies both natural language prompts and physical consistency constraints. Experimental results demonstrate superior physical fidelity, instruction adherence, and visual quality compared to state-of-the-art video-based world models, particularly in scenarios requiring long-horizon physical interactions like driving or robotic manipulation.",
+  "categories": [
+    "cs.AI"
+  ],
+  "keywords": [
+    "agentic memory",
+    "executable simulation code",
+    "physics-based world modeling",
+    "multi-agent code refinement",
+    "physical consistency validation"
+  ],
+  "venue": null,
+  "journal_name": null,
+  "token_count": 15246,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces a novel framework that bridges generative video world models and explicit physical simulators by enabling interactive, inspectable, and repairable world models with explicit physical states—solving the critical gap in long-horizon planning and control where plausible visual outputs alone are insufficient for physically meaningful interaction.",
+      "token_count": 2040
+    },
+    {
+      "name": "Methodology",
+      "tldr": "The paper proposes a multi-agent framework that converts natural-language user requests into structured simulation plans, generates executable PyChrono code using a unified asset library, and iteratively refines the simulation through physical validation and visual review by leveraging decomposed convex hulls for efficient collision detection.",
+      "token_count": 3042
+    },
+    {
+      "name": "Experiments",
+      "tldr": "The framework achieves perfect plan generation accuracy (Pass@k = 100% in all conditions) with high resource efficiency, requiring 24–30 minutes and up to 6.3 million tokens per run across diverse scenarios, demonstrating robust planning, prompt adherence, and physical plausibility.",
+      "token_count": 2363
+    },
+    {
+      "name": "Conclusion and Future Work",
+      "tldr": "This paper concludes that while executable PyChrono programs offer a transparent, inspectable, and repairable alternative to video-only world modeling, limitations in asset coverage, computational cost, and scalability highlight the need for improved asset generation, more efficient state representations, and parallel execution capabilities.",
+      "token_count": 404
+    },
+    {
+      "name": "Acknowledgments and Disclosure of Funding",
+      "tldr": "The acknowledgments and funding disclosure section lists sources of financial support and potential conflicts of interest, appearing only in the final paper and not in the anonymized submission.",
+      "token_count": 128
+    },
+    {
+      "name": "Asset Attribution",
+      "tldr": "This section details the assets, LLM backends, implementation techniques, and experiment scenarios used in the agent-based world simulation system, emphasizing the use of structured planning, coordinate resolution, and multi-physics scene construction.",
+      "token_count": 1549
+    },
+    {
+      "name": "Instructions for reporting errors",
+      "tldr": "Users are encouraged to report HTML rendering errors to improve accessibility and mobile support, with additional opportunities to contribute to open-access improvements through development and package conversion.",
+      "token_count": 253
+    }
+  ],
+  "section_excerpts": [
+    {
+      "name": "Introduction",
+      "excerpt": "World models have shown that learned dynamics can support planning and control from compact latent states   ,  ,  ] . More recently, generative video models have pushed\nthis idea toward interactive and visually rich world simulation, including controllable environments, autonomous-driving scenes, and video-based world simulators   ,  ,  ] . These models can produce plausible future observations, but their dynamics are usually represented implicitly rather than as explicit bodies,\njoints, contacts, materials, or solver states. This distinction matters in long-horizon interaction: a world model must not only render the next plausible frame, but also preserve the physical state that\ndetermines what can happen next. Recent efforts toward physical AI and visual world simulation highlight the importance of this problem, but they still leave open how to construct worlds whose mechanics can be\ninspected, executed, and repaired   ,  ,  ] .\n\n##### Related work\n\nPrior work has taken three different views of the world state: a learned latent state, a generated visual state, or an explicit simulator state. Latent world models support planning and control through learned rollouts   ,  ] . Video-based approaches\nextend world modeling toward video prediction, action-conditioned rollouts, and benchmarks for evaluating whether generated videos behave like world models   ,  ] . Both lines are important, but neither directly exposes the simulator-level state needed to specify contacts, articulated mechanisms, deformable objects,\nsensors, or numerical validation. Robot-learning and deformable-object studies expose this issue because success depends on physical behavior rather than plausible appearance alone   ,  ,  ] .\nPhysics simulators start from explicit state rather than learned or generated state. Engines and embodied simulation environments such as MuJoCo, Project Chrono, and Isaac Gym expose bodies, joints, contacts,\nterrain, sensors, and numerical integration as explicit components of the world state   ,  ,  ] . They provide physically meaningful state and diagnostics\nthat video-only world simulators generally lack   ,  ,  ] . Their bottleneck is not physical fidelity, but world construction: users must choose assets, instantiate\nbodies, write simulator code, tune numerical parameters, and inspect failures. Scene-generation methods reduce part of this burden by producing embodied environments, indoor layouts, and language-guided 3D scenes   ,  ,  ] . Physically interactable scene synthesis and physics-augmented LLM agents move closer to physically grounded world construction   ,  ,  ] . However, generating a scene is not the same as building a working simulation: the system must also write simulator-aware code, execute it, review the\nresult, and repair failures.\n\nThis gap suggests a different route for world modeling. Instead of learning a latent video transition model, a system can construct an executable physics world from user input. This shifts the problem from\nframe prediction to simulator-aware world construction, where the system must specify geometry, bodies, joints, contacts, materials, sensors, and numerical settings in executable code.\n\nThis framework transforms world construction into an agentic code-generation problem.\nLLM agents produce plans, call tools, write code, and modify the code through feedback until it satisfy the prompt.   ,  ,  ] .\nPrior work has shown that generated code can serve as an executable interface between model ..."
+    },
+    {
+      "name": "Methodology",
+      "excerpt": "### 2.1 Asset Library and Collision Representation\n\nThe system constructs simulation scenes from two complementary sources of digital assets: external 3D assets collected from public platform   ]  and simulator-native assets distributed with Project Chrono.\nExternal assets provide semantic and visual diversity for everyday objects and indoor scenes, while Chrono assets provide components that are already tied to physical simulation, including vehicles, robots,\nterrain, and geometry shapes.\nBoth sources are organized into a unified asset library that maps high-level object descriptions to simulator-ready geometry, supporting both semantic scene completion and executable physical simulation.\n\n##### Decomposed Convex Hulls for Collision.\n\nDue to the high computational cost of using raw 3D meshes for collision, the system separates visual geometry from collision geometry.\nHigh-resolution meshes are retained for visualization, while physical interactions are computed using simplified collision shapes.\nFor detailed 3D assets, these shapes are constructed as decomposed convex hulls generated by the Approximate Convex Decomposition (CoACD) algorithm   ] .\nCoACD decomposes a 3D mesh into convex components while minimizing collision-aware concavity, yielding a compact collision representation for contact simulation.\n\n### 2.2 Multi-Agent Framework\n\nAs illustrated in Fig. , the proposed framework decomposes physical world construction into a closed-loop agent workflow. Given a user prompt or an optional reference image, the system\nfirst produces a structured simulation plan, generates executable PyChrono code, runs the program in the Chrono engine, and reviews the simulation by physical diagnostics and visual evidence. In this\ndesign, the simulator program serves as the world model: the generated code specifies geometry, mass properties, constraints, contacts, controllers, sensors, rendering, and numerical parameters, while the physics\nengine advances the simulated world through time.\n\n \n\n Figure 1: multi-agent pipeline. \n\nThe framework fixes the same program across iterations rather than regenerating a new script from scratch after each failure. It begins by translating the user request into a structured plan with one or more\nimplementation stages. Before code generation, the user can approve the plan or specify missing details, since natural-language requests often leave concrete simulator choices underspecified, including object\ndimensions, actuation, duration, time step, camera placement, and output modality. Once the plan is confirmed, the code agent generates an initial program using simulator knowledge from the skill library and\nassets from the asset library.\n\nAt each implementation stage, the generated program is executed in Chrono, producing trajectory data, simulation video, and execution logs. The visual review agent describes the video in terms of scene layout,\ndynamics, object interactions, and possible visual inconsistencies. The validation stage then combines simulator logs, physical states, and visual evidence to decide whether the simulation matches the confirmed\nplan. If it does, the system proceeds to the next stage. Otherwise, the validator returns a structured error report, and the code agent patches the current program. The loop ends until the final program satisfies\nall steps in the plan.\n\n### 2.3 Plan Agent\n\nThe plan agent converts an underspecified user request into a simulator-oriented plan before code generation,\nwhich ..."
+    },
+    {
+      "name": "Experiments",
+      "excerpt": "We evaluate the framework through three complementary analyses.\nFirst, we ablate the optional reference image used by the Plan Agent to examine how visual grounding affects the generated plan.\nSecond, we report the time and token usage required for a single generation.\nThird, we evaluate rendered simulation rollouts on WorldModelBench   ] , a benchmark for assessing video generation models as world models.\nTogether, these evaluations examine planning robustness, resource usage, prompt adherence, and physical plausibility.\n\nThe experiments include three scenarios described in Appendix : a Go2 robot patrolling an office, an HMMWV driving on outdoor terrain, and a specific Fluid-Solid Interaction (FSI) scenario: a Polaris vehicle crossing a floating block on water.\n\n### 3.1 Ablation Study\n\nWe ablate the optional reference-image input of the Plan Agent.\nFor each task, plans are generated under two input types: text prompt only and text prompt with a reference image.\nEach task-input pair is run for five independent trials. A plan is judged successful when it parses cleanly into the structured format consumed by the Code Agent and a human reviewer confirms that the listed entities, object construction choices, topology relations, and physical roles match the requested scene.\nTable  reports the Pass@k scores for the completed trial cells.\n\n Table 1: Plan-Agent ablation study. Pass@k denotes the probability that at least one successful plan is obtained within k sampled attempts. \n\n|  | Text only | | | Text + Image | | |\n| --- | --- | --- | --- | --- | --- | --- |\n| Task | Pass@1 | Pass@3 | Pass@5 | Pass@1 | Pass@3 | Pass@5 |\n| Outdoor vehicle | 100% | 100% | 100% | 100% | 100% | 100% |\n| FSI vehicle | 100% | 100% | 100% | 100% | 100% | 100% |\n| Robot in office | 100% | 100% | 100% | 100% | 100% | 100% |\n\nThe high success rates in both input conditions should be interpreted in the context of the planning schema and prompt constraints.\nIn most trials, both the text-only and text-plus-image settings produced plans with the correct required objects and physical roles.\nThe main differences between sampled plans were often in how the task was divided into implementation steps, rather than in whether the scene contained the requested objects.\nThese differences in step decomposition should not be treated as failures since they preserve the information needed by the Code Agent to implement the simulation correctly.\n\n### 3.2 Time and Token Usage\n\nWe report the wall-clock time and token usage for one successful end-to-end agent run of each demo scenario.\nThe measurement starts from plan generation and ends when the system produces an accepted simulation.\nThe token counts are summed over all LLM calls in the run.\nThese results are meant to provide a representative cost profile of the system, rather than an estimate of average runtime.\nSince LLM agents are stochastic, the number of agent calls and repair iterations can vary across runs; the values in Table  should therefore be read as examples of successful runs.\n\n Table 2: Wall-clock time and token usage for representative successful end-to-end runs. Token counts are summed over all LLM calls in each run. \n\n| Scenario | Time (min) | Input tokens | Output tokens | Cached tokens | Total tokens |\n| --- | --- | --- | --- | --- | --- |\n| Outdoor vehicle | 24 | 9.30e+05 | 2.37e+04 | 7.27e+05 | 1.68e+06 |\n| FSI vehicle | 30 | 1.74e+06 | 6.34e+04 | 1.44e+06 | 3.24e+06 |\n| Robot in office | 28 | 3.56e+06 | ..."
+    }
+  ],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

@@ -1,0 +1,163 @@
+{
+  "id": 63,
+  "slug": "2nd-workshop-on-mucg-multimodal-large-language-models-for-unified-comprehension-and-generation",
+  "title": "2nd Workshop on MUCG: Multimodal Large Language Models for Unified Comprehension and Generation",
+  "short_name": "MUCG",
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "full-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://mllm-mucg.github.io/ECCV2026/",
+  "main_organizer": "Shengqiong Wu",
+  "main_contact_email": "shengqiong.wu@cs.ox.ac.uk",
+  "organizers": [
+    {
+      "name": "Shengqiong Wu",
+      "role": "main organizer",
+      "email": "shengqiong.wu@cs.ox.ac.uk",
+      "affiliation": "University of Oxford"
+    },
+    {
+      "name": "Jinheng Xie",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "National University of Singapore"
+    },
+    {
+      "name": "Haozhe Liu",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "NVIDIA Research"
+    },
+    {
+      "name": "Tian Ye",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "HKUST(GZ) / NVIDIA Research"
+    },
+    {
+      "name": "Yanguang Zhao",
+      "role": "executor",
+      "email": null,
+      "affiliation": "National University of Singapore"
+    },
+    {
+      "name": "Enze Xie",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "NVIDIA Research / MIT HAN Lab"
+    },
+    {
+      "name": "Sivan Doveh",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Stanford University"
+    },
+    {
+      "name": "Anna Kukleva",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Meta / Max Planck Institute for Informatics"
+    },
+    {
+      "name": "Jehanzeb Mirza",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Xero"
+    },
+    {
+      "name": "Mingchen Zhuge",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "KAUST"
+    },
+    {
+      "name": "Hao Fei",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Oxford"
+    }
+  ],
+  "topics_zh": [
+    "多模态大模型",
+    "统一理解与生成",
+    "视觉语言模型",
+    "多模态评测"
+  ],
+  "topics_en": [
+    "multimodal large language models",
+    "unified comprehension and generation",
+    "vision-language models",
+    "multimodal evaluation"
+  ],
+  "summary_zh": "MUCG 第 2 届 workshop 聚焦多模态大模型的统一理解与生成，覆盖 captioning、VQA、grounding、视频/音频/3D、多模态生成、统一 tokenization、混合自回归-扩散架构和评测。官网确认 archival 截止为 2026-07-01，non-archival 截止为 2026-07-25，并安排 keynote、poster、oral 和 panel。",
+  "summary_en": "MUCG studies multimodal large language models for unified comprehension and generation, including multimodal understanding, content generation, unified architectures, synergistic learning, and evaluation.",
+  "cfp_url": "https://mllm-mucg.github.io/ECCV2026/",
+  "submission_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/MUCG",
+  "important_dates": {
+    "submission_deadline": "2026-07-01",
+    "notification_date": "2026-07-18",
+    "camera_ready": "2026-08-12",
+    "workshop_date": null,
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": false,
+    "has_keynote": true,
+    "has_panel": true,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方 workshop 列表确认标题、全天时长与联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://mllm-mucg.github.io/ECCV2026/",
+      "accessed_at": "2026-06-26",
+      "note": "官网确认主题、tracks、重要日期、日程、speaker、panel、组织者与投稿说明。"
+    },
+    {
+      "type": "openreview",
+      "url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/MUCG",
+      "accessed_at": "2026-06-26",
+      "note": "OpenReview group 确认投稿入口。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2501.12327",
+      "title": "VARGPT: Unified Understanding and Generation in a Visual Autoregressive Multimodal Large Language Model",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2501.12327",
+      "pdf_url": "https://arxiv.org/pdf/2501.12327.pdf",
+      "pdf_path": "papers/01-2501.12327/2501.12327.pdf",
+      "metadata_path": "papers/01-2501.12327/paper_metadata.json",
+      "interpretation_path": "papers/01-2501.12327/paper_interpretation.md",
+      "publish_date": "2025-01-21",
+      "citation_count": 43,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“2nd Workshop on MUCG: Multimodal Large Language Models for Unified Comprehension and Generation”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "2nd Workshop on MUCG: Multimodal Large Language Models for Unified Comprehension and Generation"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [
+    "important_dates.workshop_date"
+  ],
+  "status": "partially_enriched"
+}

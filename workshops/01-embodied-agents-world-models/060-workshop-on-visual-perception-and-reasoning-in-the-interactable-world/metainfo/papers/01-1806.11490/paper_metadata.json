@@ -1,0 +1,101 @@
+{
+  "paper_id": "1806.11490",
+  "title": "Introducing particle physics concepts through visual art",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/1806.11490",
+  "pdf_url": "https://arxiv.org/pdf/1806.11490.pdf",
+  "pdf_path": "papers/01-1806.11490/1806.11490.pdf",
+  "metadata_path": "papers/01-1806.11490/paper_metadata.json",
+  "interpretation_path": "papers/01-1806.11490/paper_interpretation.md",
+  "publish_date": "2018-06-28",
+  "citation_count": 3,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Workshop on Visual Perception and Reasoning in the Interactable World”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Workshop on Visual Perception and Reasoning in the Interactable World",
+  "authors": [
+    {
+      "name": "I. Andrews",
+      "affiliations": [
+        "In-Public, Community arts group",
+        "Birmingham, United Kingdom"
+      ]
+    },
+    {
+      "name": "K. Nikolopoulos",
+      "affiliations": [
+        "School of Physics and Astronomy",
+        "University of Birmingham",
+        "B15 2TT, United Kingdom"
+      ]
+    }
+  ],
+  "abstract": "The development of a workshop using the language, techniques, and processes of visual art to introduce particle physics concepts is described. Innovative delivery methods committed to the interaction and collaboration of different specialist areas are utilised, which - in curriculum terms - encourages connections to be made between separate subjects to the benefit of both. Beyond enhancing understanding about the nature of the microcosm, this approach aims to stimulate a \"creative curiosity\" about the world.",
+  "tldr": "[educational interdisciplinary workshop design] A visual arts-based workshop integrates particle physics concepts into fine art education for secondary students, using hands-on drawing, sculpture, and performance to make invisible subatomic phenomena tangible. Students engage with the Standard Model through tactile models ('subatomic pushies') and detector simulations, then explore open questions like dark matter and dark energy, fostering creative curiosity via art-science dialogue and collaborative critique. The pedagogical model emphasizes embodied understanding, interdisciplinarity, and student agency in constructing scientific narratives through artistic expression.",
+  "categories": [
+    "physics.ed-ph"
+  ],
+  "keywords": [
+    "art-science pedagogy",
+    "visualisation of abstract science",
+    "interdisciplinary curriculum design",
+    "creative curiosity in science education",
+    "tactile learning in physics"
+  ],
+  "venue": "The Physical Educator",
+  "journal_name": "Physics Education",
+  "token_count": 5019,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces a novel interdisciplinary approach that leverages visual arts to make particle physics more accessible and engaging for young audiences by drawing parallels between scientific observation and artistic expression in making the invisible visible.",
+      "token_count": 217
+    },
+    {
+      "name": "Workshop development",
+      "tldr": "The workshop creatively integrates particle physics and fine art through interdisciplinary methods, enabling students to explore scientific concepts experientially while developing artistic skills and critical thinking in a curriculum-aligned, pedagogically informed format.",
+      "token_count": 496
+    },
+    {
+      "name": "Introducing Particle Physics concepts",
+      "tldr": "This workshop innovates by using art-based, hands-on activities—such as drawing, sculpture, and performance—to bridge particle physics concepts with creative expression, thereby addressing the problem of student engagement and conceptual understanding in complex topics like dark matter and beyond-Standard-Model physics.",
+      "token_count": 858
+    },
+    {
+      "name": "Drawing",
+      "tldr": "This section uses drawing exercises—starting with traditional charcoal techniques to visualize particle interactions and progressing to more abstract, collaborative methods—to help students explore and understand particle physics concepts through artistic representation and scientific inquiry.",
+      "token_count": 1246
+    },
+    {
+      "name": "Sculpture",
+      "tldr": "This section uses simple three-dimensional sculpting materials to translate two-dimensional particle physics concepts into physical form, illustrating particle transformations and their projection back into two dimensions through light and shadow.",
+      "token_count": 319
+    },
+    {
+      "name": "Shadow screen performance",
+      "tldr": "The shadow screen performance allows students to explore and express complex particle physics concepts through embodied choreography, interactive movement, and visual/sound design, with post-production edits enhancing the representation of abstract ideas.",
+      "token_count": 468
+    },
+    {
+      "name": "Critique",
+      "tldr": "The group critique reinforces key scientific concepts, addresses misconceptions, and fosters cross-disciplinary connections by integrating artistic and scientific activities throughout the workshop.",
+      "token_count": 246
+    },
+    {
+      "name": "Evaluation and Feedback",
+      "tldr": "Students demonstrated improved understanding of particle physics concepts, increased interest in physics, and perceived it as more accessible—with 35% more likely to study physics at university and 75% finding it more accessible, including 65% of initially disengaged students, and \"quark\" being the most frequently cited learning outcome.",
+      "token_count": 280
+    },
+    {
+      "name": "Discussion",
+      "tldr": "The workshop effectively engages students across age groups through accessible, imaginative use of common materials, with key results showing strong participation, inspiration, and learning outcomes—particularly in visual arts and scientific visualization—while scalability and adaptability are enhanced by modular activities and teacher-led adaptations.",
+      "token_count": 483
+    },
+    {
+      "name": "Summary",
+      "tldr": "An \"art school in a day\" workshop uses visual arts to introduce students to particle physics, fostering creative curiosity and enabling future expansion through teacher training and broader age groups.",
+      "token_count": 128
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

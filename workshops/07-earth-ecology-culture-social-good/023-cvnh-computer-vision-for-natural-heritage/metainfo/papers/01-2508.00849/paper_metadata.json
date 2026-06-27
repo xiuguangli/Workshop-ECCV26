@@ -1,0 +1,72 @@
+{
+  "paper_id": "2508.00849",
+  "title": "A Modular, Low-Cost IoT System for Environmental and Behavioural Monitoring in Cultural Heritage Sites",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2508.00849",
+  "pdf_url": "https://arxiv.org/pdf/2508.00849.pdf",
+  "pdf_path": "papers/01-2508.00849/2508.00849.pdf",
+  "metadata_path": "papers/01-2508.00849/paper_metadata.json",
+  "interpretation_path": "papers/01-2508.00849/paper_interpretation.md",
+  "publish_date": "2025-07-11",
+  "citation_count": 2,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“CVNH – Computer Vision for Natural Heritage”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "CVNH – Computer Vision for Natural Heritage",
+  "authors": [
+    {
+      "name": "Juan Palomeque-Gonzalez",
+      "affiliations": [
+        "Institute of Evolution in Africa (IDEA)",
+        "Alcalá University",
+        "Covarrubias 36",
+        "28010",
+        "Madrid",
+        "Spain"
+      ]
+    }
+  ],
+  "abstract": "The preservation of cultural heritage faces growing challenges from climate change, tourism pressure, and limited conservation resources. Existing monitoring solutions are often cost-prohibitive, proprietary, and inflexible, leaving many institutions, particularly in developing regions, without viable tools for proactive management. This study presents a modular, low-cost Internet of Things (IoT) system designed for real-time environmental and behavioural monitoring in heritage sites. Built with off-the-shelf components such as ESP32 microcontrollers and Raspberry Pi, the system integrates a wireless sensor network, edge computing, and cloud services (Microsoft Azure) to measure variables including temperature, humidity, sound, and visitor proximity. It also incorporates computer vision models to classify visitor behaviour, achieving up to 95% accuracy using fine-tuned Vision Transformers. The system's modularity, enabled via JSON configurations, allows for rapid reconfiguration without firmware changes. A simulated deployment demonstrated robust performance, low power consumption, and cost-efficiency (less than 200 GBP per node), validating the system's potential for scalable, sustainable heritage monitoring. This open-source framework offers a practical path forward for institutions seeking to balance accessibility with conservation needs.",
+  "tldr": "[research paper] Proposes a modular, low-cost IoT system for cultural heritage monitoring using off-the-shelf components (ESP32, Raspberry Pi) to enable real-time environmental and behavioural tracking via a wireless sensor network with BLE/Wi-Fi communication, edge-based Vision Transformer analysis for visitor behaviour classification, and cloud storage on Azure. Achieves 95% accuracy in behaviour detection in a simulated museum environment, offering a scalable, open-source solution that balances cost (<£200 per node), modularity, and real-time analytics for resource-constrained institutions.",
+  "categories": [
+    "cs.CY"
+  ],
+  "keywords": [
+    "modular IoT",
+    "edge computing",
+    "computer vision",
+    "visitor behaviour detection",
+    "wireless sensor network"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 9027,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces a modular, low-cost IoT system that combines edge computing and computer vision with open-source hardware to enable real-time, affordable monitoring of environmental conditions and risky visitor behaviours in heritage sites, addressing the critical gap between scalable accessibility and functional preservation capabilities.",
+      "token_count": 1138
+    },
+    {
+      "name": "Related Work",
+      "tldr": "This paper positions itself at the intersection of low-cost IoT and AI-enhanced heritage monitoring, addressing the critical gaps in modularity, scalability, and real-time analytics that limit existing open-source and commercial systems in cultural heritage conservation.",
+      "token_count": 1256
+    },
+    {
+      "name": "Results",
+      "tldr": "The IoT system successfully deployed in a museum environment achieved 95% accuracy with fine-tuned Vision Transformers for behaviour classification, recorded 14,149 data points over 24 hours with low latency and power consumption (up to 126 mAh/h for cameras), and demonstrated 100% data upload reliability via Azure at zero operational cost during testing.",
+      "token_count": 741
+    },
+    {
+      "name": "Discussion",
+      "tldr": "The proposed IoT system demonstrates feasibility as a low-cost, modular, and scalable solution for heritage conservation, achieving comparable accuracy and reliability to commercial alternatives at under £200 per node, with 100% intrusion detection reliability and real-time monitoring via edge-cloud integration, despite limitations in power consumption and connectivity.",
+      "token_count": 764
+    },
+    {
+      "name": "Conclusion",
+      "tldr": "This study demonstrates a feasible, low-cost, and modular IoT system for environmental monitoring and visitor behaviour analysis in cultural heritage settings, achieving high accuracy and reliability while highlighting opportunities for improvement in energy efficiency and scalability.",
+      "token_count": 464
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

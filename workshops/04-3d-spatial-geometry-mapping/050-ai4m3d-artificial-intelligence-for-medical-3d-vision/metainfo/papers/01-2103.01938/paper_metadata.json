@@ -1,0 +1,76 @@
+{
+  "paper_id": "2103.01938",
+  "title": "Medical Imaging and Machine Learning",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2103.01938",
+  "pdf_url": "https://arxiv.org/pdf/2103.01938.pdf",
+  "pdf_path": "papers/01-2103.01938/2103.01938.pdf",
+  "metadata_path": "papers/01-2103.01938/paper_metadata.json",
+  "interpretation_path": "papers/01-2103.01938/paper_interpretation.md",
+  "publish_date": "2021-03-02",
+  "citation_count": 46,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“AI4M3D: Artificial Intelligence for Medical 3D Vision”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "AI4M3D: Artificial Intelligence for Medical 3D Vision",
+  "authors": [
+    {
+      "name": "Rohan Shad",
+      "affiliations": [
+        "Department of Cardiothoracic Surgery, Stanford University"
+      ]
+    },
+    {
+      "name": "John P. Cunningham",
+      "affiliations": [
+        "Department of Statistics, Columbia University"
+      ]
+    },
+    {
+      "name": "Euan A. Ashley",
+      "affiliations": [
+        "Department of Cardiovascular Medicine, Genetics, and Biomedical Data Science, Stanford University",
+        "Stanford Artificial Intelligence in Medicine Center"
+      ]
+    },
+    {
+      "name": "Curtis P. Langlotz",
+      "affiliations": [
+        "Stanford Artificial Intelligence in Medicine Center",
+        "Department of Radiology and Biomedical Informatics, Stanford University"
+      ]
+    },
+    {
+      "name": "William Hiesinger",
+      "affiliations": [
+        "Department of Cardiothoracic Surgery, Stanford University",
+        "Stanford Artificial Intelligence in Medicine Center"
+      ]
+    }
+  ],
+  "abstract": "Advances in computing power, deep learning architectures, and expert labelled datasets have spurred the development of medical imaging artificial intelligence systems that rival clinical experts in a variety of scenarios. The National Institutes of Health in 2018 identified key focus areas for the future of artificial intelligence in medical imaging, creating a foundational roadmap for research in image acquisition, algorithms, data standardization, and translatable clinical decision support systems. Among the key issues raised in the report: data availability, need for novel computing architectures and explainable AI algorithms, are still relevant despite the tremendous progress made over the past few years alone. Furthermore, translational goals of data sharing, validation of performance for regulatory approval, generalizability and mitigation of unintended bias must be accounted for early in the development process. In this perspective paper we explore challenges unique to high dimensional clinical imaging data, in addition to highlighting some of the technical and ethical considerations in developing high-dimensional, multi-modality, machine learning systems for clinical decision support.",
+  "tldr": "This perspective paper identifies critical technical and ethical challenges in deploying clinically translatable AI systems for medical imaging, emphasizing data scarcity, privacy risks in DICOM-based datasets, and the need for robust de-identification strategies—including ML-based masking of 'burned-in' PHI—and federated learning to enable multicenter data sharing without data transfer. It advocates for cloud-based, DICOM-native annotation platforms that support real-time collaboration and high-fidelity data handling, while highlighting the limitations of off-the-shelf vision architectures in high-dimensional, multi-modality imaging and the importance of preprocessing, normalization, and uncertainty-aware modeling for clinical deployment.",
+  "categories": [
+    "eess.IV",
+    "cs.CV",
+    "cs.LG"
+  ],
+  "keywords": [
+    "DICOM de-identification",
+    "federated learning in medical imaging",
+    "high-dimensional imaging data",
+    "clinical workflow integration",
+    "burned-in PHI masking"
+  ],
+  "venue": "Nature Machine Intelligence",
+  "journal_name": "Nature Machine Intelligence",
+  "token_count": 7173,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces a practical, Python-based framework for secure and efficient handling of DICOM medical imaging data—enabling scalable, privacy-preserving preprocessing, de-identification, and data sharing while addressing critical challenges in clinical AI deployment.",
+      "token_count": 4248
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

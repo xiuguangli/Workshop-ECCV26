@@ -1,0 +1,180 @@
+{
+  "workshop_id": 87,
+  "title": "Medical Foundation Models and Benchmarks",
+  "short_name": "MedFM-Bench",
+  "edition_number": 1,
+  "official_workshop_url": "https://medfmb.github.io/",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "half-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Xiangteng He",
+      "role": "organizer",
+      "email": "xiangteng.he@ubc.ca",
+      "affiliation": "University of British Columbia"
+    },
+    {
+      "name": "Xiaoxiao Sun",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Stanford University"
+    },
+    {
+      "name": "Kun Yuan",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "TU Munich & University of Strasbourg"
+    },
+    {
+      "name": "Ming Hu",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Monash University & Shanghai AI Laboratory"
+    },
+    {
+      "name": "Congyi Zhang",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "UT Dallas"
+    },
+    {
+      "name": "Yuhui Zhang",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Stanford University"
+    },
+    {
+      "name": "Benjamin D. Killeen",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "TU Munich"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": "2026-07-01",
+    "notification_date": "2026-07-15",
+    "camera_ready": null,
+    "workshop_date": null,
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": "<2周",
+  "days_until_deadline": 5,
+  "tracks": [
+    "Regular Track",
+    "Nectar Track"
+  ],
+  "challenges": [],
+  "challenge_details": [],
+  "prizes": null,
+  "related_resources": [
+    "https://medfmb.github.io/",
+    "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/MEDFMB"
+  ],
+  "papers": [
+    {
+      "paper_id": "2605.19027",
+      "title": "MedFM-Robust: Benchmarking Robustness of Medical Foundation Models",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2605.19027",
+      "pdf_url": "https://arxiv.org/pdf/2605.19027.pdf",
+      "pdf_path": "papers/01-2605.19027/2605.19027.pdf",
+      "metadata_path": "papers/01-2605.19027/paper_metadata.json",
+      "interpretation_path": "papers/01-2605.19027/paper_interpretation.md",
+      "publish_date": "2026-05-18",
+      "citation_count": null,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Medical Foundation Models and Benchmarks”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Medical Foundation Models and Benchmarks"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "Single PDF in English, ECCV 2026 author kit, 7-14 pages excluding references.",
+    "review_type": "Regular Track double-blind review; Nectar Track topical-fit/poster-board availability check for already published work",
+    "publication_venue": "Regular unpublished papers may be included in ECCV 2026 Workshop Proceedings or presented non-archivally at author choice; Nectar non-archival only",
+    "double_blind": true,
+    "supplementary_allowed": true,
+    "arxiv_policy": null
+  },
+  "keynotes": [
+    {
+      "speaker_name": "Shekoofeh Azizi",
+      "affiliation": "Google DeepMind",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Weidi Xie",
+      "affiliation": "Shanghai Jiao Tong University",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Xiaoxiao Li",
+      "affiliation": "UBC",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Michael Moor",
+      "affiliation": "ETH Zürich",
+      "talk_title": null,
+      "speaker_homepage": null
+    }
+  ],
+  "previous_editions": [],
+  "previous_winners": [],
+  "previous_top_scores": [],
+  "trend_analysis": null,
+  "participation_feasibility": {
+    "participation_difficulty": "中等",
+    "required_compute": "单卡到多卡",
+    "required_expertise": [
+      "medical imaging",
+      "foundation models",
+      "benchmarking",
+      "robustness evaluation"
+    ],
+    "data_availability": "论文投稿为主；无公开 challenge 数据集要求",
+    "baseline_availability": false,
+    "team_size_recommendation": "1-3 人",
+    "estimated_time_investment": "1-3 周",
+    "registration_required": false,
+    "registration_url": null,
+    "deadline_urgency": "<2周",
+    "days_until_deadline": 5,
+    "is_deadline_passed": false
+  },
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方列表确认标题、半天时长与主联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://medfmb.github.io/",
+      "accessed_at": "2026-06-26",
+      "note": "官网确认主题、日期、tracks、format、schedule、speakers 和 organizers。"
+    },
+    {
+      "type": "openreview",
+      "url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/MEDFMB",
+      "accessed_at": "2026-06-26",
+      "note": "OpenReview group 和 submission invitation 确认投稿入口及截止时间。"
+    }
+  ],
+  "gaps": [
+    "Camera-ready 仍为 TBD。",
+    "Workshop exact day 只写 8-9 Sep 2026。",
+    "arXiv policy 未公开。"
+  ],
+  "student_action_items": [
+    "若有已发表相关工作，可走 Nectar Track；未发表工作走 Regular Track。",
+    "7月1日前提交，强调 benchmark 设计、泛化/鲁棒性或 evidence consistency。"
+  ],
+  "last_verified_at": "2026-06-26",
+  "evidence_note": "Only public and verifiable information clearly tied to ECCV 2026 was recorded; uncertain fields remain null."
+}

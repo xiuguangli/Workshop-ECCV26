@@ -1,0 +1,81 @@
+{
+  "paper_id": "2305.06611",
+  "title": "Hyperbolic Deep Learning in Computer Vision: A Survey",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2305.06611",
+  "pdf_url": "https://arxiv.org/pdf/2305.06611.pdf",
+  "pdf_path": "papers/01-2305.06611/2305.06611.pdf",
+  "metadata_path": "papers/01-2305.06611/paper_metadata.json",
+  "interpretation_path": "papers/01-2305.06611/paper_interpretation.md",
+  "publish_date": "2023-05-11",
+  "citation_count": 112,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Hyperbolic Deep Learning for Computer Vision: 3rd Beyond Euclidean Workshop”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Hyperbolic Deep Learning for Computer Vision: 3rd Beyond Euclidean Workshop",
+  "authors": [
+    {
+      "name": "Pascal Mettes",
+      "affiliations": []
+    },
+    {
+      "name": "Mina Ghadimi Atigh",
+      "affiliations": []
+    },
+    {
+      "name": "Martin Keller-Ressel",
+      "affiliations": []
+    },
+    {
+      "name": "Jeffrey Gu",
+      "affiliations": []
+    },
+    {
+      "name": "Serena Yeung",
+      "affiliations": []
+    }
+  ],
+  "abstract": "Deep representation learning is a ubiquitous part of modern computer vision. While Euclidean space has been the de facto standard manifold for learning visual representations, hyperbolic space has recently gained rapid traction for learning in computer vision. Specifically, hyperbolic learning has shown a strong potential to embed hierarchical structures, learn from limited samples, quantify uncertainty, add robustness, limit error severity, and more. In this paper, we provide a categorization and in-depth overview of current literature on hyperbolic learning for computer vision. We research both supervised and unsupervised literature and identify three main research themes in each direction. We outline how hyperbolic learning is performed in all themes and discuss the main research problems that benefit from current advances in hyperbolic learning for computer vision. Moreover, we provide a high-level intuition behind hyperbolic geometry and outline open research questions to further advance research in this direction.",
+  "tldr": "This survey systematically categorizes and analyzes recent advances in hyperbolic deep learning for computer vision, identifying three supervised themes—gyroplane matching, prototype-based learning, and sample-to-sample alignment—and three unsupervised themes—generative modeling, clustering, and self-supervised learning. It demonstrates that hyperbolic geometry's exponential expansion and hierarchical structure enable superior representation of tree-like visual data, improving few-shot learning, uncertainty quantification, and robustness in visual tasks, while highlighting open challenges in scalability, model efficiency, and theoretical grounding.",
+  "categories": [
+    "cs.CV"
+  ],
+  "keywords": [
+    "hyperbolic geometry",
+    "hierarchical representation learning",
+    "few-shot learning",
+    "self-supervised learning",
+    "generative modeling in vision"
+  ],
+  "venue": "International Journal of Computer Vision",
+  "journal_name": "International Journal of Computer Vision",
+  "token_count": 34281,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper makes a novel contribution by providing the first comprehensive survey and systematic categorization of hyperbolic deep learning in computer vision, addressing the lack of clarity in the field's connections, commonalities, and future directions.",
+      "token_count": 1220
+    },
+    {
+      "name": "Background on hyperbolic geometry",
+      "tldr": "This paper positions itself at the intersection of geometric deep learning and non-Euclidean representation learning, addressing the challenge of modeling hierarchical, exponentially expanding data structures using hyperbolic geometry as a more natural and efficient alternative to Euclidean spaces.",
+      "token_count": 6613
+    },
+    {
+      "name": "Supervised hyperbolic visual learning",
+      "tldr": "This section surveys supervised hyperbolic visual learning, highlighting three key strategies—sample-to-gyroplane, sample-to-prototype, and sample-to-sample learning—where hyperbolic geometry is applied at the classification or embedding level to improve visual recognition and out-of-distribution detection.",
+      "token_count": 6842
+    },
+    {
+      "name": "Unsupervised hyperbolic visual learning",
+      "tldr": "This section outlines three key unsupervised hyperbolic learning directions in computer vision—generative learning (e.g., hyperbolic VAEs with wrapped and Riemannian normal distributions), clustering, and self-supervised learning—highlighting advances in representation learning and geometric modeling on hyperbolic manifolds.",
+      "token_count": 10778
+    },
+    {
+      "name": "Conclusions and future outlook",
+      "tldr": "This survey concludes that hyperbolic learning is most effective for hierarchical, few-sample, robust, and low-dimensional learning in computer vision, while highlighting open challenges such as fully hyperbolic representation learning and the need for deeper integration of hyperbolic geometry across tasks.",
+      "token_count": 1468
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

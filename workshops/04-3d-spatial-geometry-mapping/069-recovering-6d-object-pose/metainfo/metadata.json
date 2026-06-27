@@ -1,0 +1,211 @@
+{
+  "id": 69,
+  "slug": "recovering-6d-object-pose",
+  "title": "Recovering 6D Object Pose",
+  "short_name": "R6D",
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://cmp.felk.cvut.cz/sixd/workshop_2026/",
+  "main_organizer": "Tomas Hodan",
+  "main_contact_email": "tom.hodan@gmail.com",
+  "organizers": [
+    {
+      "name": "Tomas Hodan",
+      "role": "main organizer",
+      "email": "tom.hodan@gmail.com",
+      "affiliation": "Mistral"
+    },
+    {
+      "name": "Martin Sundermeyer",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Google"
+    },
+    {
+      "name": "Vineet Bhat",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "NYU"
+    },
+    {
+      "name": "Jonathan Tremblay",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "NVIDIA"
+    },
+    {
+      "name": "Yash Patel",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "CTU in Prague"
+    },
+    {
+      "name": "Mederic Fourmy",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Mistral"
+    },
+    {
+      "name": "Stephen Tyree",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "NVIDIA"
+    },
+    {
+      "name": "Junwen Huang",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "TU Munich"
+    },
+    {
+      "name": "Varun Burde",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "CTU in Prague"
+    },
+    {
+      "name": "Martin Cifka",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "CTU in Prague"
+    },
+    {
+      "name": "Vahe Taamazyan",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Intrinsic"
+    },
+    {
+      "name": "Kirill Zaitsev",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Intrinsic"
+    },
+    {
+      "name": "Eric Brachmann",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Niantic Spatial"
+    },
+    {
+      "name": "Bertram Drost",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "MVTec"
+    },
+    {
+      "name": "Carsten Steger",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "TUM / MVTec"
+    },
+    {
+      "name": "Vincent Lepetit",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "ENPC ParisTech"
+    },
+    {
+      "name": "Stan Birchfield",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "NVIDIA"
+    },
+    {
+      "name": "Carsten Rother",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Heidelberg University"
+    },
+    {
+      "name": "Jiri Matas",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "CTU in Prague"
+    }
+  ],
+  "topics_zh": [
+    "六自由度位姿估计",
+    "3D object grounding",
+    "BOP Challenge",
+    "视觉语言模型"
+  ],
+  "topics_en": [
+    "6D object pose",
+    "3D object grounding",
+    "BOP Challenge",
+    "vision-language models"
+  ],
+  "summary_zh": "R6D 2026 是第 11 届 Recovering 6D Object Pose workshop，2026 主题转向 monocular 3D object grounding，并与 BOP Challenge 2026 / BOP-Refer benchmark 联动。官网确认 workshop 时间为 2026-09-08 08:00-12:00 CEST，论文截止 2026-07-24，通知 2026-08-07，camera-ready 2026-08-14，BOP Challenge 最终提交截止 2026-11-27。",
+  "summary_en": "R6D 2026 focuses on monocular 3D object grounding and connects the long-running 6D pose workshop series with BOP Challenge 2026 and the BOP-Refer benchmark.",
+  "cfp_url": "https://cmp.felk.cvut.cz/sixd/workshop_2026/",
+  "submission_url": null,
+  "important_dates": {
+    "submission_deadline": "2026-07-24",
+    "notification_date": "2026-08-07",
+    "camera_ready": "2026-08-14",
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": true,
+    "has_keynote": true,
+    "has_panel": false,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方 workshop 列表确认标题、半天时长与联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://cmp.felk.cvut.cz/sixd/workshop_2026/",
+      "accessed_at": "2026-06-26",
+      "note": "官网确认 R6D 2026 主题、BOP Challenge 2026、日期、CFP、program 和组织者。"
+    },
+    {
+      "type": "challenge_platform",
+      "url": "https://bop.felk.cvut.cz/",
+      "accessed_at": "2026-06-26",
+      "note": "BOP benchmark/challenge 主页；2026 workshop 页面指向 BOP challenge 体系。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "1802.10367",
+      "title": "Deep-6DPose: Recovering 6D Object Pose from a Single RGB Image",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/1802.10367",
+      "pdf_url": "https://arxiv.org/pdf/1802.10367.pdf",
+      "pdf_path": "papers/01-1802.10367/1802.10367.pdf",
+      "metadata_path": "papers/01-1802.10367/paper_metadata.json",
+      "interpretation_path": "papers/01-1802.10367/paper_interpretation.md",
+      "publish_date": "2018-02-28",
+      "citation_count": 168,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Recovering 6D Object Pose”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Recovering 6D Object Pose"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [
+    "submission_url"
+  ],
+  "status": "partially_enriched"
+}

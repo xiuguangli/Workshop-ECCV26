@@ -1,0 +1,94 @@
+{
+  "id": 15,
+  "slug": "workshop-on-medical-video-understanding-medvidu",
+  "title": "Workshop on Medical Video Understanding (MedVidU)",
+  "short_name": "MedVidU",
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://medvidu.github.io/",
+  "main_organizer": "Anwesa Choudhuri",
+  "main_contact_email": "anwesa.jhinuk@gmail.com",
+  "organizers": [
+    {
+      "name": "Anwesa Choudhuri",
+      "role": "main organizer",
+      "email": "anwesa.jhinuk@gmail.com",
+      "affiliation": "United Imaging Intelligence"
+    }
+  ],
+  "topics_zh": [
+    "医学影像",
+    "视频理解"
+  ],
+  "topics_en": [
+    "medical imaging",
+    "video understanding"
+  ],
+  "summary_zh": "MedVidU 2026 专注于医学视频理解与多模态大模型，涵盖手术视频分析、动作识别与语义定位。论文与挑战赛投稿截止日期为 2026-07-13。",
+  "summary_en": "This workshop centers on medical imaging, video understanding in the context of \"Workshop on Medical Video Understanding (MedVidU)\". The ECCV 2026 official workshops page currently confirms it as a half-day event. This workspace also adds openly downloadable representative papers because many official accepted-paper lists are not yet public.",
+  "cfp_url": "https://medvidu.github.io/",
+  "submission_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/MedVidU",
+  "important_dates": {
+    "submission_deadline": "2026-07-13",
+    "notification_date": null,
+    "camera_ready": null,
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": true,
+    "has_keynote": true,
+    "has_panel": true,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://medvidu.github.io/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2512.06581",
+      "title": "MedGRPO: Multi-Task Reinforcement Learning for Heterogeneous Medical Video Understanding",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2512.06581",
+      "pdf_url": "https://arxiv.org/pdf/2512.06581.pdf",
+      "pdf_path": "papers/01-2512.06581/2512.06581.pdf",
+      "metadata_path": "papers/01-2512.06581/paper_metadata.json",
+      "interpretation_path": "papers/01-2512.06581/paper_interpretation.md",
+      "publish_date": "2025-12-06",
+      "citation_count": 7,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Workshop on Medical Video Understanding (MedVidU)”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Workshop on Medical Video Understanding (MedVidU)"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [
+    "important_dates.notification_date",
+    "important_dates.camera_ready"
+  ],
+  "status": "partially_enriched"
+}

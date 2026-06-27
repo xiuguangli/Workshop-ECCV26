@@ -1,0 +1,98 @@
+{
+  "paper_id": "2512.04884",
+  "title": "Hoi! -- A Multimodal Dataset for Force-Grounded, Cross-View Articulated Manipulation",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2512.04884",
+  "pdf_url": "https://arxiv.org/pdf/2512.04884.pdf",
+  "pdf_path": "papers/01-2512.04884/2512.04884.pdf",
+  "metadata_path": "papers/01-2512.04884/paper_metadata.json",
+  "interpretation_path": "papers/01-2512.04884/paper_interpretation.md",
+  "publish_date": "2025-12-04",
+  "citation_count": 4,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Force-Grounded, Cross-View Articulated Manipulation”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Force-Grounded, Cross-View Articulated Manipulation",
+  "authors": [
+    {
+      "name": "Tim Engelbracht",
+      "affiliations": []
+    },
+    {
+      "name": "Ren\\'e Zurbr\\\"ugg",
+      "affiliations": []
+    },
+    {
+      "name": "Matteo Wohlrapp",
+      "affiliations": []
+    },
+    {
+      "name": "Martin B\\\"uchner",
+      "affiliations": []
+    },
+    {
+      "name": "Abhinav Valada",
+      "affiliations": []
+    },
+    {
+      "name": "Marc Pollefeys",
+      "affiliations": []
+    },
+    {
+      "name": "Hermann Blum",
+      "affiliations": []
+    },
+    {
+      "name": "Zuria Bauer",
+      "affiliations": []
+    }
+  ],
+  "abstract": "We present a dataset for force-grounded, cross-view articulated manipulation that couples what is seen with what is done and what is felt during real human interaction. The dataset contains 3048 sequences across 381 articulated objects in 38 environments. Each object is operated under four embodiments - (i) human hand, (ii) human hand with a wrist-mounted camera, (iii) handheld UMI gripper, and (iv) a custom Hoi! gripper - where the tool embodiment provides synchronized end-effector forces and tactile sensing. Our dataset offers a holistic view of interaction understanding from video, enabling researchers to evaluate how well methods transfer between human and robotic viewpoints, but also investigate underexplored modalities such as force sensing and prediction.",
+  "tldr": "[research paper] Hoi! introduces a large-scale, force-grounded, cross-view dataset of human-robot interactions with articulated furniture (e.g., drawers, doors), capturing synchronized RGB-D, force, tactile, and multi-view data across four embodiments: human hand, human hand with wrist camera, handheld UMI gripper, and a custom tactile-enabled Hoi! gripper. The dataset includes 3048 sequences over 381 objects in 38 environments, with scene-level 3D scans and precise articulation annotations (e.g., joint angles, peak forces), enabling evaluation of force-from-vision, cross-embodiment transfer, and articulation estimation under real-world conditions.",
+  "categories": [
+    "cs.RO"
+  ],
+  "keywords": [
+    "force-grounded manipulation",
+    "cross-view interaction",
+    "articulated object dynamics",
+    "multi-embodiment robotics",
+    "tactile sensing in manipulation"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": null,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces a novel, force-grounded, multi-embodiment dataset of human and robotic interactions with articulated furniture, bridging the gap between human-centric and robotic manipulation by providing synchronized vision, force, haptics, and scene-level 3D geometry to enable generalizable, cross-view, and interaction-aware learning.",
+      "token_count": 671
+    },
+    {
+      "name": "Related Work",
+      "tldr": "This paper addresses the critical gap in articulated manipulation research by introducing Hoi!, a multimodal dataset that jointly captures vision, force, and tactile interactions between humans and robots across multiple viewpoints, thereby enabling a unified study of physical reasoning and perceptive interaction understanding in the real world.",
+      "token_count": 4437
+    },
+    {
+      "name": "Hoi! Dataset",
+      "tldr": "The Hoi! dataset introduces a multimodal, force-grounded collection of human and robotic interactions with articulated objects across four embodiments and multiple viewpoints, enabling studies of how visual and physical signals correlate during manipulation.",
+      "token_count": 2286
+    },
+    {
+      "name": "Evaluations",
+      "tldr": "The experiment demonstrates that GPT-5 outperforms existing methods in articulated object estimation, achieving high accuracy in articulation type detection (e.g., 88.5% in egocentric views) and surpassing ArtiPoint and ArtGS in real-world settings, particularly under in-the-wild conditions with clutter and monocular depth uncertainty.",
+      "token_count": 2627
+    },
+    {
+      "name": "Limitations",
+      "tldr": "Hoi! addresses a first step in bridging human-robot interaction through force-grounded data but faces limitations in capturing real robotic dynamics, covering mechanical complexity, and advancing beyond perception to end-to-end policy learning.",
+      "token_count": 193
+    },
+    {
+      "name": "Conclusions",
+      "tldr": "Hoi! introduces a multimodal, object-centric dataset and gripper system that enables robots to understand and act upon physical interactions by inferring object affordances, dynamics, and effort, advancing generalizable manipulation through rich, cross-embodiment sensing.",
+      "token_count": 198
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

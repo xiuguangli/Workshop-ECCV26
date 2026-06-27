@@ -1,0 +1,330 @@
+{
+  "workshop_id": 69,
+  "title": "Recovering 6D Object Pose",
+  "short_name": "R6D",
+  "edition_number": 11,
+  "official_workshop_url": "https://cmp.felk.cvut.cz/sixd/workshop_2026/",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "half-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Tomas Hodan",
+      "role": "main organizer",
+      "email": "tom.hodan@gmail.com",
+      "affiliation": "Mistral"
+    },
+    {
+      "name": "Martin Sundermeyer",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Google"
+    },
+    {
+      "name": "Vineet Bhat",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "NYU"
+    },
+    {
+      "name": "Jonathan Tremblay",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "NVIDIA"
+    },
+    {
+      "name": "Yash Patel",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "CTU in Prague"
+    },
+    {
+      "name": "Mederic Fourmy",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Mistral"
+    },
+    {
+      "name": "Stephen Tyree",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "NVIDIA"
+    },
+    {
+      "name": "Junwen Huang",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "TU Munich"
+    },
+    {
+      "name": "Varun Burde",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "CTU in Prague"
+    },
+    {
+      "name": "Martin Cifka",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "CTU in Prague"
+    },
+    {
+      "name": "Vahe Taamazyan",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Intrinsic"
+    },
+    {
+      "name": "Kirill Zaitsev",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Intrinsic"
+    },
+    {
+      "name": "Eric Brachmann",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Niantic Spatial"
+    },
+    {
+      "name": "Bertram Drost",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "MVTec"
+    },
+    {
+      "name": "Carsten Steger",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "TUM / MVTec"
+    },
+    {
+      "name": "Vincent Lepetit",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "ENPC ParisTech"
+    },
+    {
+      "name": "Stan Birchfield",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "NVIDIA"
+    },
+    {
+      "name": "Carsten Rother",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Heidelberg University"
+    },
+    {
+      "name": "Jiri Matas",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "CTU in Prague"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": "2026-07-24",
+    "notification_date": "2026-08-07",
+    "camera_ready": "2026-08-14",
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": "<1月",
+  "days_until_deadline": 28,
+  "tracks": [
+    "Workshop paper track",
+    "BOP Challenge 2026"
+  ],
+  "challenges": [
+    "BOP Challenge 2026"
+  ],
+  "challenge_details": [
+    {
+      "challenge_name": "BOP Challenge 2026",
+      "challenge_url": "https://cmp.felk.cvut.cz/sixd/workshop_2026/#bop-challenge-2026",
+      "platform": "BOP evaluation infrastructure / TBA",
+      "registration_url": null,
+      "registration_deadline": null,
+      "submission_deadline": "2026-11-27",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "task_definition": "Given an image with known camera intrinsics and a text query referring to visible object(s), predict 3D or 2D bounding boxes of the referred objects.",
+      "task_input": "RGB image, known camera intrinsics, natural-language referring expression",
+      "task_output": "3D bounding boxes and/or 2D bounding boxes for referred objects",
+      "dataset": {
+        "name": "BOP-Refer",
+        "download_url": null,
+        "size": null,
+        "format": null,
+        "license": null,
+        "requires_application": null,
+        "availability_note": "Official page says BOP-Refer is to be released soon."
+      },
+      "evaluation": {
+        "metrics": [
+          "AP"
+        ],
+        "evaluation_server_url": null,
+        "test_set_availability": "TBA / hidden challenge evaluation expected",
+        "reference_numbers": "Official page reports best 2D grounding at 53.7% AP and best monocular 3D grounding at 2.6% AP on BOP-Refer examples/evaluation."
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": "Qwen3-VL reported at 2.6% AP for monocular 3D grounding"
+      },
+      "leaderboard_url": null,
+      "prizes": {
+        "has_prize": null,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://cmp.felk.cvut.cz/sixd/workshop_2026/"
+    }
+  ],
+  "prizes": null,
+  "related_resources": [
+    "https://cmp.felk.cvut.cz/sixd/workshop_2026/",
+    "https://bop.felk.cvut.cz/"
+  ],
+  "papers": [
+    {
+      "paper_id": "1802.10367",
+      "title": "Deep-6DPose: Recovering 6D Object Pose from a Single RGB Image",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/1802.10367",
+      "pdf_url": "https://arxiv.org/pdf/1802.10367.pdf",
+      "pdf_path": "papers/01-1802.10367/1802.10367.pdf",
+      "metadata_path": "papers/01-1802.10367/paper_metadata.json",
+      "interpretation_path": "papers/01-1802.10367/paper_interpretation.md",
+      "publish_date": "2018-02-28",
+      "citation_count": 168,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Recovering 6D Object Pose”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Recovering 6D Object Pose"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "7-14 pages, following ECCV submission policies with workshop page-limit exception",
+    "review_type": "workshop paper review; challenge has separate BOP evaluation",
+    "publication_venue": "ECCV workshop proceedings for accepted workshop papers",
+    "double_blind": null,
+    "supplementary_allowed": null,
+    "arxiv_policy": null
+  },
+  "keynotes": [],
+  "previous_editions": [
+    {
+      "year": 2015,
+      "venue": "ICCV",
+      "edition": 1,
+      "url": null
+    },
+    {
+      "year": 2016,
+      "venue": "ECCV",
+      "edition": 2,
+      "url": null
+    },
+    {
+      "year": 2017,
+      "venue": "ICCV",
+      "edition": 3,
+      "url": null
+    },
+    {
+      "year": 2018,
+      "venue": "ECCV",
+      "edition": 4,
+      "url": null
+    },
+    {
+      "year": 2019,
+      "venue": "ICCV",
+      "edition": 5,
+      "url": null
+    },
+    {
+      "year": 2020,
+      "venue": "ECCV",
+      "edition": 6,
+      "url": null
+    },
+    {
+      "year": 2022,
+      "venue": "ECCV",
+      "edition": 7,
+      "url": null
+    },
+    {
+      "year": 2023,
+      "venue": "ICCV",
+      "edition": 8,
+      "url": null
+    },
+    {
+      "year": 2024,
+      "venue": "ECCV",
+      "edition": 9,
+      "url": null
+    },
+    {
+      "year": 2025,
+      "venue": "ICCV",
+      "edition": 10,
+      "url": null
+    }
+  ],
+  "participation_feasibility": {
+    "participation_difficulty": "高",
+    "required_compute": "多卡/集群优先",
+    "required_expertise": [
+      "6D pose estimation",
+      "3D object detection",
+      "vision-language grounding",
+      "benchmark submission"
+    ],
+    "data_availability": "BOP-Refer 将发布，当前仍 TBA",
+    "baseline_availability": null,
+    "team_size_recommendation": "3-5 人",
+    "estimated_time_investment": "6-10 周",
+    "registration_required": true,
+    "registration_url": null,
+    "deadline_urgency": ">1月",
+    "days_until_deadline": 154,
+    "is_deadline_passed": false
+  },
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方 workshop 列表确认标题、半天时长与联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://cmp.felk.cvut.cz/sixd/workshop_2026/",
+      "accessed_at": "2026-06-26",
+      "note": "官网确认 R6D 2026 主题、BOP Challenge 2026、日期、CFP、program 和组织者。"
+    },
+    {
+      "type": "challenge_platform",
+      "url": "https://bop.felk.cvut.cz/",
+      "accessed_at": "2026-06-26",
+      "note": "BOP benchmark/challenge 主页；2026 workshop 页面指向 BOP challenge 体系。"
+    }
+  ],
+  "gaps": [
+    "Workshop paper OpenReview URL 在官网仍标 TBA，本轮未验证到可用 group。",
+    "BOP Challenge 2026 opening、registration、evaluation server、leaderboard、daily limit、team limit、dataset download 和 prize 信息尚未公开。",
+    "Invited speakers 名单仍为 TBA。"
+  ],
+  "student_action_items": [
+    "如果投 workshop paper，7月24日前提交 7-14 页论文；OpenReview 入口官网仍标 TBA，需要持续复核。",
+    "如果参加 BOP Challenge，重点关注 BOP-Refer 发布、评测服务器、baseline 和 leaderboard；最终提交截止为 11月27日。",
+    "先复现 2D grounding 与 monocular 3D grounding 基线，再考虑引入 VLM + geometry refinement。"
+  ],
+  "last_updated": "2026-06-26"
+}

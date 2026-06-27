@@ -1,0 +1,96 @@
+{
+  "id": 56,
+  "slug": "towards-sim2real-transfer-and-unified-reasoning-10th-ai-city-challenge",
+  "title": "Towards Sim2Real Transfer and Unified Reasoning: 10th AI City Challenge",
+  "short_name": null,
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://www.aicitychallenge.org/2026-workshop/",
+  "main_organizer": "Zheng Tang",
+  "main_contact_email": "thtang@nvidia.com",
+  "organizers": [
+    {
+      "name": "Zheng Tang",
+      "role": "main organizer",
+      "email": "thtang@nvidia.com",
+      "affiliation": "NVIDIA"
+    }
+  ],
+  "topics_zh": [
+    "自动驾驶",
+    "多摄像头感知",
+    "挑战赛"
+  ],
+  "topics_en": [
+    "autonomous driving",
+    "multi-camera perception",
+    "challenge"
+  ],
+  "summary_zh": "AI City Challenge 2026 是 ECCV 2026 的半天 workshop，官方 workshop 页明确写明位于 9 月 8 日上午。官网已公开六个挑战 track、评测系统、奖励和投稿页，challenge awards 页面说明六个 track 的优胜者可获得 NVIDIA GPU 奖励。",
+  "summary_en": "AI City Challenge 2026 is an ECCV 2026 half-day workshop assigned to the morning of September 8. The official site exposes six challenge tracks, an evaluation system, awards, and a paper submission page.",
+  "cfp_url": "https://www.aicitychallenge.org/2026-workshop/",
+  "submission_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/AICity",
+  "important_dates": {
+    "submission_deadline": "2026-07-10",
+    "notification_date": null,
+    "camera_ready": null,
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": true,
+    "has_keynote": true,
+    "has_panel": false,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://www.aicitychallenge.org/2026-workshop/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2207.06572",
+      "title": "i-Sim2Real: Reinforcement Learning of Robotic Policies in Tight Human-Robot Interaction Loops",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2207.06572",
+      "pdf_url": "https://arxiv.org/pdf/2207.06572.pdf",
+      "pdf_path": "papers/01-2207.06572/2207.06572.pdf",
+      "metadata_path": "papers/01-2207.06572/paper_metadata.json",
+      "interpretation_path": "papers/01-2207.06572/paper_interpretation.md",
+      "publish_date": "2022-07-14",
+      "citation_count": 73,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Towards Sim2Real Transfer and Unified Reasoning: 10th AI City Challenge”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Towards Sim2Real Transfer and Unified Reasoning: 10th AI City Challenge"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [
+    "important_dates.notification_date",
+    "important_dates.camera_ready"
+  ],
+  "status": "partially_enriched"
+}

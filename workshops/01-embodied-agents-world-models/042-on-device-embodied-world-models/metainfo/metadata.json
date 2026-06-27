@@ -1,0 +1,91 @@
+{
+  "id": 42,
+  "slug": "on-device-embodied-world-models",
+  "title": "On-device Embodied World Models",
+  "short_name": null,
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://odewm.github.io",
+  "main_organizer": "Püren Güler",
+  "main_contact_email": "puren.guler@ericsson.com",
+  "organizers": [
+    {
+      "name": "Püren Güler",
+      "role": "main organizer",
+      "email": "puren.guler@ericsson.com",
+      "affiliation": "Ericsson Research"
+    }
+  ],
+  "topics_zh": [
+    "世界模型",
+    "具身智能"
+  ],
+  "topics_en": [
+    "world models",
+    "embodied ai"
+  ],
+  "summary_zh": "ODEWM 2026 研讨会聚焦移动设备与具身智能体上的端侧世界模型算法，包括多模态推理、端侧高能效计算与第一人称视角的隐私保护。举办基于 UNOBench 基准的机器人抓取挑战赛。常规论文投稿截止日期为 2026-07-09。",
+  "summary_en": "This workshop centers on world models, embodied ai in the context of \"On-device Embodied World Models\". The ECCV 2026 official workshops page currently confirms it as a half-day event. This workspace also adds openly downloadable representative papers because many official accepted-paper lists are not yet public.",
+  "cfp_url": "https://odewm.github.io",
+  "submission_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/ODEWM",
+  "important_dates": {
+    "submission_deadline": "2026-07-09",
+    "notification_date": "2026-08-07",
+    "camera_ready": "2026-08-14",
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": true,
+    "has_keynote": true,
+    "has_panel": true,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://odewm.github.io",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2605.00412",
+      "title": "Physically Native World Models: A Hamiltonian Perspective on Generative World Modeling",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2605.00412",
+      "pdf_url": "https://arxiv.org/pdf/2605.00412.pdf",
+      "pdf_path": "papers/01-2605.00412/2605.00412.pdf",
+      "metadata_path": "papers/01-2605.00412/paper_metadata.json",
+      "interpretation_path": "papers/01-2605.00412/paper_interpretation.md",
+      "publish_date": "2026-05-01",
+      "citation_count": 0,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“On-device Embodied World Models”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "On-device Embodied World Models"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [],
+  "status": "enriched"
+}

@@ -1,0 +1,69 @@
+{
+  "paper_id": "2504.18875",
+  "title": "Generative to Agentic AI: Survey, Conceptualization, and Challenges",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2504.18875",
+  "pdf_url": "https://arxiv.org/pdf/2504.18875.pdf",
+  "pdf_path": "papers/01-2504.18875/2504.18875.pdf",
+  "metadata_path": "papers/01-2504.18875/paper_metadata.json",
+  "interpretation_path": "papers/01-2504.18875/paper_interpretation.md",
+  "publish_date": "2025-04-26",
+  "citation_count": 69,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Low-Level Vision Frontiers with Generative AI, Preference Optimization, and Agentic Systems”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Low-Level Vision Frontiers with Generative AI, Preference Optimization, and Agentic Systems",
+  "authors": [
+    {
+      "name": "Johannes Schneider",
+      "affiliations": [
+        "University of Liechtenstein",
+        "Vaduz",
+        "Liechtenstein"
+      ]
+    }
+  ],
+  "abstract": "Agentic Artificial Intelligence (AI) builds upon Generative AI (GenAI). It constitutes the next major step in the evolution of AI with much stronger reasoning and interaction capabilities that enable more autonomous behavior to tackle complex tasks. Since the initial release of ChatGPT (3.5), Generative AI has seen widespread adoption, giving users firsthand experience. However, the distinction between Agentic AI and GenAI remains less well understood. To address this gap, our survey is structured in two parts. In the first part, we compare GenAI and Agentic AI using existing literature, discussing their key characteristics, how Agentic AI remedies limitations of GenAI, and the major steps in GenAI's evolution toward Agentic AI. This section is intended for a broad audience, including academics in both social sciences and engineering, as well as industry professionals. It provides the necessary insights to comprehend novel applications that are possible with Agentic AI but not with GenAI. In the second part, we deep dive into novel aspects of Agentic AI, including recent developments and practical concerns such as defining agents. Finally, we discuss several challenges that could serve as a future research agenda, while cautioning against risks that can emerge when exceeding human intelligence.",
+  "tldr": "[survey] Agentic AI represents a paradigm shift from Generative AI by enabling autonomous, reasoning-driven task execution through planning, reflection, and environment interaction—demonstrating superior performance on complex reasoning benchmarks like ARC and programming tasks, but showing only marginal gains on MMLU and translation, suggesting limited generalization beyond narrow domains. The evolution from GenAI to Agentic AI is rooted in deeper reasoning, tool use, and reinforcement learning principles, yet challenges remain in scalability, error accumulation, domain-specific knowledge, and the risk of uncontrolled autonomy.",
+  "categories": [
+    "cs.AI"
+  ],
+  "keywords": [
+    "reasoning models",
+    "tool interaction",
+    "planning and reflection",
+    "autonomous memory",
+    "reinforcement learning integration"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 35489,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces a novel conceptual and practical framework for Agentic AI that addresses the limitations of earlier GenAI by enabling deep, problem-dependent reasoning, environment interaction, and tool use—thereby solving the critical problem of task-solving scalability and generalization in complex, open-ended scenarios.",
+      "token_count": 1604
+    },
+    {
+      "name": "Generative AI to Agentic AI",
+      "tldr": "Agentic AI extends Generative AI by enabling autonomous, goal-directed task execution through reasoning, planning, and interaction with environments, leveraging foundation models with enhanced capabilities in tool use, memory, and decision-making.",
+      "token_count": 4089
+    },
+    {
+      "name": "Agentic AI",
+      "tldr": "Agentic AI distinguishes itself from generative AI through advanced reasoning capabilities, including problem decomposition, planning, and verification, often involving structured, multi-step processes with explicit interaction and tool use.",
+      "token_count": 9938
+    },
+    {
+      "name": "Challenges Toward AGI",
+      "tldr": "Agentic AI addresses key challenges in achieving Artificial General Intelligence by enabling complex reasoning, dynamic interaction, and task generalization, though significant hurdles in safety, interpretability, evaluation, and alignment remain.",
+      "token_count": 1005
+    },
+    {
+      "name": "Methodology and Related Work",
+      "tldr": "This paper positions itself as the first comprehensive survey to clearly distinguish Generative AI from Agentic AI, offering a multi-faceted, up-to-date conceptual framework that addresses key gaps in existing literature on autonomy, definitions, and practical implementations of Agentic AI.",
+      "token_count": 1280
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

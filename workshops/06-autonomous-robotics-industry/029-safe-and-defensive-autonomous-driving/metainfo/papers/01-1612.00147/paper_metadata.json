@@ -1,0 +1,89 @@
+{
+  "paper_id": "1612.00147",
+  "title": "Combining Deep Reinforcement Learning and Safety Based Control for Autonomous Driving",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/1612.00147",
+  "pdf_url": "https://arxiv.org/pdf/1612.00147.pdf",
+  "pdf_path": "papers/01-1612.00147/1612.00147.pdf",
+  "metadata_path": "papers/01-1612.00147/paper_metadata.json",
+  "interpretation_path": "papers/01-1612.00147/paper_interpretation.md",
+  "publish_date": "2016-12-01",
+  "citation_count": 68,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Safe and Defensive Autonomous Driving”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Safe and Defensive Autonomous Driving",
+  "authors": [
+    {
+      "name": "Xi Xiong",
+      "affiliations": [
+        "State Key Laboratory of Automotive Safety and Energy",
+        "Tsinghua University"
+      ]
+    },
+    {
+      "name": "Jianqiang Wang",
+      "affiliations": [
+        "State Key Laboratory of Automotive Safety and Energy",
+        "Tsinghua University"
+      ]
+    },
+    {
+      "name": "Fang Zhang",
+      "affiliations": [
+        "State Key Laboratory of Automotive Safety and Energy",
+        "Tsinghua University"
+      ]
+    },
+    {
+      "name": "Keqiang Li",
+      "affiliations": [
+        "State Key Laboratory of Automotive Safety and Energy",
+        "Tsinghua University"
+      ]
+    }
+  ],
+  "abstract": "With the development of state-of-art deep reinforcement learning, we can efficiently tackle continuous control problems. But the deep reinforcement learning method for continuous control is based on historical data, which would make unpredicted decisions in unfamiliar scenarios. Combining deep reinforcement learning and safety based control can get good performance for self-driving and collision avoidance. In this passage, we use the Deep Deterministic Policy Gradient algorithm to implement autonomous driving without vehicles around. The vehicle can learn the driving policy in a stable and familiar environment, which is efficient and reliable. Then we use the artificial potential field to design collision avoidance algorithm with vehicles around. The path tracking method is also taken into consideration. The combination of deep reinforcement learning and safety based control performs well in most scenarios.",
+  "tldr": "[research paper] The paper proposes a hybrid autonomous driving framework that combines Deep Deterministic Policy Gradient (DDPG) for continuous control in familiar, stable environments with an artificial potential field-based collision avoidance system for dynamic, unpredictable scenarios. DDPG learns a deterministic driving policy optimized for track velocity and safety, while the artificial potential field introduces repulsive forces from surrounding vehicles to ensure collision-free path planning, with path tracking constraints enforcing central lane adherence and safe lateral positioning. The integration enables robust performance in both routine driving and unexpected traffic conditions, addressing the limitations of purely data-driven reinforcement learning in safety-critical settings.",
+  "categories": [
+    "cs.RO"
+  ],
+  "keywords": [
+    "artificial potential field",
+    "deep deterministic policy gradient",
+    "collision avoidance",
+    "continuous control",
+    "path tracking"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 5776,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper proposes a novel integration of artificial potential field-based collision avoidance and deep reinforcement learning for path tracking, addressing the limitations of pure data-driven methods by enhancing safety, stability, and performance in unfamiliar driving scenarios.",
+      "token_count": 399
+    },
+    {
+      "name": "Background",
+      "tldr": "This paper addresses the challenge of safe and efficient continuous control in robotic systems using deep deterministic policy gradient, positioning itself within the intersection of deep reinforcement learning and safety-constrained control in autonomous navigation.",
+      "token_count": 1823
+    },
+    {
+      "name": "Combining Deep Reinforcement Learning and Safety Based Control",
+      "tldr": "This section proposes a hybrid control algorithm that combines deep reinforcement learning for adaptive decision-making with safety-based control (via potential fields and path tracking) to achieve both efficient performance and robust collision avoidance in dynamic driving scenarios.",
+      "token_count": 1780
+    },
+    {
+      "name": "Experiments",
+      "tldr": "The experiment demonstrates that the combined DDPG and safety-based control (with ratio coefficients 0.4, 0.3, and 0.3) achieves effective autonomous driving, with the average Q-value reaching 110 after 13 hours of training, and performance validated through steering and acceleration commands in various scenarios involving no, one, or two opponents, showing superior path tracking and obstacle avoidance.",
+      "token_count": 843
+    },
+    {
+      "name": "Conclusion",
+      "tldr": "The paper demonstrates that combining DDPG-based policy learning with safety-driven control methods like artificial potential fields and path tracking effectively enables safe and accurate autonomous driving in complex scenarios.",
+      "token_count": 511
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

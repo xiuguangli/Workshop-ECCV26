@@ -1,0 +1,149 @@
+{
+  "id": 74,
+  "slug": "workshop-on-geometric-intelligence-from-vision-to-scientific-discovery",
+  "title": "Workshop on Geometric Intelligence: From Vision to Scientific Discovery",
+  "short_name": null,
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "full-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://geo-int.github.io/",
+  "main_organizer": "Lennart Bastian",
+  "main_contact_email": "lbastian@ic.uc.uk",
+  "organizers": [
+    {
+      "name": "Lennart Bastian",
+      "role": "main organizer",
+      "email": "lbastian@ic.uc.uk",
+      "affiliation": "Imperial College London"
+    },
+    {
+      "name": "Maolin Gao",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "TU Munich"
+    },
+    {
+      "name": "Yizheng Xie",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Simon Fraser University"
+    },
+    {
+      "name": "Congyue Deng",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "MIT"
+    },
+    {
+      "name": "Lily Goli",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Toronto"
+    },
+    {
+      "name": "Riccardo Marin",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "TU Munich"
+    },
+    {
+      "name": "Tolga Birdal",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Imperial College London"
+    },
+    {
+      "name": "Andrea Tagliasacchi",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Simon Fraser University"
+    },
+    {
+      "name": "Bill Freeman",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "MIT & Google DeepMind"
+    },
+    {
+      "name": "Leonidas Guibas",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Stanford & Google DeepMind"
+    },
+    {
+      "name": "Daniel Cremers",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "TU Munich"
+    }
+  ],
+  "topics_zh": [
+    "几何智能"
+  ],
+  "topics_en": [
+    "geometric learning"
+  ],
+  "summary_zh": "GeoInt 聚焦于将三维视觉几何设计与物理和自然科学发现结合，研究等变性、拓扑数据分析与物理一致的场景理解。学术论文投稿截止日期为 2026-07-13。",
+  "summary_en": "This workshop centers on geometric learning in the context of \"Workshop on Geometric Intelligence: From Vision to Scientific Discovery\". The ECCV 2026 official workshops page currently confirms it as a full-day event. This workspace also adds openly downloadable representative papers because many official accepted-paper lists are not yet public.",
+  "cfp_url": "https://geo-int.github.io/",
+  "submission_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/GeoInt",
+  "important_dates": {
+    "submission_deadline": "2026-07-13",
+    "notification_date": "2026-07-24",
+    "camera_ready": "2026-08-15",
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": false,
+    "has_keynote": true,
+    "has_panel": false,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://geo-int.github.io/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2604.09025",
+      "title": "Skill-Conditioned Visual Geolocation for Vision-Language",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2604.09025",
+      "pdf_url": "https://arxiv.org/pdf/2604.09025.pdf",
+      "pdf_path": "papers/01-2604.09025/2604.09025.pdf",
+      "metadata_path": "papers/01-2604.09025/paper_metadata.json",
+      "interpretation_path": "papers/01-2604.09025/paper_interpretation.md",
+      "publish_date": "2026-04-10",
+      "citation_count": 0,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Workshop on Geometric Intelligence: From Vision to Scientific Discovery”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Workshop on Geometric Intelligence: From Vision to Scientific Discovery"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [],
+  "status": "enriched"
+}

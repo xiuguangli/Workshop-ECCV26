@@ -1,0 +1,209 @@
+{
+  "workshop_id": 4,
+  "title": "Embodied Agent and Dialog",
+  "short_name": null,
+  "edition_number": 1,
+  "official_workshop_url": "https://ead-workshop.github.io/",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "half-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Leekyeung Han",
+      "role": "main organizer",
+      "email": "happilee12@korea.ac.kr",
+      "affiliation": "Korea University"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": "2026-07-17",
+    "notification_date": "2026-08-08",
+    "camera_ready": "2026-08-14",
+    "workshop_date": "2026-09-09",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": "可参赛",
+  "days_until_deadline": 21,
+  "tracks": [
+    "Archival Track",
+    "Non-archival Track"
+  ],
+  "challenges": [
+    "DialNav Challenge",
+    "CoIN Challenges"
+  ],
+  "challenge_details": [
+    {
+      "challenge_name": "DialNav Challenge",
+      "challenge_url": "https://happilee12.github.io/dialnav-challenge/",
+      "platform": "EvalAI / Custom",
+      "registration_url": "https://happilee12.github.io/dialnav-challenge/",
+      "registration_deadline": null,
+      "submission_deadline": "2026-08-12",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "dataset": {
+        "name": "DialNav dataset",
+        "download_url": "https://happilee12.github.io/dialnav-challenge/",
+        "size": null,
+        "format": "JSON / custom",
+        "license": "open",
+        "requires_application": false
+      },
+      "evaluation": {
+        "metrics": [
+          "success_rate",
+          "path_length",
+          "turns"
+        ],
+        "evaluation_server_url": null,
+        "test_set_availability": "submission-based"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": null,
+      "prizes": {
+        "has_prize": true,
+        "total_amount": "1000 USD",
+        "breakdown": null
+      },
+      "rules_url": "https://happilee12.github.io/dialnav-challenge/"
+    },
+    {
+      "challenge_name": "CoIN Challenges",
+      "challenge_url": "https://e-zorzi.github.io/coin_challenge.github.io/",
+      "platform": "Custom",
+      "registration_url": "https://e-zorzi.github.io/coin_challenge.github.io/",
+      "registration_deadline": null,
+      "submission_deadline": "2026-08-15",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "dataset": {
+        "name": "CoIN dataset",
+        "download_url": null,
+        "size": null,
+        "format": null,
+        "license": null,
+        "requires_application": false
+      },
+      "evaluation": {
+        "metrics": [],
+        "evaluation_server_url": null,
+        "test_set_availability": "submission-based"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": null,
+      "prizes": {
+        "has_prize": false,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://e-zorzi.github.io/coin_challenge.github.io/"
+    }
+  ],
+  "prizes": "DialNav Challenge Total 1000 USD",
+  "related_resources": [
+    "https://happilee12.github.io/dialnav-challenge/",
+    "https://e-zorzi.github.io/coin_challenge.github.io/"
+  ],
+  "papers": [
+    {
+      "paper_id": "2209.12953",
+      "title": "Dialog Acts for Task-Driven Embodied Agents",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2209.12953",
+      "pdf_url": "https://arxiv.org/pdf/2209.12953.pdf",
+      "pdf_path": "papers/01-2209.12953/2209.12953.pdf",
+      "metadata_path": "papers/01-2209.12953/paper_metadata.json",
+      "interpretation_path": "papers/01-2209.12953/paper_interpretation.md",
+      "publish_date": "2022-09-26",
+      "citation_count": 22,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Embodied Agent and Dialog”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Embodied Agent and Dialog"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "ECCV format, up to 14 pages (excluding references) for full papers",
+    "review_type": "OpenReview double-blind peer review",
+    "publication_venue": "ECCV 2026 workshop proceedings / OpenReview",
+    "double_blind": true,
+    "supplementary_allowed": true,
+    "arxiv_policy": true
+  },
+  "keynotes": [
+    {
+      "speaker_name": "Cordelia Schmid",
+      "affiliation": "Google / Inria",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Ranjay Krishna",
+      "affiliation": "University of Washington / AI2",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Qi Wu",
+      "affiliation": "University of Adelaide",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Sungjoon Choi",
+      "affiliation": "Korea University",
+      "talk_title": null,
+      "speaker_homepage": null
+    }
+  ],
+  "previous_editions": [],
+  "participation_feasibility": {
+    "participation_difficulty": "中",
+    "required_compute": "单卡到多卡",
+    "required_expertise": [
+      "embodied AI",
+      "dialog systems",
+      "instruction following",
+      "natural language processing"
+    ],
+    "data_availability": "公开",
+    "baseline_availability": null,
+    "team_size_recommendation": "2-4 人",
+    "estimated_time_investment": "3-6 周",
+    "registration_required": true,
+    "registration_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/EAD",
+    "deadline_urgency": "可参赛",
+    "days_until_deadline": 21,
+    "is_deadline_passed": false
+  },
+  "student_action_items": [
+    "研究具身智能体中的对话系统和主动问答",
+    "查看 DialNav 挑战赛和 CoIN 挑战赛页面并报名",
+    "准备 14 页 ECCV 格式论文投稿，并在 7月17日前提交 OpenReview"
+  ],
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://ead-workshop.github.io/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "gaps": [],
+  "last_updated": "2026-06-26"
+}

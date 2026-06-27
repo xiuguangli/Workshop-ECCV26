@@ -1,0 +1,118 @@
+{
+  "paper_id": "2205.04221",
+  "title": "The Forgotten Margins of AI Ethics",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2205.04221",
+  "pdf_url": "https://arxiv.org/pdf/2205.04221.pdf",
+  "pdf_path": "papers/01-2205.04221/2205.04221.pdf",
+  "metadata_path": "papers/01-2205.04221/paper_metadata.json",
+  "interpretation_path": "papers/01-2205.04221/paper_interpretation.md",
+  "publish_date": "2022-05-09",
+  "citation_count": 137,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“3rd Workshop on Fairness and Ethics in AI: Facing the ChalLEnge through Model Debiasing (FAILED)”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "3rd Workshop on Fairness and Ethics in AI: Facing the ChalLEnge through Model Debiasing (FAILED)",
+  "authors": [
+    {
+      "name": "Abeba Birhane",
+      "affiliations": [
+        "Mozilla Foundation",
+        "School of Computer Science, University College Dublin, Ireland"
+      ]
+    },
+    {
+      "name": "Elayne Ruane",
+      "affiliations": [
+        "SFI Lero",
+        "School of Computer Science, University College Dublin, Ireland"
+      ]
+    },
+    {
+      "name": "Thomas Laurent",
+      "affiliations": [
+        "SFI Lero",
+        "School of Computer Science, University College Dublin, Ireland"
+      ]
+    },
+    {
+      "name": "Matthew S. Brown",
+      "affiliations": [
+        "Department of Computer Science, Bucknell University, USA"
+      ]
+    },
+    {
+      "name": "Johnathan Flowers",
+      "affiliations": [
+        "Department of Philosophy & Religion, American University, USA"
+      ]
+    },
+    {
+      "name": "Anthony Ventresque",
+      "affiliations": [
+        "SFI Lero",
+        "School of Computer Science, University College Dublin, Ireland"
+      ]
+    },
+    {
+      "name": "Christopher L. Dancy",
+      "affiliations": [
+        "Dept of Industrial and Manufacturing Engineering",
+        "Dept of Computer Science and Engineering, The Pennsylvania State University, USA"
+      ]
+    }
+  ],
+  "abstract": "How has recent AI Ethics literature addressed topics such as fairness and justice in the context of continued social and structural power asymmetries? We trace both the historical roots and current landmark work that have been shaping the field and categorize these works under three broad umbrellas: (i) those grounded in Western canonical philosophy, (ii) mathematical and statistical methods, and (iii) those emerging from critical data/algorithm/information studies. We also survey the field and explore emerging trends by examining the rapidly growing body of literature that falls under the broad umbrella of AI Ethics. To that end, we read and annotated peer-reviewed papers published over the past four years in two premier conferences: FAccT and AIES. We organize the literature based on an annotation scheme we developed according to three main dimensions: whether the paper deals with concrete applications, use-cases, and/or people's lived experience; to what extent it addresses harmed, threatened, or otherwise marginalized groups; and if so, whether it explicitly names such groups. We note that although the goals of the majority of FAccT and AIES papers were often commendable, their consideration of the negative impacts of AI on traditionally marginalized groups remained shallow. Taken together, our conceptual analysis and the data from annotated papers indicate that the field would benefit from an increased focus on ethical analysis grounded in concrete use-cases, people's experiences, and applications as well as from approaches that are sensitive to structural and historical power asymmetries.",
+  "tldr": "[survey paper] This survey analyzes the landscape of AI Ethics literature from 2018–2022, tracing its evolution through three conceptual frameworks: Western philosophical ethics, statistical/mathematical methods, and critical data/information studies. It reveals a persistent gap in addressing concrete lived experiences and structural power asymmetries, particularly for marginalized groups, despite growing conference activity (FAccT, AIES). The authors argue that critical approaches—grounded in real-world harms, historical context, and explicit naming of marginalized communities—offer a more actionable and equitable path forward than abstract or technical frameworks.",
+  "categories": [
+    "cs.CY"
+  ],
+  "keywords": [
+    "critical data studies",
+    "structural power asymmetries",
+    "marginalized group representation",
+    "ethical analysis of use-cases",
+    "concrete lived experience"
+  ],
+  "venue": "Conference on Fairness, Accountability and Transparency",
+  "journal_name": "Proceedings of the 2022 ACM Conference on Fairness, Accountability, and Transparency",
+  "token_count": 15067,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces a novel framework for addressing algorithmic bias and injustice in AI by integrating socio-technical perspectives with actionable, context-sensitive ethical guidelines, solving the problem of fragmented and abstract AI ethics research that fails to deliver practical, equitable solutions in real-world deployments.",
+      "token_count": 1171
+    },
+    {
+      "name": "Surveying The Field",
+      "tldr": "This section outlines a systematic analysis of AI ethics literature from FAccT and AIES conferences, using a rigorous annotation scheme to assess the concreteness, disparity, and explicitness of ethical discussions, revealing how ethics is conceptualized, applied, and bounded within the field.",
+      "token_count": 1345
+    },
+    {
+      "name": "Quantitative Summary",
+      "tldr": "Over four years, papers in FAccT and AIES showed a growing proportion of concrete and non-agnostic studies on disparate impact, with FAccT increasingly favoring concrete work and a gradual shift away from agnostic positions.",
+      "token_count": 2989
+    },
+    {
+      "name": "Qualitative Analysis: Propublica'S Compas As A Case Study",
+      "tldr": "The qualitative analysis reveals that many papers on COMPAS and algorithmic fairness fail to critically engage with the historical, racial, and socio-political contexts that shape recidivism assessments and perpetuate systemic inequalities.",
+      "token_count": 1251
+    },
+    {
+      "name": "Conclusion",
+      "tldr": "AI Ethics must center structural, social, and historical factors—and the lived experiences of marginalized communities—to effectively address inequities and ensure just, equitable outcomes in algorithmic systems.",
+      "token_count": 459
+    },
+    {
+      "name": "References#2",
+      "tldr": "This section presents a collection of scholarly works that critically examine algorithmic bias, racial discrimination, and the social and ethical implications of artificial intelligence, particularly through the lenses of race, gender, and power.",
+      "token_count": 4861
+    },
+    {
+      "name": "Footnotes",
+      "tldr": "The section highlights the limitations of binary categorization in academic analysis and advocates for nuanced, qualitative examinations—such as through case studies on historical anti-Blackness and policing—to better understand complex social and legal dynamics.",
+      "token_count": 169
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

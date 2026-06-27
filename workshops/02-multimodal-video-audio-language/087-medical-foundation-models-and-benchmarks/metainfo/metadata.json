@@ -1,0 +1,143 @@
+{
+  "id": 87,
+  "slug": "medical-foundation-models-and-benchmarks",
+  "title": "Medical Foundation Models and Benchmarks",
+  "short_name": "MedFM-Bench",
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://medfmb.github.io/",
+  "main_organizer": "Xiangteng He",
+  "main_contact_email": "xiangteng.he@ubc.ca",
+  "organizers": [
+    {
+      "name": "Xiangteng He",
+      "role": "organizer",
+      "email": "xiangteng.he@ubc.ca",
+      "affiliation": "University of British Columbia"
+    },
+    {
+      "name": "Xiaoxiao Sun",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Stanford University"
+    },
+    {
+      "name": "Kun Yuan",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "TU Munich & University of Strasbourg"
+    },
+    {
+      "name": "Ming Hu",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Monash University & Shanghai AI Laboratory"
+    },
+    {
+      "name": "Congyi Zhang",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "UT Dallas"
+    },
+    {
+      "name": "Yuhui Zhang",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Stanford University"
+    },
+    {
+      "name": "Benjamin D. Killeen",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "TU Munich"
+    }
+  ],
+  "topics_zh": [
+    "医学基础模型",
+    "医学影像基准",
+    "鲁棒性与泛化",
+    "多模态医学 AI"
+  ],
+  "topics_en": [
+    "medical foundation models",
+    "medical imaging benchmarks",
+    "robustness and generalization",
+    "multimodal clinical AI"
+  ],
+  "summary_zh": "MedFM-Bench 聚焦医学基础模型与基准评测的共同演进，覆盖医学影像多模态预训练、跨模态推理、数据规模化、跨站点泛化、联邦学习、鲁棒性、安全可信、benchmark design、可复现协议和临床部署。",
+  "summary_en": "MedFM-Bench focuses on the co-evolution of medical foundation models and benchmarks, covering multimodal pretraining, alignment, data scaling, domain generalization, robustness, benchmark design, reproducibility, and clinical deployment.",
+  "cfp_url": "https://medfmb.github.io/#call-for-papers",
+  "submission_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/MEDFMB",
+  "important_dates": {
+    "submission_deadline": "2026-07-01",
+    "notification_date": "2026-07-15",
+    "camera_ready": null,
+    "workshop_date": null,
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": false,
+    "has_keynote": true,
+    "has_panel": true,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方列表确认标题、半天时长与主联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://medfmb.github.io/",
+      "accessed_at": "2026-06-26",
+      "note": "官网确认主题、日期、tracks、format、schedule、speakers 和 organizers。"
+    },
+    {
+      "type": "openreview",
+      "url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/MEDFMB",
+      "accessed_at": "2026-06-26",
+      "note": "OpenReview group 和 submission invitation 确认投稿入口及截止时间。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2605.19027",
+      "title": "MedFM-Robust: Benchmarking Robustness of Medical Foundation Models",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2605.19027",
+      "pdf_url": "https://arxiv.org/pdf/2605.19027.pdf",
+      "pdf_path": "papers/01-2605.19027/2605.19027.pdf",
+      "metadata_path": "papers/01-2605.19027/paper_metadata.json",
+      "interpretation_path": "papers/01-2605.19027/paper_interpretation.md",
+      "publish_date": "2026-05-18",
+      "citation_count": null,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Medical Foundation Models and Benchmarks”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Medical Foundation Models and Benchmarks"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [
+    "important_dates.camera_ready",
+    "important_dates.workshop_date",
+    "Camera-ready 仍为 TBD。",
+    "Workshop exact day 只写 8-9 Sep 2026。",
+    "arXiv policy 未公开。"
+  ],
+  "status": "enriched"
+}

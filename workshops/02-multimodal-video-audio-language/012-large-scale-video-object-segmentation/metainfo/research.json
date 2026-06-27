@@ -1,0 +1,230 @@
+{
+  "workshop_id": 12,
+  "title": "Large-scale Video Object Segmentation",
+  "short_name": null,
+  "edition_number": 8,
+  "official_workshop_url": "https://lsvos.github.io",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "half-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Henghui Ding",
+      "role": "main organizer",
+      "email": "henghui.ding@gmail.com",
+      "affiliation": "Fudan University"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": "2026-07-20",
+    "notification_date": "2026-08-05",
+    "camera_ready": "2026-08-10",
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": "可参赛",
+  "days_until_deadline": 24,
+  "tracks": [
+    "Regular Paper Track"
+  ],
+  "challenges": [
+    "MOSEv2",
+    "MeViSv2-Text",
+    "MeViSv2-Audio"
+  ],
+  "challenge_details": [
+    {
+      "challenge_name": "MOSEv2",
+      "challenge_url": "https://lsvos.github.io",
+      "platform": "CodaBench",
+      "registration_url": "https://lsvos.github.io",
+      "registration_deadline": null,
+      "submission_deadline": "2026-07-27",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "dataset": {
+        "name": "MOSEv2 dataset",
+        "download_url": "https://lsvos.github.io",
+        "size": "5,024 videos",
+        "format": "PNG / Masks",
+        "license": "restricted",
+        "requires_application": false
+      },
+      "evaluation": {
+        "metrics": [
+          "J",
+          "F",
+          "J&F"
+        ],
+        "evaluation_server_url": null,
+        "test_set_availability": "submission-based"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": null,
+      "prizes": {
+        "has_prize": false,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://lsvos.github.io"
+    },
+    {
+      "challenge_name": "MeViSv2-Text",
+      "challenge_url": "https://lsvos.github.io",
+      "platform": "CodaBench",
+      "registration_url": "https://lsvos.github.io",
+      "registration_deadline": null,
+      "submission_deadline": "2026-07-27",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "dataset": {
+        "name": "MeViSv2 dataset",
+        "download_url": "https://lsvos.github.io",
+        "size": "2,006 videos",
+        "format": "PNG / Text / Masks",
+        "license": "restricted",
+        "requires_application": false
+      },
+      "evaluation": {
+        "metrics": [
+          "J",
+          "F",
+          "J&F"
+        ],
+        "evaluation_server_url": null,
+        "test_set_availability": "submission-based"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": null,
+      "prizes": {
+        "has_prize": false,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://lsvos.github.io"
+    },
+    {
+      "challenge_name": "MeViSv2-Audio",
+      "challenge_url": "https://lsvos.github.io",
+      "platform": "CodaBench",
+      "registration_url": "https://lsvos.github.io",
+      "registration_deadline": null,
+      "submission_deadline": "2026-07-27",
+      "max_submissions_per_day": null,
+      "team_limit": null,
+      "dataset": {
+        "name": "MeViSv2 dataset",
+        "download_url": "https://lsvos.github.io",
+        "size": "2,006 videos",
+        "format": "PNG / Audio / Masks",
+        "license": "restricted",
+        "requires_application": false
+      },
+      "evaluation": {
+        "metrics": [
+          "J",
+          "F",
+          "J&F"
+        ],
+        "evaluation_server_url": null,
+        "test_set_availability": "submission-based"
+      },
+      "baseline": {
+        "code_url": null,
+        "paper_url": null,
+        "performance": null
+      },
+      "leaderboard_url": null,
+      "prizes": {
+        "has_prize": false,
+        "total_amount": null,
+        "breakdown": null
+      },
+      "rules_url": "https://lsvos.github.io"
+    }
+  ],
+  "prizes": null,
+  "related_resources": [
+    "https://lsvos.github.io"
+  ],
+  "papers": [
+    {
+      "paper_id": "1809.03327",
+      "title": "YouTube-VOS: A Large-Scale Video Object Segmentation Benchmark",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/1809.03327",
+      "pdf_url": "https://arxiv.org/pdf/1809.03327.pdf",
+      "pdf_path": "papers/01-1809.03327/1809.03327.pdf",
+      "metadata_path": "papers/01-1809.03327/paper_metadata.json",
+      "interpretation_path": "papers/01-1809.03327/paper_interpretation.md",
+      "publish_date": "2018-09-06",
+      "citation_count": 666,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Large-scale Video Object Segmentation”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Large-scale Video Object Segmentation"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": "ECCV format, up to 8 pages for regular papers",
+    "review_type": "peer review",
+    "publication_venue": "ECCV 2026 workshop proceedings / CVF Open Access",
+    "double_blind": true,
+    "supplementary_allowed": true,
+    "arxiv_policy": true
+  },
+  "keynotes": [],
+  "previous_editions": [
+    {
+      "year": 2025,
+      "url": "https://henghuiding.github.io/LSVOS2025/"
+    }
+  ],
+  "participation_feasibility": {
+    "participation_difficulty": "高",
+    "required_compute": "多卡/集群",
+    "required_expertise": [
+      "video object segmentation",
+      "referring segmentation",
+      "multimodal learning"
+    ],
+    "data_availability": "公开",
+    "baseline_availability": null,
+    "team_size_recommendation": "2-4 人",
+    "estimated_time_investment": "3-6 周",
+    "registration_required": true,
+    "registration_url": "https://lsvos.github.io",
+    "deadline_urgency": "可参赛",
+    "days_until_deadline": 24,
+    "is_deadline_passed": false
+  },
+  "student_action_items": [
+    "查看 8th LSVOS 挑战赛并下载 MOSEv2/MeViSv2 数据集",
+    "在 CodaBench 上注册挑战赛账号并接入 baseline",
+    "准备 8 页 ECCV 格式论文，并在 7月20日前提交至 OpenReview"
+  ],
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://lsvos.github.io",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "gaps": [],
+  "last_updated": "2026-06-26"
+}

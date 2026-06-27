@@ -1,0 +1,94 @@
+{
+  "id": 22,
+  "slug": "biomedical-image-and-signal-computing-for-unbiasedness-interpretability-and-trustworthiness",
+  "title": "Biomedical Image and Signal Computing for Unbiasedness, Interpretability, and Trustworthiness",
+  "short_name": null,
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "full-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://rom42pla.github.io/biscuit_workshop/",
+  "main_organizer": "Romeo Lanzino",
+  "main_contact_email": "lanzino@kth.se",
+  "organizers": [
+    {
+      "name": "Romeo Lanzino",
+      "role": "main organizer",
+      "email": "lanzino@kth.se",
+      "affiliation": "KTH Royal Institute of Technology"
+    }
+  ],
+  "topics_zh": [
+    "医学影像",
+    "生物医学人工智能"
+  ],
+  "topics_en": [
+    "medical imaging",
+    "biomedical ai"
+  ],
+  "summary_zh": "2nd BISCUIT 研讨会关注医学影像与生物医学信号计算中的去偏差、可解释性和可信度。学术论文投稿截止日期为 2026-06-30。",
+  "summary_en": "This workshop centers on medical imaging, biomedical ai in the context of \"Biomedical Image and Signal Computing for Unbiasedness, Interpretability, and Trustworthiness\". The ECCV 2026 official workshops page currently confirms it as a full-day event. This workspace also adds openly downloadable representative papers because many official accepted-paper lists are not yet public.",
+  "cfp_url": "https://rom42pla.github.io/biscuit_workshop/cfp",
+  "submission_url": "https://openreview.net/group?id=ECCV2026/Workshop/BISCUIT",
+  "important_dates": {
+    "submission_deadline": "2026-06-30",
+    "notification_date": null,
+    "camera_ready": null,
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": false,
+    "has_keynote": true,
+    "has_panel": true,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://rom42pla.github.io/biscuit_workshop/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2207.04295",
+      "title": "Explainable AI (XAI) in Biomedical Signal and Image Processing: Promises and Challenges",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2207.04295",
+      "pdf_url": "https://arxiv.org/pdf/2207.04295.pdf",
+      "pdf_path": "papers/01-2207.04295/2207.04295.pdf",
+      "metadata_path": "papers/01-2207.04295/paper_metadata.json",
+      "interpretation_path": "papers/01-2207.04295/paper_interpretation.md",
+      "publish_date": "2022-07-09",
+      "citation_count": 10,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Biomedical Image and Signal Computing for Unbiasedness, Interpretability, and Trustworthiness”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Biomedical Image and Signal Computing for Unbiasedness, Interpretability, and Trustworthiness"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [
+    "important_dates.notification_date",
+    "important_dates.camera_ready"
+  ],
+  "status": "partially_enriched"
+}

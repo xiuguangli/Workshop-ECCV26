@@ -1,0 +1,216 @@
+{
+  "workshop_id": 61,
+  "title": "CV4GOOD: Computer Vision for Humanitarian Action",
+  "short_name": "CV4GOOD",
+  "edition_number": 1,
+  "official_workshop_url": "https://cv4good.thegoodailab.org/",
+  "official_eccv_workshop_page": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "duration": "half-day",
+  "location": "Malmö, Sweden",
+  "organizers": [
+    {
+      "name": "Pier Luigi Dovesi",
+      "role": "main organizer",
+      "email": "pier@thegoodailab.org",
+      "affiliation": "The Good AI Lab / AMD Silo AI"
+    },
+    {
+      "name": "Matteo Poggi",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Bologna"
+    },
+    {
+      "name": "Federico Tombari",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "The Good AI Lab / Google / TU Munich"
+    },
+    {
+      "name": "Philip Torr",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Oxford"
+    },
+    {
+      "name": "Ann De Schutter",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Médecins Sans Frontières"
+    },
+    {
+      "name": "Giorgos Tolias",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "The Good AI Lab / Czech Technical University in Prague"
+    },
+    {
+      "name": "Noa Garcia",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "The University of Osaka"
+    },
+    {
+      "name": "Bill Psomas",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "The Good AI Lab / Czech Technical University in Prague"
+    },
+    {
+      "name": "Gianluca Villani",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "The Good AI Lab"
+    },
+    {
+      "name": "Theodoros Panagiotakopoulos",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "The Good AI Lab / King"
+    },
+    {
+      "name": "Rafailia Vlachou",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "The Good AI Lab / SEB"
+    },
+    {
+      "name": "Maria Rosaria Briglia",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "The Good AI Lab / Sapienza University of Rome"
+    },
+    {
+      "name": "Mattia Segu",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "The Good AI Lab / Google"
+    },
+    {
+      "name": "Carlo Rapisarda",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "The Good AI Lab / GeoGuessr"
+    }
+  ],
+  "important_dates": {
+    "submission_deadline": null,
+    "notification_date": null,
+    "camera_ready": null,
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "deadline_urgency": "未知",
+  "days_until_deadline": null,
+  "tracks": [
+    "Invited/program workshop"
+  ],
+  "challenges": [],
+  "challenge_details": [],
+  "prizes": null,
+  "related_resources": [
+    "https://cv4good.thegoodailab.org/",
+    "https://www.thegoodailab.org/",
+    "https://www.msf.org/"
+  ],
+  "papers": [
+    {
+      "paper_id": "2401.16424",
+      "title": "Computer Vision for Primate Behavior Analysis in the Wild",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2401.16424",
+      "pdf_url": "https://arxiv.org/pdf/2401.16424.pdf",
+      "pdf_path": "papers/01-2401.16424/2401.16424.pdf",
+      "metadata_path": "papers/01-2401.16424/paper_metadata.json",
+      "interpretation_path": "papers/01-2401.16424/paper_interpretation.md",
+      "publish_date": "2024-01-29",
+      "citation_count": 19,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“CV4GOOD: Computer Vision for Humanitarian Action”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "CV4GOOD: Computer Vision for Humanitarian Action"
+    }
+  ],
+  "paper_submission_info": {
+    "paper_submission_format": null,
+    "review_type": null,
+    "publication_venue": null,
+    "double_blind": null,
+    "supplementary_allowed": null,
+    "arxiv_policy": null
+  },
+  "keynotes": [
+    {
+      "speaker_name": "Yann Rebois",
+      "affiliation": "Médecins Sans Frontières Austria",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Jamon Van Den Hoek",
+      "affiliation": "Conflict Ecology Lab / Oregon State University",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Corey Scher",
+      "affiliation": "Conflict Ecology Lab / Oregon State University",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Joseph Redmon",
+      "affiliation": "OlmoEarth / Allen Institute for AI",
+      "talk_title": null,
+      "speaker_homepage": null
+    },
+    {
+      "speaker_name": "Sara Beery",
+      "affiliation": "MIT EECS",
+      "talk_title": null,
+      "speaker_homepage": null
+    }
+  ],
+  "previous_editions": [],
+  "participation_feasibility": {
+    "participation_difficulty": "低",
+    "required_compute": "不适用",
+    "required_expertise": [
+      "remote sensing",
+      "humanitarian AI",
+      "trustworthy deployment",
+      "GIS or medical imaging"
+    ],
+    "data_availability": "不适用：官网未发布 challenge 或论文投稿数据集",
+    "baseline_availability": null,
+    "team_size_recommendation": "1-2 人听会/交流",
+    "estimated_time_investment": "半天听会 + 会前阅读",
+    "registration_required": false,
+    "registration_url": null,
+    "deadline_urgency": "未知",
+    "days_until_deadline": null,
+    "is_deadline_passed": null
+  },
+  "source_log": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方 workshop 列表确认标题、半天时长与联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://cv4good.thegoodailab.org/",
+      "accessed_at": "2026-06-26",
+      "note": "官网确认日期、地点、半天日程、speaker、panel、组织者与联系方式。"
+    }
+  ],
+  "gaps": [
+    "官网未发现论文 CFP、OpenReview 投稿入口或 challenge 页面。"
+  ],
+  "student_action_items": [
+    "如果目标是投稿或参赛，当前官网未发布 paper CFP 或 challenge；更适合作为寻找人道主义视觉应用合作方向的听会/交流入口。",
+    "可提前准备遥感灾害评估、营地监测、粮食安全、低资源医疗影像或高风险 AI 治理相关问题。"
+  ],
+  "last_updated": "2026-06-26"
+}

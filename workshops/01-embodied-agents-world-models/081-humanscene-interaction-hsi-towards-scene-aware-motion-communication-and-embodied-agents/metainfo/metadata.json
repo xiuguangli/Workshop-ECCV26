@@ -1,0 +1,132 @@
+{
+  "id": 81,
+  "slug": "humanscene-interaction-hsi-towards-scene-aware-motion-communication-and-embodied-agents",
+  "title": "Human–Scene Interaction (HSI): Towards Scene-Aware Motion, Communication, and Embodied Agents",
+  "short_name": "HSI",
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://www.hsi-workshop.com/",
+  "main_organizer": "Anna Deichler",
+  "main_contact_email": "deichler@kth.se",
+  "organizers": [
+    {
+      "name": "Jonas Beskow",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "KTH Royal Institute of Technology"
+    },
+    {
+      "name": "Rishabh Dabral",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Max Planck Institute for Informatics; Saarland University"
+    },
+    {
+      "name": "Anna Deichler",
+      "role": "organizer",
+      "email": "deichler@kth.se",
+      "affiliation": "KTH Royal Institute of Technology"
+    },
+    {
+      "name": "Fethiye Irmak Doğan",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "University of Cambridge"
+    },
+    {
+      "name": "Anindita Ghosh",
+      "role": "organizer",
+      "email": null,
+      "affiliation": "Max Planck Institute for Informatics; Saarland University"
+    }
+  ],
+  "topics_zh": [
+    "人-场景交互",
+    "场景感知人体动作",
+    "具身智能",
+    "手势生成"
+  ],
+  "topics_en": [
+    "human-scene interaction",
+    "scene-aware motion",
+    "embodied AI",
+    "gesture generation"
+  ],
+  "summary_zh": "HSI @ ECCV 2026 面向动画、机器人、数字人、语言学和内容创作中的 scene-aware human modelling，重点讨论场景条件下的人体动作/行为生成、视觉-语言-动作对齐、人-物/人-场景数据集与评测，并举办基于 MM-Conv 的场景感知指称手势生成挑战。",
+  "summary_en": "HSI @ ECCV 2026 brings together scene-aware human modelling across animation, robotics, digital avatars, linguistics, and content creation, with a challenge on scene-aware referential gesture generation built on MM-Conv.",
+  "cfp_url": "https://www.hsi-workshop.com/",
+  "submission_url": null,
+  "important_dates": {
+    "submission_deadline": "2026-07-07",
+    "notification_date": "2026-07-31",
+    "camera_ready": null,
+    "workshop_date": null,
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": true,
+    "has_keynote": true,
+    "has_panel": null,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-26",
+      "note": "ECCV 2026 官方列表确认标题、半天时长与主联系人。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://www.hsi-workshop.com/",
+      "accessed_at": "2026-06-26",
+      "note": "官网确认主题、日期、speakers、组织者和 MM-Conv challenge。"
+    },
+    {
+      "type": "challenge_page",
+      "url": "https://www.hsi-workshop.com/challenge",
+      "accessed_at": "2026-06-26",
+      "note": "Challenge 页面确认任务定义、输入、评价指标和数据入口。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2312.02700",
+      "title": "Revisit Human-Scene Interaction via Space Occupancy",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2312.02700",
+      "pdf_url": "https://arxiv.org/pdf/2312.02700.pdf",
+      "pdf_path": "papers/01-2312.02700/2312.02700.pdf",
+      "metadata_path": "papers/01-2312.02700/paper_metadata.json",
+      "interpretation_path": "papers/01-2312.02700/paper_interpretation.md",
+      "publish_date": "2023-12-05",
+      "citation_count": 25,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Human–Scene Interaction (HSI): Towards Scene-Aware Motion, Communication, and Embodied Agents”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Human–Scene Interaction (HSI): Towards Scene-Aware Motion, Communication, and Embodied Agents"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [
+    "submission_url",
+    "important_dates.camera_ready",
+    "important_dates.workshop_date",
+    "activities.has_panel",
+    "未找到 OpenReview group 或稳定 submission URL。",
+    "Workshop exact day 只写 September 2026；camera-ready、prize、leaderboard、daily limit、team limit 未公开。"
+  ],
+  "status": "enriched"
+}

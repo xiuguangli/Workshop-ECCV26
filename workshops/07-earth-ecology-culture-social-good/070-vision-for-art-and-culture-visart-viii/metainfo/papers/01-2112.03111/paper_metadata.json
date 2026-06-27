@@ -1,0 +1,69 @@
+{
+  "paper_id": "2112.03111",
+  "title": "Ethics and Creativity in Computer Vision",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2112.03111",
+  "pdf_url": "https://arxiv.org/pdf/2112.03111.pdf",
+  "pdf_path": "papers/01-2112.03111/2112.03111.pdf",
+  "metadata_path": "papers/01-2112.03111/paper_metadata.json",
+  "interpretation_path": "papers/01-2112.03111/paper_interpretation.md",
+  "publish_date": "2021-12-06",
+  "citation_count": 24,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Vision for Art and Culture (VISART) VIII”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Vision for Art and Culture (VISART) VIII",
+  "authors": [
+    {
+      "name": "Negar Rostamzadeh",
+      "affiliations": [
+        "Google Research",
+        "Montreal"
+      ]
+    },
+    {
+      "name": "Emily Denton",
+      "affiliations": [
+        "Google Research",
+        "New York"
+      ]
+    },
+    {
+      "name": "Linda Petrini",
+      "affiliations": [
+        "Google Research",
+        "Montreal"
+      ]
+    }
+  ],
+  "abstract": "This paper offers a retrospective of what we learnt from organizing the workshop *Ethical Considerations in Creative applications of Computer Vision* at CVPR 2021 conference and, prior to that, a series of workshops on *Computer Vision for Fashion, Art and Design* at ECCV 2018, ICCV 2019, and CVPR 2020. We hope this reflection will bring artists and machine learning researchers into conversation around the ethical and social dimensions of creative applications of computer vision.",
+  "tldr": "[retrospective survey / ethical reflection paper] This paper reflects on a series of workshops bridging computer vision and creative domains, identifying key ethical tensions in generative AI applications—particularly around cultural appropriation, ownership of traditional cultural expressions, and biases in training data. It highlights how generative models risk enabling unacknowledged extraction from marginalized cultures, raises questions about intellectual property in distributed and collective art, and underscores the need for socio-technical dialogue on data provenance, algorithmic bias, and artistic credit in AI-driven creative processes.",
+  "categories": [
+    "cs.CV",
+    "cs.CY",
+    "cs.LG"
+  ],
+  "keywords": [
+    "cultural appropriation in AI",
+    "generative art ownership",
+    "training data bias",
+    "traditional cultural expression",
+    "algorithmic transparency in creative systems"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 2342,
+  "sections": [
+    {
+      "name": "CVFAD: Computer Vision for Fashion, Art and Design",
+      "tldr": "The CVFAD workshops have fostered interdisciplinary collaboration among computer vision researchers, artists, and industry professionals to advance visual content generation for fashion, art, and design, while addressing ethical concerns and practical applications.",
+      "token_count": 425
+    },
+    {
+      "name": "EC3V: Ethical Considerations in Creative Applications of Computer Vision",
+      "tldr": "The EC3V workshop highlighted critical ethical concerns in creative computer vision, particularly around cultural appropriation, ownership, and credit in generative art, by bringing together researchers, artists, and sociotechnical experts to examine the societal impacts and harms of these technologies.",
+      "token_count": 1154
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

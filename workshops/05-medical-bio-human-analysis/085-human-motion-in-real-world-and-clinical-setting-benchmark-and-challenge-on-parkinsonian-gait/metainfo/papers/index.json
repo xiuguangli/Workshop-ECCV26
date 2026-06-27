@@ -1,0 +1,17 @@
+[
+  {
+    "paper_id": "2405.17817",
+    "title": "Benchmarking Skeleton-based Motion Encoder Models for Clinical Applications: Estimating Parkinson's Disease Severity in Walking Sequences",
+    "source_type": "related_representative",
+    "paper_url": "https://arxiv.org/abs/2405.17817",
+    "pdf_url": "https://arxiv.org/pdf/2405.17817.pdf",
+    "pdf_path": "papers/01-2405.17817/2405.17817.pdf",
+    "metadata_path": "papers/01-2405.17817/paper_metadata.json",
+    "interpretation_path": "papers/01-2405.17817/paper_interpretation.md",
+    "publish_date": "2024-05-28",
+    "citation_count": 11,
+    "evidence_status": "full_text_available",
+    "selection_reason_zh": "这篇论文与 workshop“Human Motion in Real-World and Clinical Setting – Benchmark and Challenge on Parkinsonian Gait”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+    "query_used": "Human Motion in Real-World and Clinical Setting – Benchmark and Challenge on Parkinsonian Gait"
+  }
+]

@@ -1,0 +1,111 @@
+{
+  "paper_id": "2503.21761",
+  "title": "Uni4D: Unifying Visual Foundation Models for 4D Modeling from a Single Video",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2503.21761",
+  "pdf_url": "https://arxiv.org/pdf/2503.21761.pdf",
+  "pdf_path": "papers/01-2503.21761/2503.21761.pdf",
+  "metadata_path": "papers/01-2503.21761/paper_metadata.json",
+  "interpretation_path": "papers/01-2503.21761/paper_interpretation.md",
+  "publish_date": "2025-03-27",
+  "citation_count": 26,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“ViLMa – 2nd Workshop on Visual Localization and Mapping: From Optimization to 3D Foundation Models”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "ViLMa – 2nd Workshop on Visual Localization and Mapping: From Optimization to 3D Foundation Models",
+  "authors": [
+    {
+      "name": "David Yifan Yao",
+      "affiliations": [
+        "University of Illinois at Urbana-Champaign"
+      ]
+    },
+    {
+      "name": "Albert J. Zhai",
+      "affiliations": [
+        "University of Illinois at Urbana-Champaign"
+      ]
+    },
+    {
+      "name": "Shenlong Wang",
+      "affiliations": [
+        "University of Illinois at Urbana-Champaign"
+      ]
+    }
+  ],
+  "abstract": "This paper presents a unified approach to understanding dynamic scenes from casual videos. Large pretrained vision foundation models, such as vision-language, video depth prediction, motion tracking, and segmentation models, offer promising capabilities. However, training a single model for comprehensive 4D understanding remains challenging. We introduce Uni4D, a multi-stage optimization framework that harnesses multiple pretrained models to advance dynamic 3D modeling, including static/dynamic reconstruction, camera pose estimation, and dense 3D motion tracking. Our results show state-of-the-art performance in dynamic 4D modeling with superior visual quality. Notably, Uni4D requires no retraining or fine-tuning, highlighting the effectiveness of repurposing visual foundation models for 4D understanding.",
+  "tldr": "[research paper] Uni4D introduces a training-free, multi-stage optimization framework that unifies pretrained visual foundation models (e.g., depth estimation, motion tracking, segmentation) to jointly recover camera poses, static/dynamic 3D geometry, and dense 3D motion from a single monocular video. By treating visual cues as projections of 4D world states and using energy minimization with strong geometric and dynamic priors, the method achieves state-of-the-art 4D modeling without retraining or fine-tuning, enabling seamless integration of new foundation models through modular design.",
+  "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "keywords": [
+    "agentic memory",
+    "non-rigid structure from motion",
+    "multi-stage optimization",
+    "dynamic geometry",
+    "foundation model integration"
+  ],
+  "venue": "Computer Vision and Pattern Recognition",
+  "journal_name": "2025 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+  "token_count": 20643,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "Uni4D introduces a novel three-stage framework that synergistically combines pretrained visual foundation models with model-driven dynamic structure-from-motion to enable accurate, coherent 4D scene reconstruction from a single wild video, addressing the lack of ground-truth 4D data and the challenge of holistic dynamic modeling.",
+      "token_count": 595
+    },
+    {
+      "name": "Related Works",
+      "tldr": "This paper advances non-rigid structure from motion by proposing a modular, optimization-based framework that integrates pretrained visual foundation models to enable general-purpose, high-accuracy 4D understanding, addressing a key limitation in prior category-specific or rendering-focused approaches.",
+      "token_count": 812
+    },
+    {
+      "name": "Method",
+      "tldr": "Uni4D proposes a training-free, foundation-model-based energy minimization approach that jointly infers 4D geometry and camera parameters by leveraging dynamic segmentation, dense motion tracklets, and video depth from pretrained visual models, with core ideas rooted in interpreting 2D video cues as projections of 4D structure and motion.",
+      "token_count": 5089
+    },
+    {
+      "name": "Experiments",
+      "tldr": "Uni4D achieves state-of-the-art performance in video depth and pose estimation, with absolute relative depth error (Abs Rel) of 0.216 on Sintel, 0.038 on Bonn, and 0.086 on KITTI, and competitive pose estimation results across dynamic datasets, outperforming baselines on real-world data and demonstrating strong generalization.",
+      "token_count": 2262
+    },
+    {
+      "name": "Appendix A Additional Qualitative Results",
+      "tldr": "Uni4D outperforms all baselines in 4D reconstruction accuracy across DAVIS, Sintel, TUM-dynamics, Bonn, and KITTI, achieving superior visual fidelity and robustness, as evidenced by qualitative results and failure case analyses on the provided datasets.",
+      "token_count": 302
+    },
+    {
+      "name": "Appendix B Quantitative Evaluation Procedures",
+      "tldr": "Our evaluation shows that, using consistent depth map alignment via least-squares in disparity space and baseline default settings, models like CasualSAM* and DepthCrafter* outperform their reported results in MonST3R, with improved quantitative performance on pose and depth map tasks.",
+      "token_count": 163
+    },
+    {
+      "name": "Appendix C Runtime Breakdown",
+      "tldr": "Figure 9 shows that Uni4D's preprocessing is dominated by foundation model computations, and optimization is primarily driven by stage 1 pose estimation, with overall runtime scaling linearly.",
+      "token_count": 148
+    },
+    {
+      "name": "Appendix D Densification Details",
+      "tldr": "The section proposes a tracklet-aware 3D scale interpolation method to densify sparse depth maps by aligning temporally inconsistent depth predictions with point trajectories, improving depth map consistency and stability.",
+      "token_count": 671
+    },
+    {
+      "name": "Appendix F Ablation on tracker and segmentation choice",
+      "tldr": "This section shows that CTv2 and CTv3 perform better than TAPIR and Mask-RCNN in pose and depth estimation, with CTv3 offering superior dynamic correspondence, while adding dynamic energy terms like E_smooth, E_arap, and E_NR improves depth accuracy, and using ground truth segmentation further enhances performance.",
+      "token_count": 795
+    },
+    {
+      "name": "Appendix H Qualitative Results on Camera Pose Evaluation",
+      "tldr": "Uni4D achieves the lowest Average Translation Error (ATE) across diverse datasets—including dynamic Sintel, TUM-Dynamics, and Bonn—with minimal failures and consistently produces the smoothest camera trajectories, outperforming all baselines in pose estimation accuracy and smoothness.",
+      "token_count": 200
+    },
+    {
+      "name": "Appendix I Failure Cases",
+      "tldr": "Uni4D demonstrates strong performance across diverse datasets and scenarios, with failure cases primarily arising from limitations in segmentation, depth estimation, and tracking—errors that can be mitigated through future improvements in underlying models.",
+      "token_count": 3689
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

@@ -1,0 +1,92 @@
+{
+  "id": 16,
+  "slug": "real-world-video-representation-learning",
+  "title": "Real-World Video Representation Learning",
+  "short_name": null,
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": null,
+  "main_organizer": "Estefania Talavera",
+  "main_contact_email": "e.talaveramartinez@utwente.nl",
+  "organizers": [
+    {
+      "name": "Estefania Talavera",
+      "role": "main organizer",
+      "email": "e.talaveramartinez@utwente.nl",
+      "affiliation": "University of Twente"
+    }
+  ],
+  "topics_zh": [
+    "表示学习",
+    "视频理解"
+  ],
+  "topics_en": [
+    "representation learning",
+    "video understanding"
+  ],
+  "summary_zh": "该研讨会聚焦在真实、不受约束的场景下进行视频表示学习，探讨高动态动作捕捉、轻量化表示与时序建模的实际落地瓶颈。",
+  "summary_en": "This workshop centers on representation learning, video understanding in the context of \"Real-World Video Representation Learning\". The ECCV 2026 official workshops page currently confirms it as a half-day event. This workspace also adds openly downloadable representative papers because many official accepted-paper lists are not yet public.",
+  "cfp_url": null,
+  "submission_url": null,
+  "important_dates": {
+    "submission_deadline": null,
+    "notification_date": null,
+    "camera_ready": null,
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": false,
+    "has_keynote": true,
+    "has_panel": true,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "1811.10699",
+      "title": "Time-Aware and View-Aware Video Rendering for Unsupervised Representation Learning",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/1811.10699",
+      "pdf_url": "https://arxiv.org/pdf/1811.10699.pdf",
+      "pdf_path": "papers/01-1811.10699/1811.10699.pdf",
+      "metadata_path": "papers/01-1811.10699/paper_metadata.json",
+      "interpretation_path": "papers/01-1811.10699/paper_interpretation.md",
+      "publish_date": "2018-11-26",
+      "citation_count": 4,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Real-World Video Representation Learning”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Real-World Video Representation Learning"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [
+    "official_workshop_url",
+    "cfp_url",
+    "submission_url",
+    "important_dates.submission_deadline",
+    "important_dates.notification_date",
+    "important_dates.camera_ready"
+  ],
+  "status": "partially_enriched"
+}

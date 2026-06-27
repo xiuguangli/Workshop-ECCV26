@@ -1,0 +1,91 @@
+{
+  "id": 10,
+  "slug": "data-curation-and-augmentation-in-medical-imaging",
+  "title": "Data Curation and Augmentation in Medical Imaging",
+  "short_name": null,
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "full-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://dca-in-mi.github.io/",
+  "main_organizer": "Fengyi Jiang",
+  "main_contact_email": "art_jiang@outlook.com",
+  "organizers": [
+    {
+      "name": "Fengyi Jiang",
+      "role": "main organizer",
+      "email": "art_jiang@outlook.com",
+      "affiliation": "Intuitive Surgical"
+    }
+  ],
+  "topics_zh": [
+    "医学影像",
+    "数据策展"
+  ],
+  "topics_en": [
+    "medical imaging",
+    "data curation"
+  ],
+  "summary_zh": "DCA-MI 2026 研讨会围绕医学影像中的数据管理、可复现评估、辅助内窥镜三维 SLAM 建图开展讨论。联合举办了 CLiMB2026 挑战赛。由直觉外科（Intuitive Surgical）科学家组织，投稿截止日期 2026-07-01。",
+  "summary_en": "This workshop centers on medical imaging, data curation in the context of \"Data Curation and Augmentation in Medical Imaging\". The ECCV 2026 official workshops page currently confirms it as a full-day event. This workspace also adds openly downloadable representative papers because many official accepted-paper lists are not yet public.",
+  "cfp_url": "https://dca-in-mi.github.io/",
+  "submission_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/DCA-MI",
+  "important_dates": {
+    "submission_deadline": "2026-07-01",
+    "notification_date": "2026-08-01",
+    "camera_ready": "2026-08-15",
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": true,
+    "has_keynote": true,
+    "has_panel": true,
+    "has_schedule": true
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://dca-in-mi.github.io/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2301.02181",
+      "title": "A Critical Appraisal of Data Augmentation Methods for Imaging-Based Medical Diagnosis Applications",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2301.02181",
+      "pdf_url": "https://arxiv.org/pdf/2301.02181.pdf",
+      "pdf_path": "papers/01-2301.02181/2301.02181.pdf",
+      "metadata_path": "papers/01-2301.02181/paper_metadata.json",
+      "interpretation_path": "papers/01-2301.02181/paper_interpretation.md",
+      "publish_date": "2022-12-14",
+      "citation_count": 9,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“Data Curation and Augmentation in Medical Imaging”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "Data Curation and Augmentation in Medical Imaging"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [],
+  "status": "enriched"
+}

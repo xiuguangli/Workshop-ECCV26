@@ -1,0 +1,76 @@
+{
+  "paper_id": "2605.19027",
+  "title": "MedFM-Robust: Benchmarking Robustness of Medical Foundation Models",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2605.19027",
+  "pdf_url": "https://arxiv.org/pdf/2605.19027.pdf",
+  "pdf_path": "papers/01-2605.19027/2605.19027.pdf",
+  "metadata_path": "papers/01-2605.19027/paper_metadata.json",
+  "interpretation_path": "papers/01-2605.19027/paper_interpretation.md",
+  "publish_date": "2026-05-18",
+  "citation_count": null,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Medical Foundation Models and Benchmarks”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Medical Foundation Models and Benchmarks",
+  "authors": [
+    {
+      "name": "Xiangxiang Cui",
+      "affiliations": []
+    },
+    {
+      "name": "Tianjin Huang",
+      "affiliations": []
+    },
+    {
+      "name": "Yifang Wang",
+      "affiliations": []
+    },
+    {
+      "name": "Lijie Hu",
+      "affiliations": []
+    },
+    {
+      "name": "Lu Yin",
+      "affiliations": []
+    }
+  ],
+  "abstract": "Medical foundation models (MedFMs) have emerged as transformative tools in healthcare, demonstrating capabilities across diverse clinical applications. These models can be broadly categorized into two paradigms: Medical Vision-Language Models (Med-VLMs) and segmentation foundation models. Med-VLMs range from medical-specialized models such as LLaVA-Med and MedGemma, to general-purpose models like GPT-4o and Gemini, all capable of medical image understanding tasks including visual question answering (VQA), report generation, and visual grounding. Concurrently, the Segment Anything Model (SAM) has catalyzed a new generation of medical segmentation models, with adaptations like SAM-Med2D and MedSAM. The widespread clinical deployment of these models thus necessitates rigorous evaluation of their reliability under real-world conditions.",
+  "tldr": "[Research Paper] This paper introduces MedFM-Robust, a benchmark evaluating the robustness of medical foundation models against 40 perturbation types across eight imaging modalities. The study assesses five vision-language models and two segmentation models, revealing that fine-tuning strategies significantly impact robustness, with LoRA showing higher degradation than full fine-tuning or adapters.",
+  "categories": [
+    "cs.CV"
+  ],
+  "keywords": [
+    "medical foundation models",
+    "robustness benchmark",
+    "vision-language models",
+    "segmentation",
+    "perturbation analysis"
+  ],
+  "venue": null,
+  "journal_name": null,
+  "token_count": 11439,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This work introduces a modality-adaptive perturbation pipeline and unified robustness benchmark for medical foundation models, revealing that fine-tuning strategies critically determine robustness, with LoRA exhibiting the highest performance degradation.",
+      "token_count": 1070
+    },
+    {
+      "name": "Methods",
+      "tldr": "The study introduces a robustness evaluation framework using SSIM-calibrated, modality-adaptive perturbations to benchmark medical foundation models across vision-language and segmentation tasks.",
+      "token_count": 2183
+    },
+    {
+      "name": "Experiment",
+      "tldr": "Full fine-tuning achieves the best balance between clean performance and robustness, whereas parameter-efficient methods and zero-shot general-purpose models exhibit significant performance degradation under perturbations.",
+      "token_count": 2760
+    },
+    {
+      "name": "Conclusions",
+      "tldr": "This robustness benchmark reveals that full fine-tuning outperforms LoRA, modality-specific corruptions drive segmentation failures, and MedGemma emerges as the most consistently robust medical VLM for deployment.",
+      "token_count": 220
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

@@ -1,0 +1,92 @@
+{
+  "id": 45,
+  "slug": "11th-workshop-in-computer-vision-in-plant-phenotyping-and-agriculture",
+  "title": "11th Workshop in Computer Vision in Plant Phenotyping and Agriculture",
+  "short_name": null,
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "half-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://cvppa2026.github.io",
+  "main_organizer": "Ronja Güldenring",
+  "main_contact_email": "ronjag@dtu.dk",
+  "organizers": [
+    {
+      "name": "Ronja Güldenring",
+      "role": "main organizer",
+      "email": "ronjag@dtu.dk",
+      "affiliation": "Technical University of Denmark"
+    }
+  ],
+  "topics_zh": [
+    "农业视觉"
+  ],
+  "topics_en": [
+    "agriculture vision"
+  ],
+  "summary_zh": "11th CVPPA 研讨会聚焦于智能农业与植物表型视觉技术，包含基于 CodaBench 的传粉媒介检测 (BuzzSpot) 与苹果树物候识别 (DeepPhenoTree) 挑战赛。常规论文投稿截止日期为 2026-07-10，挑战赛提交截止日期为 2026-07-05。",
+  "summary_en": "This workshop centers on agriculture vision in the context of \"11th Workshop in Computer Vision in Plant Phenotyping and Agriculture\". The ECCV 2026 official workshops page currently confirms it as a half-day event. This workspace also adds openly downloadable representative papers because many official accepted-paper lists are not yet public.",
+  "cfp_url": "https://cvppa2026.github.io",
+  "submission_url": "https://openreview.net/group?id=thecvf.com/ECCV/2026/Workshop/CVPPA",
+  "important_dates": {
+    "submission_deadline": "2026-07-10",
+    "notification_date": null,
+    "camera_ready": null,
+    "workshop_date": "2026-09-07",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": true,
+    "has_keynote": false,
+    "has_panel": false,
+    "has_schedule": false
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://cvppa2026.github.io",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2006.11391",
+      "title": "Computer Vision with Deep Learning for Plant Phenotyping in Agriculture: A Survey",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2006.11391",
+      "pdf_url": "https://arxiv.org/pdf/2006.11391.pdf",
+      "pdf_path": "papers/01-2006.11391/2006.11391.pdf",
+      "metadata_path": "papers/01-2006.11391/paper_metadata.json",
+      "interpretation_path": "papers/01-2006.11391/paper_interpretation.md",
+      "publish_date": "2020-06-18",
+      "citation_count": 57,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“11th Workshop in Computer Vision in Plant Phenotyping and Agriculture”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "11th Workshop in Computer Vision in Plant Phenotyping and Agriculture"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [
+    "important_dates.notification_date",
+    "important_dates.camera_ready"
+  ],
+  "status": "partially_enriched"
+}

@@ -1,0 +1,109 @@
+{
+  "paper_id": "2510.09171",
+  "title": "Instance-Level Generation for Representation Learning",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2510.09171",
+  "pdf_url": "https://arxiv.org/pdf/2510.09171.pdf",
+  "pdf_path": "papers/01-2510.09171/2510.09171.pdf",
+  "metadata_path": "papers/01-2510.09171/paper_metadata.json",
+  "interpretation_path": "papers/01-2510.09171/paper_interpretation.md",
+  "publish_date": "2025-10-10",
+  "citation_count": 0,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Instance-Level Recognition and Generation”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Instance-Level Recognition and Generation",
+  "authors": [
+    {
+      "name": "Yankun Wu",
+      "affiliations": [
+        "The University of Osaka"
+      ]
+    },
+    {
+      "name": "Zakaria Laskar",
+      "affiliations": [
+        "School of Data Science",
+        "IISR Thiruvananthapuram"
+      ]
+    },
+    {
+      "name": "Giorgos Kordopatis-Zilos",
+      "affiliations": [
+        "VRG, FEE",
+        "Czech Technical University in Prague"
+      ]
+    },
+    {
+      "name": "Noa Garcia",
+      "affiliations": [
+        "The University of Osaka"
+      ]
+    },
+    {
+      "name": "Giorgos Tolias",
+      "affiliations": [
+        "VRG, FEE",
+        "Czech Technical University in Prague"
+      ]
+    }
+  ],
+  "abstract": "Instance-level recognition (ILR) focuses on identifying individual objects rather than broad categories, offering the highest granularity in image classification. However, this fine-grained nature makes creating large-scale annotated datasets challenging, limiting ILR's real-world applicability across domains. To overcome this, we introduce a novel approach that synthetically generates diverse object instances from multiple domains under varied conditions and backgrounds, forming a large-scale training set. Unlike prior work on automatic data synthesis, our method is the first to address ILR-specific challenges without relying on any real images. Fine-tuning foundation vision models on the generated data significantly improves retrieval performance across seven ILR benchmarks spanning multiple domains. Our approach offers a new, efficient, and effective alternative to extensive data collection and curation, introducing a new ILR paradigm where the only input is the names of the target domains, unlocking a wide range of real-world applications.",
+  "tldr": "[research paper] The paper introduces a novel synthetic data pipeline for instance-level recognition (ILR) that generates diverse object instances from text prompts using generative diffusion models (GDMs), with background and lighting variations introduced via ICLight. Unlike prior work, it avoids real-image data entirely, relying only on domain names as input, and fine-tunes a foundational vision encoder using metric learning to optimize instance-level retrieval performance across seven benchmarks. This enables scalable, zero-shot ILR training without manual annotation, marking the first method to generalize across domains using synthetic data specifically designed for ILR challenges.",
+  "categories": [
+    "cs.CV"
+  ],
+  "keywords": [
+    "instance-level recognition",
+    "generative diffusion models",
+    "synthetic data generation",
+    "metric learning",
+    "text-to-image synthesis"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 19533,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces a novel pipeline that leverages large language models and generative diffusion models to automatically create diverse, instance-level training data, enabling a single representation model to generalize across domains without manual annotation—addressing the critical bottleneck of scarce, instance-specific data in instance-level recognition.",
+      "token_count": 697
+    },
+    {
+      "name": "Related Work",
+      "tldr": "This work addresses the challenge of instance-level recognition by proposing a generative, domain-agnostic representation learning approach that leverages text-to-image diffusion models to synthesize diverse instance-level images without fine-tuning or real-image supervision, advancing beyond prior methods that either require class-specific fine-tuning or rely on unrealistic synthetic compositing.",
+      "token_count": 1369
+    },
+    {
+      "name": "Method",
+      "tldr": "The method proposes an instance-level image retrieval approach that automatically generates diverse, labeled training data by using a language model to generate object categories, a generative diffusion model to create object instances, and subsequent background removal and augmentation to produce varied positive images for each instance.",
+      "token_count": 1910
+    },
+    {
+      "name": "Experiments",
+      "tldr": "The experiment demonstrates that ILGen-ALL outperforms all baseline datasets in downstream evaluation metrics, achieving the highest mAP@100 (up to 68.2%) on MET, mAP (up to 72.1%) on R-Oxford and R-Paris, and mAP@100 (up to 65.4%) on GLDv2 and SOP, with consistent superiority over variants lacking background synthesis or using real or rendered images.",
+      "token_count": 7717
+    },
+    {
+      "name": "A Data generation",
+      "tldr": "This section describes the methodology for generating object categories and backgrounds using tailored prompts and Stable Diffusion with 5 inference steps to balance object quality and background simplicity.",
+      "token_count": 282
+    },
+    {
+      "name": "B Training Details",
+      "tldr": "The section details the training setup, including backbone models, loss functions (recall@k and infoNCE with specified temperatures and batch strategies), and domain-specific prompts for object generation, while using image-level class labels to construct positive and negative pairs in contrastive learning.",
+      "token_count": 1191
+    },
+    {
+      "name": "C Additional study",
+      "tldr": "Additional studies show that training on Objaverse with 20K images performs well, larger datasets or reduced viewpoint diversity have minimal gains, and using softmax margin loss on real-labeled data improves performance, especially when training on diverse domains like artwork and combined real data.",
+      "token_count": 1221
+    },
+    {
+      "name": "D Evaluation dataset examples",
+      "tldr": "The experiment demonstrates that the method achieves consistent performance across diverse image domains and background variations, with key metrics showing strong retrieval accuracy in complex scenarios like MET (where queries have cluttered backgrounds and database images are clean) and landmark datasets (R-Oxford, R-Paris, GLDv2) with complex backgrounds, while maintaining robustness in clean-background settings like SOP and mixed-background cases in INSTRE and mini-ILIAS.",
+      "token_count": 249
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

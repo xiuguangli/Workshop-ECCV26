@@ -1,0 +1,104 @@
+{
+  "paper_id": "2505.18111",
+  "title": "Adapting SAM 2 for Visual Object Tracking: 1st Place Solution for MMVPR Challenge Multi-Modal Tracking",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2505.18111",
+  "pdf_url": "https://arxiv.org/pdf/2505.18111.pdf",
+  "pdf_path": "papers/01-2505.18111/2505.18111.pdf",
+  "metadata_path": "papers/01-2505.18111/paper_metadata.json",
+  "interpretation_path": "papers/01-2505.18111/paper_interpretation.md",
+  "publish_date": "2025-05-23",
+  "citation_count": 0,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Visual Object Tracking and Segmentation Challenge VOTS2026 Workshop”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Visual Object Tracking and Segmentation Challenge VOTS2026 Workshop",
+  "authors": [
+    {
+      "name": "Cheng-Yen Yang",
+      "affiliations": [
+        "11"
+      ]
+    },
+    {
+      "name": "Hsiang-Wei Huang",
+      "affiliations": [
+        "11"
+      ]
+    },
+    {
+      "name": "Pyong-Kun Kim",
+      "affiliations": [
+        "22"
+      ]
+    },
+    {
+      "name": "Chien-Kai Kuo",
+      "affiliations": [
+        "11"
+      ]
+    },
+    {
+      "name": "Jui-Wei Chang",
+      "affiliations": [
+        "11"
+      ]
+    },
+    {
+      "name": "Kwang-Ju Kim",
+      "affiliations": [
+        "22"
+      ]
+    },
+    {
+      "name": "Chung-I Huang",
+      "affiliations": [
+        "33"
+      ]
+    },
+    {
+      "name": "Jenq-Neng Hwang",
+      "affiliations": [
+        "11"
+      ]
+    }
+  ],
+  "abstract": "We present an effective approach for adapting the Segment Anything Model 2 (SAM2) to the Visual Object Tracking (VOT) task. Our method leverages the powerful pre-trained capabilities of SAM2 and incorporates several key techniques to enhance its performance in VOT applications. By combining SAM2 with our proposed optimizations, we achieved a first place AUC score of 89.4 on the 2024 ICPR Multi-modal Object Tracking challenge, demonstrating the effectiveness of our approach. This paper details our methodology, the specific enhancements made to SAM2, and a comprehensive analysis of our results in the context of VOT solutions along with the multi-modality aspect of the dataset.",
+  "tldr": "[research paper] The paper presents a first-place solution in the 2024 ICPR Multi-modal Object Tracking challenge by adapting SAM2 for visual object tracking, leveraging its memory module and real-time segmentation to maintain robust tracking under occlusion and appearance changes. Key innovations include backward tracking and tracklet interpolation, which enhance continuity during object reappearances and long-term tracking, enabling an 89.4 AUC score on a multi-modal dataset with RGB, depth, and infrared inputs.",
+  "categories": [
+    "cs.CV"
+  ],
+  "keywords": [
+    "agentic memory",
+    "tracklet interpolation",
+    "multi-modal fusion",
+    "backward tracking",
+    "video object segmentation"
+  ],
+  "venue": "International Conference on Pattern Recognition",
+  "journal_name": null,
+  "token_count": 5965,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "The novel contribution of this work is the first application of SAM2 to visual object tracking, enhanced by innovative techniques such as backward tracking and tracklet interpolation, which effectively address occlusion and appearance variation to achieve state-of-the-art performance in real-world tracking scenarios.",
+      "token_count": 513
+    },
+    {
+      "name": "Related Work",
+      "tldr": "This paper addresses the challenge of robust, real-time multi-modal visual object tracking under varying conditions by proposing a novel framework that integrates transformer-based attention with efficient cross-modal fusion, positioning itself at the intersection of advanced tracking architectures and practical sensor data integration in the evolving landscape of visual tracking research.",
+      "token_count": 1055
+    },
+    {
+      "name": "Method",
+      "tldr": "The paper proposes adapting SAM2 for visual object tracking by using its segmentation masks to generate bounding boxes via coordinate extraction and enhancing tracking robustness through backward tracking and tracklet interpolation to maintain consistency and accuracy across frames.",
+      "token_count": 1409
+    },
+    {
+      "name": "Experiments",
+      "tldr": "Our method achieves an 89.4% AUC score on the 2024 ICPR multi-modal tracking dataset, outperforming all other methods and ranking first, with RGB modality yielding the highest performance (88.6% AUC) compared to infrared (56.5%) and depth (19.8%).",
+      "token_count": 1099
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

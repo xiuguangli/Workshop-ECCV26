@@ -1,0 +1,139 @@
+{
+  "paper_id": "2510.27246",
+  "title": "Beyond a Million Tokens: Benchmarking and Enhancing Long-Term Memory in LLMs",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2510.27246",
+  "pdf_url": "https://arxiv.org/pdf/2510.27246.pdf",
+  "pdf_path": "papers/01-2510.27246/2510.27246.pdf",
+  "metadata_path": "papers/01-2510.27246/paper_metadata.json",
+  "interpretation_path": "papers/01-2510.27246/paper_interpretation.md",
+  "publish_date": "2025-10-31",
+  "citation_count": 20,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“2nd Workshop on Benchmarking Evidence-Aligned Multimodal Reasoning (BEAM 2)”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "2nd Workshop on Benchmarking Evidence-Aligned Multimodal Reasoning (BEAM 2)",
+  "authors": [
+    {
+      "name": "Mohammad Tavakoli",
+      "affiliations": [
+        "University of Alberta"
+      ]
+    },
+    {
+      "name": "Alireza Salemi",
+      "affiliations": [
+        "University of Massachusetts Amherst"
+      ]
+    },
+    {
+      "name": "Carrie Ye",
+      "affiliations": [
+        "University of Alberta"
+      ]
+    },
+    {
+      "name": "Mohamed Abdalla",
+      "affiliations": [
+        "University of Alberta"
+      ]
+    },
+    {
+      "name": "Hamed Zamani",
+      "affiliations": [
+        "University of Massachusetts Amherst"
+      ]
+    },
+    {
+      "name": "J Ross Mitchell",
+      "affiliations": [
+        "University of Alberta"
+      ]
+    }
+  ],
+  "abstract": "Evaluating the abilities of large language models (LLMs) for tasks that require long-term memory and thus long-context reasoning, for example in conversational settings, is hampered by the existing benchmarks, which often lack narrative coherence, cover narrow domains, and only test simple recall-oriented tasks. This paper introduces a comprehensive solution to these challenges. First, we present a novel framework for automatically generating long (up to 10M tokens), coherent, and topically diverse conversations, accompanied by probing questions targeting a wide range of memory abilities. From this, we construct BEAM, a new benchmark comprising 100 conversations and 2,000 validated questions. Second, to enhance model performance, we propose LIGHT-a framework inspired by human cognition that equips LLMs with three complementary memory systems: a long-term episodic memory, a short-term working memory, and a scratchpad for accumulating salient facts. Our experiments on BEAM reveal that even LLMs with 1M token context windows (with and without retrieval-augmentation) struggle as dialogues lengthen. In contrast, LIGHT consistently improves performance across various models, achieving an average improvement of 3.5%-12.69% over the strongest baselines, depending on the backbone LLM. An ablation study further confirms the contribution of each memory component.",
+  "tldr": "[research paper] The paper introduces BEAM, a novel benchmark of up to 10M-token long, coherent, and diverse conversations across 100 domains, with 2,000 probing questions targeting ten memory abilities including contradiction resolution, event ordering, and multi-hop reasoning. To enhance LLM performance, it proposes LIGHT—a cognitive-inspired framework with three memory components: episodic memory for long-term retrieval, working memory for recent context, and a scratchpad for salient fact accumulation—resulting in 3.5%–12.69% average performance gains over baselines, even for models with 1M-token context windows, with ablation confirming individual component contributions.",
+  "categories": [
+    "cs.CL",
+    "cs.AI",
+    "cs.IR"
+  ],
+  "keywords": [
+    "long-context reasoning",
+    "episodic memory",
+    "working memory",
+    "multi-hop reasoning",
+    "contradiction resolution"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 39996,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces BEAM, a novel large-scale, coherent, and diverse dataset of long conversations spanning up to 10M tokens across multiple domains, along with probing questions that evaluate complex memory abilities like contradiction resolution and multi-hop reasoning, and proposes the LIGHT framework to enhance LLMs' memory performance by integrating episodic, working, and scratchpad memories inspired by human cognition.",
+      "token_count": 1026
+    },
+    {
+      "name": "BEAM: Benchmarking memory Capabilities of LLMs",
+      "tldr": "BEAM systematically evaluates large language models' memory capabilities by constructing a benchmark that measures their performance across ten memory abilities through structured conversations, targeted probing questions, and ability-specific evaluation metrics.",
+      "token_count": 3520
+    },
+    {
+      "name": "LIGHT: Improving Memory Capabilities of LLMs",
+      "tldr": "The LIGHT framework enhances large language model memory by simulating human cognitive mechanisms—episodic recall, working memory, and an external scratchpad—through a pipeline that retrieves relevant conversation segments, retains recent dialogue, and maintains a compressed, semantically rich summary for long-term knowledge integration.",
+      "token_count": 1056
+    },
+    {
+      "name": "Experiments",
+      "tldr": "Our method outperforms all baselines across all evaluation tasks, achieving the highest average performance (34.5%)—particularly excelling in contradiction resolution (62.5%), preference following (62.5%), and multi-hop reasoning (36.5%)—demonstrating superior long-context understanding and memory retention.",
+      "token_count": 3342
+    },
+    {
+      "name": "Related Work",
+      "tldr": "This paper addresses the critical challenge of evaluating long-term conversational memory in large language models, positioning itself at the intersection of long-context modeling and realistic multi-session dialogue assessment by introducing a scalable, narrative-continuous benchmark that advances beyond existing narrow and artificial evaluation paradigms.",
+      "token_count": 708
+    },
+    {
+      "name": "Conclusion",
+      "tldr": "This paper introduces BEAM, a scalable benchmark for long-term memory in conversational systems, and LIGHT, a cognitive-inspired framework that improves LLM memory performance by 3.5%-12.69% through integrated episodic, working, and scratchpad memory mechanisms.",
+      "token_count": 141
+    },
+    {
+      "name": "Appendix A Detailed Related Work",
+      "tldr": "This paper advances the field of long-term memory in large language models by proposing a novel retrieval-augmented method that outperforms existing approaches on rigorous long-memory benchmarks, addressing a key limitation in both architectural design and evaluation rigor.",
+      "token_count": 1881
+    },
+    {
+      "name": "Appendix B Benchmark Design",
+      "tldr": "This section describes the statistics, quality evaluation, and domain coverage of a large-scale, diverse multi-turn dialogue dataset designed to benchmark conversational AI performance across various domains and chat sizes.",
+      "token_count": 7766
+    },
+    {
+      "name": "Appendix C Detailed Experiments",
+      "tldr": "Ablation studies show that retrieval, scratchpad, and noise filtering significantly improve performance across memory abilities, with retrieval being most critical for long conversations, while retrieval budget experiments demonstrate that increasing retrieval depth (up to K=20) and using dense retrieval (SPLADE) enhances performance, particularly in information extraction, instruction following, and multi-hop reasoning.",
+      "token_count": 2357
+    },
+    {
+      "name": "Appendix D Nugget Design",
+      "tldr": "This section illustrates how nuggets are generated from probing questions for each of ten memory abilities, demonstrating the derivation process for abstention, contradiction resolution, event ordering, information extraction, instruction following, knowledge update, multi-hop reasoning, preference following, summarization, and temporal reasoning.",
+      "token_count": 133
+    },
+    {
+      "name": "Appendix E Examples from Different Components of BEAM",
+      "tldr": "This section demonstrates how BEAM's various components collaboratively generate coherent, naturalistic coding chats through integrated seed inputs, user profiles, conversation plans, and interactive code exchanges.",
+      "token_count": 158
+    },
+    {
+      "name": "Appendix F Case Study",
+      "tldr": "The scratchpad acts as a high-utility semantic scaffold that enhances key memory abilities by consolidating information, preserving instructions, tracking updates, and normalizing temporal cues, thereby enabling robust long-context reasoning.",
+      "token_count": 318
+    },
+    {
+      "name": "Appendix G Prompts",
+      "tldr": "This section lists the prompts used in each stage of the candidate selection framework to extract information, reason across multiple hops, update knowledge, handle temporal relationships, resolve contradictions, order events, and align with user preferences.",
+      "token_count": 11495
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

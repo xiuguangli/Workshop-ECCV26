@@ -1,0 +1,420 @@
+{
+  "paper_id": "2510.18318",
+  "title": "Earth AI: Unlocking Geospatial Insights with Foundation Models and Cross-Modal Reasoning",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2510.18318",
+  "pdf_url": "https://arxiv.org/pdf/2510.18318.pdf",
+  "pdf_path": "papers/01-2510.18318/2510.18318.pdf",
+  "metadata_path": "papers/01-2510.18318/paper_metadata.json",
+  "interpretation_path": "papers/01-2510.18318/paper_interpretation.md",
+  "publish_date": "2025-10-21",
+  "citation_count": 6,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“GAIA 2026: Geospatial AI and Foundation Models”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "GAIA 2026: Geospatial AI and Foundation Models",
+  "authors": [
+    {
+      "name": "Aaron Bell",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Amit Aides",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Amr Helmy",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Arbaaz Muslim",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Aviad Barzilai",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Aviv Slobodkin",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Bolous Jaber",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "David Schottlander",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "George Leifman",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Joydeep Paul",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Mimi Sun",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Nadav Sherman",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Natalie Williams",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Per Bjornsson",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Roy Lee",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Ruth Alcantara",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Thomas Turnbull",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Tomer Shekel",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Vered Silverman",
+      "affiliations": [
+        "Work done at Google via Qualitest"
+      ]
+    },
+    {
+      "name": "Yotam Gigi",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Adam Boulanger",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Alex Ottenwess",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Ali Ahmadalipour",
+      "affiliations": [
+        "Google X"
+      ]
+    },
+    {
+      "name": "Anna Carter",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Behzad Vahedi",
+      "affiliations": [
+        "Google X"
+      ]
+    },
+    {
+      "name": "Charles Elliott",
+      "affiliations": [
+        "Google Cloud"
+      ]
+    },
+    {
+      "name": "David Andre",
+      "affiliations": [
+        "Google X"
+      ]
+    },
+    {
+      "name": "Elad Aharoni",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Gia Jung",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Hassler Thurston",
+      "affiliations": [
+        "Google Cloud"
+      ]
+    },
+    {
+      "name": "Jacob Bien",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Jamie McPike",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Juliet Rothenberg",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Kartik Hegde",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Kel Markert",
+      "affiliations": [
+        "Google Cloud"
+      ]
+    },
+    {
+      "name": "Kim Philipp Jablonski",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Luc Houriez",
+      "affiliations": [
+        "Google X"
+      ]
+    },
+    {
+      "name": "Monica Bharel",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Phing VanLee",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Reuven Sayag",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Sebastian Pilarski",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Shelley Cazares",
+      "affiliations": [
+        "Google Public Sector"
+      ]
+    },
+    {
+      "name": "Shlomi Pasternak",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Siduo Jiang",
+      "affiliations": [
+        "Google Cloud"
+      ]
+    },
+    {
+      "name": "Thomas Colthurst",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Yang Chen",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Yehonathan Refael",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Yochai Blau",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Yuval Carny",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Yael Maguire",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Avinatan Hassidim",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "James Manyika",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Tim Thelin",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Genady Beryozkin",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Gautam Prasad",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Luke Barrington",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Yossi Matias",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Niv Efron",
+      "affiliations": [
+        "Google Research"
+      ]
+    },
+    {
+      "name": "Shravya Shetty",
+      "affiliations": [
+        "Google Research"
+      ]
+    }
+  ],
+  "abstract": "Geospatial data offers immense potential for understanding our planet. However, the sheer volume and diversity of this data along with its varied resolutions, timescales, and sparsity pose significant challenges for thorough analysis and interpretation. This paper introduces Earth AI, a family of geospatial AI models and agentic reasoning that enables significant advances in our ability to unlock novel and profound insights into our planet. This approach is built upon foundation models across three key domains--Planet-scale Imagery, Population, and Environment--and an intelligent Gemini-powered reasoning engine. We present rigorous benchmarks showcasing the power and novel capabilities of our foundation models and validate that when used together, they provide complementary value for geospatial inference and their synergies unlock superior predictive capabilities. To handle complex, multi-step queries, we developed a Gemini-powered agent that jointly reasons over our multiple foundation models along with large geospatial data sources and tools. On a new benchmark of real-world crisis scenarios, our agent demonstrates the ability to deliver critical and timely insights, effectively bridging the gap between raw geospatial data and actionable understanding.",
+  "tldr": "[research paper] Earth AI introduces a multi-modal, agentic framework for geospatial analysis by integrating foundation models across three domains—Imagery, Population, and Environment—using a Gemini-powered reasoning agent. The system achieves state-of-the-art performance in object detection and cross-modal retrieval, demonstrates superior predictive accuracy through cross-domain model synergy, and enables end-to-end reasoning over complex, real-world crisis scenarios by synthesizing diverse geospatial signals into actionable insights without manual cross-referencing.",
+  "categories": [
+    "cs.AI"
+  ],
+  "keywords": [
+    "agentic memory",
+    "spatiotemporal forecasting",
+    "cross-modal retrieval",
+    "population dynamics modeling",
+    "remote sensing foundations"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 39106,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper introduces Earth AI, a novel interoperable framework that unifies geospatial data from imagery, population, and environment into a single, agentic system powered by foundation models and large language models, enabling non-experts to generate actionable, cross-domain insights through seamless multimodal reasoning.",
+      "token_count": 1379
+    },
+    {
+      "name": "Earth AI Capabilities",
+      "tldr": "This section outlines Earth AI's foundational models for remote sensing, population, and environment, demonstrating their capabilities in vision-language understanding, zero-shot object detection, and general-purpose vision analysis, and shows how they can be integrated through agentic geospatial reasoning to solve complex Earth observation tasks.",
+      "token_count": 2464
+    },
+    {
+      "name": "Evaluation and Results",
+      "tldr": "Our Earth AI models achieve state-of-the-art performance in remote sensing tasks, with RS-SigLIP2 and RS-MaMMUT outperforming existing benchmarks in zero-shot classification and retrieval, and demonstrate superior capabilities compared to larger chat-based models, while the combined Imagery and Population models enable effective geospatial reasoning on real-world analytical and crisis-response queries.",
+      "token_count": 11154
+    },
+    {
+      "name": "Discussion",
+      "tldr": "The integrated Earth AI framework, combining specialized foundation models for remote sensing, population dynamics, and environmental prediction—orchestrated by a Gemini-based reasoning engine—achieves state-of-the-art performance in multi-modal tasks such as cholera forecasting, FEMA risk prediction, and hurricane damage assessment, demonstrating superior accuracy and real-world utility through synergistic, compositional modeling while reducing the barrier to entry for domain experts.",
+      "token_count": 1309
+    },
+    {
+      "name": "Conclusion",
+      "tldr": "Earth AI demonstrates that integrating multi-modal foundation models with agentic reasoning enables superior, accessible geospatial intelligence by moving beyond siloed approaches to create synergistic, ecosystem-driven solutions.",
+      "token_count": 148
+    },
+    {
+      "name": "Appendix A Detailed Methods",
+      "tldr": "The paper proposes a compact remote sensing vision-language model (VLM) trained on a large, diverse, and text-enriched dataset—composed of RS-Landmarks, RS-WebLI, and RS-Global—to enable accurate image-text understanding in remote sensing while maintaining efficiency for deployment on resource-constrained devices.",
+      "token_count": 12362
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

@@ -1,0 +1,90 @@
+{
+  "paper_id": "1802.10367",
+  "title": "Deep-6DPose: Recovering 6D Object Pose from a Single RGB Image",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/1802.10367",
+  "pdf_url": "https://arxiv.org/pdf/1802.10367.pdf",
+  "pdf_path": "papers/01-1802.10367/1802.10367.pdf",
+  "metadata_path": "papers/01-1802.10367/paper_metadata.json",
+  "interpretation_path": "papers/01-1802.10367/paper_interpretation.md",
+  "publish_date": "2018-02-28",
+  "citation_count": 168,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“Recovering 6D Object Pose”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "Recovering 6D Object Pose",
+  "authors": [
+    {
+      "name": "Thanh-Toan Do",
+      "affiliations": [
+        "The University of Adelaide",
+        "Australia"
+      ]
+    },
+    {
+      "name": "Ming Cai",
+      "affiliations": [
+        "The University of Adelaide",
+        "Australia"
+      ]
+    },
+    {
+      "name": "Trung Pham",
+      "affiliations": [
+        "The University of Adelaide",
+        "Australia"
+      ]
+    },
+    {
+      "name": "Ian Reid",
+      "affiliations": [
+        "The University of Adelaide",
+        "Australia"
+      ]
+    }
+  ],
+  "abstract": "Detecting objects and their 6D poses from only RGB images is an important task for many robotic applications. While deep learning methods have made significant progress in visual object detection and segmentation, the object pose estimation task is still challenging. In this paper, we introduce an end-toend deep learning framework, named Deep-6DPose, that jointly detects, segments, and most importantly recovers 6D poses of object instances from a single RGB image. In particular, we extend the recent state-of-the-art instance segmentation network Mask R-CNN with a novel pose estimation branch to directly regress 6D object poses without any post-refinements. Our key technical contribution is the decoupling of pose parameters into translation and rotation so that the rotation can be regressed via a Lie algebra representation. The resulting pose regression loss is differential and unconstrained, making the training tractable. The experiments on two standard pose benchmarking datasets show that our proposed approach compares favorably with the state-of-the-art RGB-based multi-stage pose estimation methods. Importantly, due to the end-to-end architecture, Deep-6DPose is considerably faster than competing multi-stage methods, offers an inference speed of 10 fps that is well suited for robotic applications.",
+  "tldr": "[research paper] Deep-6DPose introduces an end-to-end deep learning framework that jointly performs object detection, segmentation, and 6D pose estimation from a single RGB image by extending Mask R-CNN with a pose regression branch. The key innovation is the decoupling of 6D pose into translation and rotation, with rotation regressed via Lie algebra representation to ensure validity and enable unconstrained, differentiable training—avoiding the need for post-refinement steps. This results in a faster, simpler architecture (10 fps inference) that outperforms or matches state-of-the-art multi-stage methods on benchmark datasets.",
+  "categories": [
+    "cs.CV",
+    "cs.RO"
+  ],
+  "keywords": [
+    "Lie algebra representation",
+    "end-to-end pose estimation",
+    "6D object pose regression",
+    "object instance segmentation",
+    "rotation parameterization"
+  ],
+  "venue": "arXiv.org",
+  "journal_name": "ArXiv",
+  "token_count": 13017,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "The novel contribution is a deep learning framework, Deep-6Dpose, that jointly detects, segments, and end-to-end estimates 6D poses of object instances from a single RGB image by introducing a pose regressor based on Lie algebra for rotation representation, enabling accurate and efficient 6D pose estimation without post-refinement.",
+      "token_count": 1043
+    },
+    {
+      "name": "Related Work",
+      "tldr": "This paper addresses the challenge of 6D object pose estimation in texture-less scenarios, advancing beyond template-based and multi-stage feature learning methods by proposing a more efficient and depth-agnostic CNN-based approach that unifies detection, rotation, and translation estimation within a single end-to-end framework.",
+      "token_count": 1326
+    },
+    {
+      "name": "Method",
+      "tldr": "Deep-6DPose extends Mask R-CNN by adding a novel branch that simultaneously detects and segments objects while estimating their 6D poses using a Lie algebra representation for rotation and only the z-component of translation, leveraging projective geometry to recover the full translation from the 2D image.",
+      "token_count": 3438
+    },
+    {
+      "name": "Experiments",
+      "tldr": "Deep-6DPose achieves state-of-the-art performance on LINEMOD with average 2D IoU of 99.7 (at 0.5 threshold) and 90.0 (at 0.9 threshold) for detection, 99.4 for segmentation, and superior 3D pose accuracy using the 5cm5° and ADD metrics, outperforming existing methods in both detection/segmentation and 6D pose estimation.",
+      "token_count": 4674
+    },
+    {
+      "name": "Conclusion",
+      "tldr": "Deep-6DPose achieves state-of-the-art performance in jointly detecting, segmenting, and estimating 6D poses from a single RGB image with high accuracy and fast inference, leveraging a novel Lie algebra-based pose head, though it faces challenges with rotationally symmetric objects.",
+      "token_count": 1638
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

@@ -1,0 +1,97 @@
+{
+  "paper_id": "2507.01994",
+  "title": "Curated Collaborative AI Edge with Network Data Analytics for B5G/6G Radio Access Networks",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2507.01994",
+  "pdf_url": "https://arxiv.org/pdf/2507.01994.pdf",
+  "pdf_path": "papers/01-2507.01994/2507.01994.pdf",
+  "metadata_path": "papers/01-2507.01994/paper_metadata.json",
+  "interpretation_path": "papers/01-2507.01994/paper_interpretation.md",
+  "publish_date": "2025-06-30",
+  "citation_count": 0,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“The 2nd Workshop on Curated Data for Efficient Learning (CDEL)”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "The 2nd Workshop on Curated Data for Efficient Learning (CDEL)",
+  "authors": [
+    {
+      "name": "Sardar Jaffar Ali",
+      "affiliations": [
+        "Dept. of AI Systems Engineering, Sungkyunkwan University, Suwon, South Korea"
+      ]
+    },
+    {
+      "name": "Syed M. Raza",
+      "affiliations": [
+        "James Watt School of Engineering, University of Glasgow, Glasgow, United Kingdom"
+      ]
+    },
+    {
+      "name": "Duc-Tai Le",
+      "affiliations": [
+        "Dept. of Electrical and Computer Engineering, Sungkyunkwan University, Suwon, South Korea"
+      ]
+    },
+    {
+      "name": "Rajesh Challa",
+      "affiliations": [
+        "Core and Automation, Samsung R&D Institute, Bangalore, India"
+      ]
+    },
+    {
+      "name": "Min Young Chung",
+      "affiliations": [
+        "Department of Electrical and Computer Engineering, Ohio State University, Columbus, USA"
+      ]
+    },
+    {
+      "name": "Ness Shroff",
+      "affiliations": []
+    },
+    {
+      "name": "Hyunseung Choo",
+      "affiliations": [
+        "Dept. of Electrical and Computer Engineering, Sungkyunkwan University, Suwon, South Korea"
+      ]
+    }
+  ],
+  "abstract": "Despite advancements, Radio Access Networks (RAN) still account for over 50\\\\% of the total power consumption in 5G networks. Existing RAN split options do not fully harness data potential, presenting an opportunity to reduce operational expenditures. This paper addresses this opportunity through a twofold approach. First, highly accurate network traffic and user predictions are achieved using the proposed Curated Collaborative Learning (CCL) framework, which selectively collaborates with relevant correlated data for traffic forecasting. CCL optimally determines whom, when, and what to collaborate with, significantly outperforming state-of-the-art approaches, including global, federated, personalized federated, and cyclic institutional incremental learnings by 43.9%, 39.1%, 40.8%, and 31.35%, respectively. Second, the Distributed Unit Pooling Scheme (DUPS) is proposed, leveraging deep reinforcement learning and prediction inferences from CCL to reduce the number of active DU servers efficiently. DUPS dynamically redirects traffic from underutilized DU servers to optimize resource use, improving energy efficiency by up to 89% over conventional strategies, translating into substantial monetary benefits for operators. By integrating CCL-driven predictions with DUPS, this paper demonstrates a transformative approach for minimizing energy consumption and operational costs in 5G RANs, significantly enhancing efficiency and cost-effectiveness.",
+  "tldr": "[research paper] The paper proposes Curated Collaborative Learning (CCL), a traffic prediction framework that selectively collaborates between edge clusters based on traffic correlation, outperforming federated learning and other distributed methods by 28.2%–40.8% in accuracy. This enables a Distributed Unit Pooling Scheme (DUPS) using deep reinforcement learning to dynamically turn off underutilized DU servers, reducing energy consumption by up to 89% while maintaining latency constraints through intelligent traffic redirection.",
+  "categories": [
+    "cs.NI",
+    "cs.MA"
+  ],
+  "keywords": [
+    "curated collaborative learning",
+    "distributed edge learning",
+    "traffic pattern correlation",
+    "deep reinforcement learning",
+    "DU pooling optimization"
+  ],
+  "venue": "IEEE Transactions on Cognitive Communications and Networking",
+  "journal_name": "IEEE Transactions on Cognitive Communications and Networking",
+  "token_count": 17062,
+  "sections": [
+    {
+      "name": "Introduction",
+      "tldr": "This paper proposes Curated Collaborative Learning (CCL), a novel federated learning approach that selectively enables collaboration among edge clusters based on traffic correlation, sharing only initial model layers to balance accuracy, privacy, and efficiency in predicting traffic patterns for DU pooling in B5G networks.",
+      "token_count": 9294
+    },
+    {
+      "name": "Experiments",
+      "tldr": "The experiment demonstrates that by applying Urbanflow Peak Clustering (UPC) and PCC-based consolidation, the CCL and DUPS frameworks reduce 11 ECs into 22 logical clusters with high inter-cluster correlation (threshold 0.95), significantly improving prediction accuracy through targeted collaboration among semantically similar traffic patterns.",
+      "token_count": 1470
+    },
+    {
+      "name": "Experiments#2",
+      "tldr": "CCL achieves the lowest prediction errors (MAE of 2.19 GBs for traffic and 14 for user count, with 7.3% and 3.1% errors respectively) by selectively collaborating among correlated clusters, outperforming all baseline methods, albeit at the cost of 5.5 times higher communication overhead and 3.2 times higher memory usage compared to GL.",
+      "token_count": 2339
+    },
+    {
+      "name": "Conclusion",
+      "tldr": "This study proposes DUPS, a DRL-based energy-efficient 5G RAN solution that achieves up to 89% energy savings by intelligently turning off DU servers and redirecting traffic, enhanced by a collaborative traffic prediction method (CCL) that outperforms existing approaches by 31.35%–43.9% in accuracy.",
+      "token_count": 386
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

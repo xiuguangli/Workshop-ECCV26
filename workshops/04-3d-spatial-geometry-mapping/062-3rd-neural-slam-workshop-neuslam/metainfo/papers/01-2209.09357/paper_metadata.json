@@ -1,0 +1,98 @@
+{
+  "paper_id": "2209.09357",
+  "title": "MeSLAM: Memory Efficient SLAM based on Neural Fields",
+  "source_type": "related_representative",
+  "paper_url": "https://arxiv.org/abs/2209.09357",
+  "pdf_url": "https://arxiv.org/pdf/2209.09357.pdf",
+  "pdf_path": "papers/01-2209.09357/2209.09357.pdf",
+  "metadata_path": "papers/01-2209.09357/paper_metadata.json",
+  "interpretation_path": "papers/01-2209.09357/paper_interpretation.md",
+  "publish_date": "2022-09-19",
+  "citation_count": 23,
+  "evidence_status": "full_text_available",
+  "selection_reason_zh": "这篇论文与 workshop“3rd Neural SLAM Workshop (NeuSLAM)”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+  "query_used": "3rd Neural SLAM Workshop (NeuSLAM)",
+  "authors": [
+    {
+      "name": "Evgenii Kruzhkov",
+      "affiliations": [
+        "ISR Laboratory, Skolkovo Institute of Science and Technology, Moscow, Russia"
+      ]
+    },
+    {
+      "name": "Alena Savinykh",
+      "affiliations": [
+        "ISR Laboratory, Skolkovo Institute of Science and Technology, Moscow, Russia"
+      ]
+    },
+    {
+      "name": "Pavel Karpyshev",
+      "affiliations": [
+        "ISR Laboratory, Skolkovo Institute of Science and Technology, Moscow, Russia"
+      ]
+    },
+    {
+      "name": "Mikhail Kurenkov",
+      "affiliations": [
+        "ISR Laboratory, Skolkovo Institute of Science and Technology, Moscow, Russia"
+      ]
+    },
+    {
+      "name": "Evgeny Yudin",
+      "affiliations": [
+        "ISR Laboratory, Skolkovo Institute of Science and Technology, Moscow, Russia"
+      ]
+    },
+    {
+      "name": "Andrei Potapov",
+      "affiliations": [
+        "ISR Laboratory, Skolkovo Institute of Science and Technology, Moscow, Russia"
+      ]
+    },
+    {
+      "name": "Dzmitry Tsetserukou",
+      "affiliations": [
+        "ISR Laboratory, Skolkovo Institute of Science and Technology, Moscow, Russia"
+      ]
+    }
+  ],
+  "abstract": "Existing Simultaneous Localization and Mapping (SLAM) approaches are limited in their scalability due to growing map size in long-term robot operation. Moreover, processing such maps for localization and planning tasks leads to the increased computational resources required onboard. To address the problem of memory consumption in long-term operation, we develop a novel real-time SLAM algorithm, MeSLAM, that is based on neural field implicit map representation. It combines the proposed global mapping strategy, including neural networks distribution and region tracking, with an external odometry system. As a result, the algorithm is able to efficiently train multiple networks representing different map regions and track poses accurately in large-scale environments. Experimental results show that the accuracy of the proposed approach is comparable to the state-of-the-art methods (on average, 6.6 cm on TUM RGB-D sequences) and outperforms the baseline, iMAP$^*$. Moreover, the proposed SLAM approach provides the most compact-sized maps without details distortion (1.9 MB to store 57 m$^3$) among the state-of-the-art SLAM approaches.",
+  "tldr": "[research paper] MeSLAM introduces a memory-efficient real-time SLAM framework using neural field implicit mapping, where the environment is partitioned into regions and each region is represented by a dedicated neural network, enabling efficient training and pose tracking without global memory explosion. The method combines region-based neural field representation with external odometry, achieving high map fidelity (6.6 cm accuracy on TUM RGB-D) while reducing map size by 90% compared to dense SLAM baselines—storing 57 m³ of environment in just 1.9 MB—by avoiding redundant storage and enabling dynamic network pruning through region tracking.",
+  "categories": [
+    "cs.RO"
+  ],
+  "keywords": [
+    "neural field representation",
+    "region-based mapping",
+    "implicit scene modeling",
+    "memory-efficient SLAM",
+    "neural radiance fields"
+  ],
+  "venue": "IEEE International Conference on Systems, Man and Cybernetics",
+  "journal_name": "2022 IEEE International Conference on Systems, Man, and Cybernetics (SMC)",
+  "token_count": 8819,
+  "sections": [
+    {
+      "name": "I Introduction",
+      "tldr": "This paper introduces MeSLAM, a novel dense mapping approach that achieves low memory consumption in large-scale SLAM by efficiently merging and rendering map regions in a way that preserves visual fidelity while minimizing storage and computational overhead.",
+      "token_count": 1885
+    },
+    {
+      "name": "II Methodology",
+      "tldr": "The paper proposes MeSLAM, a memory-efficient SLAM method that jointly optimizes robot pose and neural network weights representing the environment map using RGB-D inputs, where pose and map refinement are iteratively updated through a neural implicit representation (NeRF-like) in a global mapping framework that dynamically manages map regions to balance accuracy and memory efficiency.",
+      "token_count": 1836
+    },
+    {
+      "name": "III Experiments and Results",
+      "tldr": "MeSLAM outperforms iMAP* in large-scale environments by maintaining accurate tracking and generating a complete global map, despite having lower ATE RMSE than ORB-SLAM2 on the TUM dataset, due to its memory-efficient neural field distribution strategy that avoids drift and enables scalability.",
+      "token_count": 2070
+    },
+    {
+      "name": "IV Conclusion and Discussion",
+      "tldr": "MeSLAM achieves average 6.6 cm ATE on TUM RGB-D sequences, outperforming baseline iMAP∗ (11.8 cm ATE) and rivaling state-of-the-art methods, while efficiently storing large-scale maps at just 1.9 MB per 57 m³—significantly less than other methods requiring 8.7 to 436.6 MB.",
+      "token_count": 274
+    }
+  ],
+  "section_excerpts": [],
+  "interpretation_prompt_version": "paper-interpretation-v2"
+}

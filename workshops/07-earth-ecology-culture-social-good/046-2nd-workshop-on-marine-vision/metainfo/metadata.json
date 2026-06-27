@@ -1,0 +1,93 @@
+{
+  "id": 46,
+  "slug": "2nd-workshop-on-marine-vision",
+  "title": "2nd Workshop on Marine Vision",
+  "short_name": null,
+  "conference": "ECCV",
+  "year": 2026,
+  "duration": "full-day",
+  "official_eccv_url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+  "official_workshop_url": "https://vap.aau.dk/marinevision/",
+  "main_organizer": "Malte Pedersen",
+  "main_contact_email": "mape@create.aau.dk",
+  "organizers": [
+    {
+      "name": "Malte Pedersen",
+      "role": "main organizer",
+      "email": "mape@create.aau.dk",
+      "affiliation": "Aalborg University"
+    }
+  ],
+  "topics_zh": [
+    "海洋视觉"
+  ],
+  "topics_en": [
+    "marine vision"
+  ],
+  "summary_zh": "2nd Marine Vision 研讨会为水下图像分析 CVAUI 与海洋数据监测 AAMVEM 研讨会的合并版，探讨水下增强、三维重建与鱼类行为跟踪等海洋视觉应用。学术长论文投稿截止日期为 2026-07-13，短论文截止日期为 2026-07-31。",
+  "summary_en": "This workshop centers on marine vision in the context of \"2nd Workshop on Marine Vision\". The ECCV 2026 official workshops page currently confirms it as a full-day event. This workspace also adds openly downloadable representative papers because many official accepted-paper lists are not yet public.",
+  "cfp_url": "https://vap.aau.dk/marinevision/",
+  "submission_url": null,
+  "important_dates": {
+    "submission_deadline": "2026-07-13",
+    "notification_date": null,
+    "camera_ready": null,
+    "workshop_date": "2026-09-08",
+    "conference_workshop_window_start": "2026-09-08",
+    "conference_workshop_window_end": "2026-09-12"
+  },
+  "activities": {
+    "has_challenge": false,
+    "has_keynote": false,
+    "has_panel": false,
+    "has_schedule": false
+  },
+  "sources": [
+    {
+      "type": "eccv_official",
+      "url": "https://eccv.ecva.net/Conferences/2026/Workshops",
+      "accessed_at": "2026-06-22",
+      "note": "ECCV 2026 Workshops 官方列表中的对应表格行。"
+    },
+    {
+      "type": "official_workshop",
+      "url": "https://vap.aau.dk/marinevision/",
+      "accessed_at": "2026-06-26",
+      "note": "研讨会官方主页，核对了关键日期、挑战赛信息与组织者背景。"
+    }
+  ],
+  "papers": [
+    {
+      "paper_id": "2311.14762",
+      "title": "The 2nd Workshop on Maritime Computer Vision (MaCVi) 2024",
+      "source_type": "related_representative",
+      "paper_url": "https://arxiv.org/abs/2311.14762",
+      "pdf_url": "https://arxiv.org/pdf/2311.14762.pdf",
+      "pdf_path": "papers/01-2311.14762/2311.14762.pdf",
+      "metadata_path": "papers/01-2311.14762/paper_metadata.json",
+      "interpretation_path": "papers/01-2311.14762/paper_interpretation.md",
+      "publish_date": "2023-11-23",
+      "citation_count": 12,
+      "evidence_status": "full_text_available",
+      "selection_reason_zh": "这篇论文与 workshop“2nd Workshop on Marine Vision”的主题高度相关，并且在 2026-06-22 仍可公开下载全文，因此被收录为帮助理解该 workshop 方向的代表性相关论文。",
+      "query_used": "2nd Workshop on Marine Vision"
+    }
+  ],
+  "workspace_artifacts": {
+    "metainfo_dir": "metainfo",
+    "src_dir": "demo1/src",
+    "metadata_path": "metainfo/metadata.json",
+    "readme_path": "metainfo/README.md",
+    "workshop_interpretation_path": "metainfo/interpretation.md",
+    "paper_index_path": "metainfo/papers/index.json",
+    "paper_overview_path": "metainfo/papers/README.md",
+    "papers_dir": "metainfo/papers"
+  },
+  "last_verified_at": "2026-06-26",
+  "missing_fields": [
+    "submission_url",
+    "important_dates.notification_date",
+    "important_dates.camera_ready"
+  ],
+  "status": "partially_enriched"
+}
